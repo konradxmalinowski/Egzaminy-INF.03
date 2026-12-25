@@ -1,4 +1,4 @@
-# Diagramy Związków Encji (ERD) – Kompleksowe Opracowanie
+# Diagramy Związków Encji (ERD) - Kompleksowe Opracowanie
 
 ## 1. Wstęp
 **Diagram ERD (Entity-Relationship Diagram)**, czyli diagram związków encji, to graficzne przedstawienie struktury danych w systemie. Jest to kluczowe narzędzie w procesie projektowania relacyjnych baz danych, pozwalające na wizualizację obiektów, ich cech oraz relacji zachodzących między nimi.
@@ -64,7 +64,7 @@ Diagramy ERD mogą być rysowane w różnych stylach graficznych:
 ---
 
 ## 6. Przykład Praktyczny
-Na przykładzie relacji **Klient – Zamówienie**:
+Na przykładzie relacji **Klient - Zamówienie**:
 * Zamówienie **musi** mieć przypisanego Klienta (związek wymagany).
 * Klient **może** (ale nie musi w danej chwili) złożyć Zamówienie (związek opcjonalny).
 * Klient może złożyć **wiele** zamówień, ale konkretne złożone zamówienie dotyczy tylko **jednego** klienta (relacja 1:N).

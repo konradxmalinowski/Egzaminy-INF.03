@@ -1,4 +1,4 @@
-# 🔍 SCIĄGAWKA: Zajęcia 3 - WordPress CMS
+# SCIĄGAWKA: Zajęcia 3 - WordPress CMS
 
 ## Czym jest WordPress?
 - **Definicja**: Najpopularniejszy CMS na świecie
@@ -46,14 +46,14 @@
 - **Środek**: informacje o stronie
 
 ### Menu główne (lewy pasek)
-- 📝 **Wpisy** - tworzenie i edytowanie postów
-- 📸 **Media** - zarządzanie plikami multimedialnymi
-- 📄 **Strony** - tworzenie stron statycznych
-- 💬 **Komentarze** - moderacja komentarzy
-- 👤 **Użytkownicy** - zarządzanie użytkownikami
-- 🎨 **Wygląd** - motywy, menu, widgety
-- 📋 **Wtyczki** - zarządzanie wtyczkami
-- ⚙️ **Ustawienia** - konfiguracja strony
+- **Wpisy** - tworzenie i edytowanie postów
+- **Media** - zarządzanie plikami multimedialnymi
+- **Strony** - tworzenie stron statycznych
+- **Komentarze** - moderacja komentarzy
+- **Użytkownicy** - zarządzanie użytkownikami
+- **Wygląd** - motywy, menu, widgety
+- **Wtyczki** - zarządzanie wtyczkami
+- **Ustawienia** - konfiguracja strony
 
 ## Pierwsza konfiguracja WordPress
 
@@ -172,13 +172,13 @@ Popularne wtyczki:
 
 ## Podsumowanie do egzaminu
 
-✅ **Najczęściej używany CMS** - najprostszy dla początkujących
-✅ **Struktura**: Wpisy (dynamiczne) vs Strony (statyczne)
-✅ **Instalacja**: XAMPP → baza danych → WordPress → konfiguracja
-✅ **Konfiguracja**: Permalinks, tytuł, opcje główne
-✅ **Treść**: Wpisy/Strony → Kategorie → Tagi
-✅ **Menu**: Budowanie nawigacji
-✅ **Motywy**: Instalacja i dostosowywanie wyglądu
-✅ **Wtyczki**: Dodawanie funkcjonalności
+**Najczęściej używany CMS** - najprostszy dla początkujących
+**Struktura**: Wpisy (dynamiczne) vs Strony (statyczne)
+**Instalacja**: XAMPP → baza danych → WordPress → konfiguracja
+**Konfiguracja**: Permalinks, tytuł, opcje główne
+**Treść**: Wpisy/Strony → Kategorie → Tagi
+**Menu**: Budowanie nawigacji
+**Motywy**: Instalacja i dostosowywanie wyglądu
+**Wtyczki**: Dodawanie funkcjonalności
 
 **Kluczowe różnice od Joomli**: Prostszy, bardziej intuicyjny, lepszy dla blogów i małych stron

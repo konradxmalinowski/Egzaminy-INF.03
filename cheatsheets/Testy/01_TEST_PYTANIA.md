@@ -1,10 +1,10 @@
-# TEST: Pytania Egzaminacyjne INF.03 — Wszystkie Działy
+# TEST: Pytania Egzaminacyjne INF.03 - Wszystkie Działy
 
 > **60 pytań wielokrotnego wyboru** (A/B/C/D) pokrywające całą podstawę programową INF.03.
 
 ---
 
-## DZIAŁ 1: BHP (INF.03.1) — 5 pytań
+## DZIAŁ 1: BHP (INF.03.1) - 5 pytań
 
 ### Pytanie 1
 Który organ sprawuje nadzór nad warunkami pracy w Polsce?
@@ -14,7 +14,7 @@ Który organ sprawuje nadzór nad warunkami pracy w Polsce?
 - C) NFZ (Narodowy Fundusz Zdrowia)
 - D) UDT (Urząd Dozoru Technicznego)
 
-**Odpowiedź: B** — PIP (Państwowa Inspekcja Pracy) nadzoruje przestrzeganie przepisów prawa pracy i BHP. UDT nadzoruje urządzenia techniczne pod ciśnieniem, PIS nadzoruje higienę.
+**Odpowiedź: B** - PIP (Państwowa Inspekcja Pracy) nadzoruje przestrzeganie przepisów prawa pracy i BHP. UDT nadzoruje urządzenia techniczne pod ciśnieniem, PIS nadzoruje higienę.
 
 ---
 
@@ -26,7 +26,7 @@ Co oznacza skrót RKO?
 - C) Roczny Koszt Obsługi
 - D) Regulamin Kontroli Operacyjnej
 
-**Odpowiedź: B** — RKO (Resuscytacja Krążeniowo-Oddechowa) = CPR. Sekwencja: 30 uciśnięć klatki piersiowej + 2 oddechy ratownicze. Uciśnięcia: 5-6 cm głębokości, 100-120/min.
+**Odpowiedź: B** - RKO (Resuscytacja Krążeniowo-Oddechowa) = CPR. Sekwencja: 30 uciśnięć klatki piersiowej + 2 oddechy ratownicze. Uciśnięcia: 5-6 cm głębokości, 100-120/min.
 
 ---
 
@@ -38,7 +38,7 @@ Jaką minimalną temperaturę powinno mieć pomieszczenie biurowe?
 - C) 20°C
 - D) 24°C
 
-**Odpowiedź: B** — Minimalna temperatura w pomieszczeniu pracy biurowej: 18°C (art. 30 Rozporządzenia w sprawie BHP). Przy lekkich pracach fizycznych: 18°C.
+**Odpowiedź: B** - Minimalna temperatura w pomieszczeniu pracy biurowej: 18°C (art. 30 Rozporządzenia w sprawie BHP). Przy lekkich pracach fizycznych: 18°C.
 
 ---
 
@@ -50,7 +50,7 @@ Co to jest ergonomia?
 - C) Nauka o zarządzaniu zasobami ludzkimi
 - D) Nauka o projektowaniu oprogramowania
 
-**Odpowiedź: B** — Ergonomia bada wzajemne relacje między człowiekiem a środowiskiem pracy, by zminimalizować wysiłek i ryzyko urazów.
+**Odpowiedź: B** - Ergonomia bada wzajemne relacje między człowiekiem a środowiskiem pracy, by zminimalizować wysiłek i ryzyko urazów.
 
 ---
 
@@ -62,11 +62,11 @@ Jakie są minimalne przerwy w pracy przy komputerze?
 - C) 15 minut co 2 godziny
 - D) 30 minut po 4 godzinach
 
-**Odpowiedź: B** — Rozporządzenie w sprawie BHP: co najmniej 5-minutowa przerwa po każdej godzinie (lub 10 minut po 50 minutach) pracy przy ekranie monitora.
+**Odpowiedź: B** - Rozporządzenie w sprawie BHP: co najmniej 5-minutowa przerwa po każdej godzinie (lub 10 minut po 50 minutach) pracy przy ekranie monitora.
 
 ---
 
-## DZIAŁ 2: Sieci i Systemy (INF.03.2) — 10 pytań
+## DZIAŁ 2: Sieci i Systemy (INF.03.2) - 10 pytań
 
 ### Pytanie 6
 Ile warstw ma model OSI?
@@ -76,7 +76,7 @@ Ile warstw ma model OSI?
 - C) 6
 - D) 7
 
-**Odpowiedź: D** — Model OSI ma 7 warstw: Fizyczna, Łącza danych, Sieciowa, Transportowa, Sesji, Prezentacji, Aplikacji.
+**Odpowiedź: D** - Model OSI ma 7 warstw: Fizyczna, Łącza danych, Sieciowa, Transportowa, Sesji, Prezentacji, Aplikacji.
 
 ---
 
@@ -88,7 +88,7 @@ Na którym porcie działa protokół HTTPS?
 - C) 443
 - D) 8080
 
-**Odpowiedź: C** — HTTP = port 80, HTTPS = port 443, FTP = port 21, SSH = port 22.
+**Odpowiedź: C** - HTTP = port 80, HTTPS = port 443, FTP = port 21, SSH = port 22.
 
 ---
 
@@ -100,7 +100,7 @@ Co to jest adres IP 192.168.1.1?
 - C) Adres pętli zwrotnej (loopback)
 - D) Adres broadcast
 
-**Odpowiedź: B** — Prywatne zakresy IPv4: 10.0.0.0/8, 172.16.0.0/12, **192.168.0.0/16**. Loopback = 127.0.0.1.
+**Odpowiedź: B** - Prywatne zakresy IPv4: 10.0.0.0/8, 172.16.0.0/12, **192.168.0.0/16**. Loopback = 127.0.0.1.
 
 ---
 
@@ -112,7 +112,7 @@ Ile wynosi 255 w systemie binarnym?
 - C) 11111110
 - D) 11111111
 
-**Odpowiedź: D** — 255 = 128+64+32+16+8+4+2+1 = 2⁸-1 = **11111111₂**
+**Odpowiedź: D** - 255 = 128+64+32+16+8+4+2+1 = 2⁸-1 = **11111111₂**
 
 ---
 
@@ -124,7 +124,7 @@ Co to jest malware?
 - C) Oprogramowanie do monitorowania sieci
 - D) Aktualizacje systemowe
 
-**Odpowiedź: B** — Malware (malicious software) = złośliwe oprogramowanie. Typy: wirus, robak (worm), trojan, ransomware, spyware, adware.
+**Odpowiedź: B** - Malware (malicious software) = złośliwe oprogramowanie. Typy: wirus, robak (worm), trojan, ransomware, spyware, adware.
 
 ---
 
@@ -136,7 +136,7 @@ Co to jest protokół DNS?
 - C) System zamieniający nazwy domen na adresy IP
 - D) Protokół poczty elektronicznej
 
-**Odpowiedź: C** — DNS (Domain Name System) tłumaczy nazwy domenowe (np. google.com) na adresy IP. Port 53.
+**Odpowiedź: C** - DNS (Domain Name System) tłumaczy nazwy domenowe (np. google.com) na adresy IP. Port 53.
 
 ---
 
@@ -148,7 +148,7 @@ Która topologia sieci używa centralnego urządzenia (switch/hub)?
 - C) Topologia gwiazdy (star)
 - D) Topologia siatki (mesh)
 
-**Odpowiedź: C** — W topologii gwiazdy wszystkie urządzenia podłączone są do centralnego switcha/hubu.
+**Odpowiedź: C** - W topologii gwiazdy wszystkie urządzenia podłączone są do centralnego switcha/hubu.
 
 ---
 
@@ -160,7 +160,7 @@ Co to jest RODO?
 - C) Rejestr Ochrony Danych Operacyjnych
 - D) Regulamin Operacyjny Danych Osobistych
 
-**Odpowiedź: B** — RODO = GDPR (General Data Protection Regulation) — unijne rozporządzenie 2016/679 o ochronie danych osobowych.
+**Odpowiedź: B** - RODO = GDPR (General Data Protection Regulation), unijne rozporządzenie 2016/679 o ochronie danych osobowych.
 
 ---
 
@@ -172,7 +172,7 @@ Ile bitów ma adres IPv4?
 - C) 64
 - D) 128
 
-**Odpowiedź: B** — IPv4 = 32 bity = 4 oktety po 8 bitów (np. 192.168.1.1). IPv6 = 128 bitów.
+**Odpowiedź: B** - IPv4 = 32 bity = 4 oktety po 8 bitów (np. 192.168.1.1). IPv6 = 128 bitów.
 
 ---
 
@@ -184,11 +184,11 @@ Co to jest atak phishing?
 - C) Podszywanie się pod zaufaną instytucję, by wyłudzić dane
 - D) Atak na hasła metodą słownikową
 
-**Odpowiedź: C** — Phishing = podszywanie się pod bank, urząd itp. przez fałszywe emaile/strony. DDoS = przeciążenie serwera. SQL Injection = luka w bazie. Brute force = łamanie haseł.
+**Odpowiedź: C** - Phishing = podszywanie się pod bank, urząd itp. przez fałszywe emaile/strony. DDoS = przeciążenie serwera. SQL Injection = luka w bazie. Brute force = łamanie haseł.
 
 ---
 
-## DZIAŁ 3: HTML i CSS (INF.03.3) — 10 pytań
+## DZIAŁ 3: HTML i CSS (INF.03.3) - 10 pytań
 
 ### Pytanie 16
 Który znacznik HTML5 definiuje niezależną, samodzielną treść (np. artykuł blogowy)?
@@ -198,7 +198,7 @@ Który znacznik HTML5 definiuje niezależną, samodzielną treść (np. artykuł
 - C) `<article>`
 - D) `<main>`
 
-**Odpowiedź: C** — `<article>` = niezależna treść która ma sens sama w sobie (post, artykuł, komentarz). `<section>` = tematyczna sekcja strony (może mieć nagłówek).
+**Odpowiedź: C**, `<article>` = niezależna treść która ma sens sama w sobie (post, artykuł, komentarz). `<section>` = tematyczna sekcja strony (może mieć nagłówek).
 
 ---
 
@@ -210,7 +210,7 @@ Jaką wartość atrybutu `type` w `<input>` użyć do pola z datą?
 - C) `type="date"`
 - D) `type="datetime"`
 
-**Odpowiedź: C** — `type="date"` wyświetla natywny picker daty w przeglądarce (format YYYY-MM-DD).
+**Odpowiedź: C**, `type="date"` wyświetla natywny picker daty w przeglądarce (format YYYY-MM-DD).
 
 ---
 
@@ -222,7 +222,7 @@ Co oznacza selektor CSS `.active`?
 - C) Styl dla bieżącego elementu
 - D) Styl dla elementów :focus
 
-**Odpowiedź: B** — `.active` to selektor klasy. Działa na: `<div class="active">`. Nie ma związku z pseudo-klasą `:active`.
+**Odpowiedź: B**, `.active` to selektor klasy. Działa na: `<div class="active">`. Nie ma związku z pseudo-klasą `:active`.
 
 ---
 
@@ -234,7 +234,7 @@ Jaka jest kolejność właściwości w skrótowej formie `margin: 10px 20px 15px
 - C) top, left, bottom, right
 - D) right, top, left, bottom
 
-**Odpowiedź: B** — TRBL: **T**op=10px, **R**ight=20px, **B**ottom=15px, **L**eft=5px. Mnemotechnika: "TRouBLe" (kłopoty).
+**Odpowiedź: B** - TRBL: **T**op=10px, **R**ight=20px, **B**ottom=15px, **L**eft=5px. Mnemotechnika: "TRouBLe" (kłopoty).
 
 ---
 
@@ -246,7 +246,7 @@ Która właściwość CSS tworzy layout z elementami obok siebie (wzorzec egzami
 - C) `position: relative`
 - D) `display: flex`
 
-**Odpowiedź: B** — Egzamin INF.03 używa `float: left` na aside, main, section. Po elementach float wymagane jest `clear: both`.
+**Odpowiedź: B** - Egzamin INF.03 używa `float: left` na aside, main, section. Po elementach float wymagane jest `clear: both`.
 
 ---
 
@@ -258,7 +258,7 @@ Jak ustawić tło pełnoekranowe (cover) na stronie?
 - C) `background: url('bg.jpg') stretch;`
 - D) `background-size: 100%; background: url('bg.jpg');`
 
-**Odpowiedź: B** — `background-size: cover` skaluje obraz aby pokrył cały element (zachowując proporcje, przycinając jeśli potrzeba).
+**Odpowiedź: B**, `background-size: cover` skaluje obraz aby pokrył cały element (zachowując proporcje, przycinając jeśli potrzeba).
 
 ---
 
@@ -270,7 +270,7 @@ Która pseudo-klasa CSS zmienia styl elementu gdy mysz jest nad nim?
 - C) `:visited`
 - D) `:hover`
 
-**Odpowiedź: D** — `:hover` = wskazanie myszą. `:focus` = element aktywny klawiaturą. `:active` = element klikany. `:visited` = odwiedzony link.
+**Odpowiedź: D**, `:hover` = wskazanie myszą. `:focus` = element aktywny klawiaturą. `:active` = element klikany. `:visited` = odwiedzony link.
 
 ---
 
@@ -282,7 +282,7 @@ Co to jest Flexbox CSS?
 - C) System pozycjonowania absolutnego
 - D) Model animacji CSS
 
-**Odpowiedź: B** — Flexbox = jednowymiarowy model układu (wiersz lub kolumna). CSS Grid = dwuwymiarowy (wiersze I kolumny).
+**Odpowiedź: B** - Flexbox = jednowymiarowy model układu (wiersz lub kolumna). CSS Grid = dwuwymiarowy (wiersze I kolumny).
 
 ---
 
@@ -294,7 +294,7 @@ Co oznacza `box-sizing: border-box`?
 - C) Box ma zaokrąglone rogi
 - D) Box jest niewidoczny poza ekranem
 
-**Odpowiedź: B** — Domyślnie (`content-box`) width = tylko content. Z `border-box` width = content + padding + border. Ułatwia obliczenia szerokości.
+**Odpowiedź: B** - Domyślnie (`content-box`) width = tylko content. Z `border-box` width = content + padding + border. Ułatwia obliczenia szerokości.
 
 ---
 
@@ -306,11 +306,11 @@ Który breakpoint CSS odpowiada urządzeniom mobilnym (ekran do 480px)?
 - C) `@media (max-width: 480px)`
 - D) `@media mobile { }`
 
-**Odpowiedź: C** — `max-width: 480px` = reguła aktywna gdy szerokość ≤ 480px (mobile). `min-width: 480px` = aktywna gdy ≥ 480px (wszystko poza mobile).
+**Odpowiedź: C**, `max-width: 480px` = reguła aktywna gdy szerokość ≤ 480px (mobile). `min-width: 480px` = aktywna gdy ≥ 480px (wszystko poza mobile).
 
 ---
 
-## DZIAŁ 4: JavaScript (INF.03.3) — 5 pytań
+## DZIAŁ 4: JavaScript (INF.03.3) - 5 pytań
 
 ### Pytanie 26
 Jak w JavaScript pobrać element HTML o id="menu"?
@@ -320,7 +320,7 @@ Jak w JavaScript pobrać element HTML o id="menu"?
 - C) `document.findById("menu")`
 - D) `document.select("#menu")`
 
-**Odpowiedź: B** — `getElementById("id")` lub `querySelector("#id")`. Zwraca element DOM lub null jeśli nie istnieje.
+**Odpowiedź: B**, `getElementById("id")` lub `querySelector("#id")`. Zwraca element DOM lub null jeśli nie istnieje.
 
 ---
 
@@ -332,7 +332,7 @@ Co robi `event.preventDefault()` w obsłudze eventu?
 - C) Usuwa event listener
 - D) Resetuje formularz
 
-**Odpowiedź: B** — `preventDefault()` zatrzymuje domyślne zachowanie (submit formularza, otwieranie linku). `stopPropagation()` zatrzymuje bąblowanie eventu.
+**Odpowiedź: B**, `preventDefault()` zatrzymuje domyślne zachowanie (submit formularza, otwieranie linku). `stopPropagation()` zatrzymuje bąblowanie eventu.
 
 ---
 
@@ -344,7 +344,7 @@ Co zwraca `typeof null` w JavaScript?
 - C) "object"
 - D) "boolean"
 
-**Odpowiedź: C** — To znany bug JavaScript: `typeof null === "object"`. Prawidłowa kontrola: `value === null`.
+**Odpowiedź: C** - To znany bug JavaScript: `typeof null === "object"`. Prawidłowa kontrola: `value === null`.
 
 ---
 
@@ -356,7 +356,7 @@ Jak dodać element `<li>` na koniec listy `<ul id="lista">`?
 - C) `const li = document.createElement("li"); li.textContent = "Nowy"; document.getElementById("lista").appendChild(li);`
 - D) Odpowiedzi B i C są poprawne
 
-**Odpowiedź: D** — Obie metody działają. Opcja C jest bezpieczniejsza (unika XSS przy textContent). Opcja B może powodować problemy gdy lista zawiera eventy.
+**Odpowiedź: D** - Obie metody działają. Opcja C jest bezpieczniejsza (unika XSS przy textContent). Opcja B może powodować problemy gdy lista zawiera eventy.
 
 ---
 
@@ -368,11 +368,11 @@ Co to jest AJAX?
 - C) Framework CSS
 - D) Protokół komunikacji sieciowej
 
-**Odpowiedź: B** — AJAX (Asynchronous JavaScript and XML) = asynchroniczna komunikacja z serwerem. Dziś używa się `fetch()` API lub `$.ajax()` jQuery.
+**Odpowiedź: B** - AJAX (Asynchronous JavaScript and XML) = asynchroniczna komunikacja z serwerem. Dziś używa się `fetch()` API lub `$.ajax()` jQuery.
 
 ---
 
-## DZIAŁ 5: Bazy Danych SQL (INF.03.4) — 15 pytań
+## DZIAŁ 5: Bazy Danych SQL (INF.03.4) - 15 pytań
 
 ### Pytanie 31
 Co to jest klucz główny (PRIMARY KEY)?
@@ -382,7 +382,7 @@ Co to jest klucz główny (PRIMARY KEY)?
 - C) Pierwsza kolumna w tabeli
 - D) Kolumna z numerem porządkowym
 
-**Odpowiedź: B** — PRIMARY KEY = unikalny, NOT NULL identyfikator rekordu. Może być jeden na tabelę. Często z AUTO_INCREMENT.
+**Odpowiedź: B** - PRIMARY KEY = unikalny, NOT NULL identyfikator rekordu. Może być jeden na tabelę. Często z AUTO_INCREMENT.
 
 ---
 
@@ -390,11 +390,11 @@ Co to jest klucz główny (PRIMARY KEY)?
 Co to jest klucz obcy (FOREIGN KEY)?
 
 - A) Klucz dostępu z zewnętrznego serwera
-- B) Kolumna referująca PRIMARY KEY innej tabeli — tworzy relację
+- B) Kolumna referująca PRIMARY KEY innej tabeli, tworzy relację
 - C) Dodatkowy klucz zapasowy
 - D) Indeks na kolumnie tekstowej
 
-**Odpowiedź: B** — FK wskazuje na PK innej tabeli (lub tej samej). Zapewnia integralność referencyjną — nie można wstawić wartości FK która nie istnieje w tabeli rodzica.
+**Odpowiedź: B** - FK wskazuje na PK innej tabeli (lub tej samej). Zapewnia integralność referencyjną, nie można wstawić wartości FK która nie istnieje w tabeli rodzica.
 
 ---
 
@@ -406,7 +406,7 @@ Jaka jest różnica między DELETE a TRUNCATE?
 - C) Są identyczne
 - D) TRUNCATE działa tylko na InnoDB
 
-**Odpowiedź: B** — `DELETE FROM tabela WHERE ...` = może usuwać wybrane wiersze, można ROLLBACK. `TRUNCATE TABLE tabela` = usuwa wszystkie wiersze, szybszy, resetuje AUTO_INCREMENT, nie można ROLLBACK.
+**Odpowiedź: B**, `DELETE FROM tabela WHERE ...` = może usuwać wybrane wiersze, można ROLLBACK. `TRUNCATE TABLE tabela` = usuwa wszystkie wiersze, szybszy, resetuje AUTO_INCREMENT, nie można ROLLBACK.
 
 ---
 
@@ -418,7 +418,7 @@ Co zwraca `SELECT COUNT(*) FROM potrawy WHERE idRodzaje = 1`?
 - C) Liczbę potraw należących do rodzaju o id=1
 - D) Listę potraw z rodzaju 1
 
-**Odpowiedź: C** — `COUNT(*)` zlicza wiersze spełniające warunek WHERE. Bez WHERE = wszystkie wiersze tabeli.
+**Odpowiedź: C**, `COUNT(*)` zlicza wiersze spełniające warunek WHERE. Bez WHERE = wszystkie wiersze tabeli.
 
 ---
 
@@ -430,7 +430,7 @@ Które normalne formy są stosowane przy projektowaniu baz? (od najważniejszych
 - C) A, B, C (formy literowe)
 - D) Basic, Advanced, Expert
 
-**Odpowiedź: A** — 1NF (brak powtarzających się grup), 2NF (brak częściowych zależności), 3NF (brak tranzytywnych zależności). Dodatkowo: BCNF, 4NF.
+**Odpowiedź: A** - 1NF (brak powtarzających się grup), 2NF (brak częściowych zależności), 3NF (brak tranzytywnych zależności). Dodatkowo: BCNF, 4NF.
 
 ---
 
@@ -442,7 +442,7 @@ W jakiej normalnej formie jest tabela jeśli każda kolumna nie-kluczowa zależy
 - C) 3NF
 - D) BCNF
 
-**Odpowiedź: B** — 2NF eliminuje częściowe zależności funkcyjne. Ważne gdy klucz główny jest złożony (z kilku kolumn).
+**Odpowiedź: B** - 2NF eliminuje częściowe zależności funkcyjne. Ważne gdy klucz główny jest złożony (z kilku kolumn).
 
 ---
 
@@ -454,7 +454,7 @@ Które zapytanie SQL wyświetla potrawy których nazwa zawiera "barszcz"?
 - C) `SELECT * FROM potrawy WHERE nazwa LIKE '%barszcz%';`
 - D) `SELECT * FROM potrawy WHERE nazwa IN 'barszcz';`
 
-**Odpowiedź: C** — `LIKE '%wzorzec%'` = zawiera. `%` to wildcard (dowolna ilość znaków). `_` = dokładnie jeden znak.
+**Odpowiedź: C**, `LIKE '%wzorzec%'` = zawiera. `%` to wildcard (dowolna ilość znaków). `_` = dokładnie jeden znak.
 
 ---
 
@@ -462,11 +462,11 @@ Które zapytanie SQL wyświetla potrawy których nazwa zawiera "barszcz"?
 Co to jest transakcja w SQL?
 
 - A) Opłata za użycie bazy danych
-- B) Sekwencja operacji traktowana jako jedna całość — albo wszystkie wykonane, albo żadna
+- B) Sekwencja operacji traktowana jako jedna całość, albo wszystkie wykonane, albo żadna
 - C) Polecenie aktualizacji wielu rekordów
 - D) Automatyczna kopia zapasowa
 
-**Odpowiedź: B** — Transakcja: START TRANSACTION → operacje → COMMIT (zatwierdź) lub ROLLBACK (cofnij). Właściwości ACID: Atomicity, Consistency, Isolation, Durability.
+**Odpowiedź: B** - Transakcja: START TRANSACTION → operacje → COMMIT (zatwierdź) lub ROLLBACK (cofnij). Właściwości ACID: Atomicity, Consistency, Isolation, Durability.
 
 ---
 
@@ -478,7 +478,7 @@ Co to jest widok (VIEW) w SQL?
 - C) Kopia zapasowa tabeli
 - D) Indeks na kolumnie
 
-**Odpowiedź: B** — `CREATE VIEW nazwa AS SELECT ...`. Widok zachowuje się jak tabela ale nie przechowuje danych — każde odpytanie widoku wykonuje zapytanie bazowe.
+**Odpowiedź: B**, `CREATE VIEW nazwa AS SELECT ...`. Widok zachowuje się jak tabela ale nie przechowuje danych, każde odpytanie widoku wykonuje zapytanie bazowe.
 
 ---
 
@@ -490,7 +490,7 @@ Który silnik MySQL obsługuje klucze obce (FOREIGN KEY)?
 - C) InnoDB
 - D) CSV
 
-**Odpowiedź: C** — Tylko InnoDB obsługuje FK, transakcje i ACID. MyISAM jest szybszy przy odczycie ale nie obsługuje FK.
+**Odpowiedź: C** - Tylko InnoDB obsługuje FK, transakcje i ACID. MyISAM jest szybszy przy odczycie ale nie obsługuje FK.
 
 ---
 
@@ -502,7 +502,7 @@ Co robi `ON DELETE CASCADE` w definicji klucza obcego?
 - C) Ustawia wartość FK na NULL gdy rodzic usunięty
 - D) Tworzy kopię rekordu przed usunięciem
 
-**Odpowiedź: B** — `CASCADE` = kaskadowe usunięcie/aktualizacja. `RESTRICT` = blokuje operację. `SET NULL` = ustawia FK na NULL.
+**Odpowiedź: B**, `CASCADE` = kaskadowe usunięcie/aktualizacja. `RESTRICT` = blokuje operację. `SET NULL` = ustawia FK na NULL.
 
 ---
 
@@ -514,7 +514,7 @@ Jaka jest różnica między `CHAR(10)` a `VARCHAR(10)`?
 - C) Nie ma różnicy
 - D) VARCHAR jest starszy, CHAR nowszy
 
-**Odpowiedź: B** — `CHAR(10)` zawsze zajmuje 10 bajtów (uzupełnia spacjami). `VARCHAR(10)` zajmuje tyle ile tekst + 1-2 bajty nagłówka. CHAR szybszy przy stałych długościach (kody pocztowe, kody krajów).
+**Odpowiedź: B**, `CHAR(10)` zawsze zajmuje 10 bajtów (uzupełnia spacjami). `VARCHAR(10)` zajmuje tyle ile tekst + 1-2 bajty nagłówka. CHAR szybszy przy stałych długościach (kody pocztowe, kody krajów).
 
 ---
 
@@ -526,7 +526,7 @@ Co to jest indeks w bazie danych?
 - C) Lista wszystkich tabel w bazie
 - D) Kopia tabeli do backupu
 
-**Odpowiedź: B** — Indeks przyspiesza wyszukiwanie kosztem miejsca i wolniejszego INSERT/UPDATE. PRIMARY KEY automatycznie tworzy indeks.
+**Odpowiedź: B** - Indeks przyspiesza wyszukiwanie kosztem miejsca i wolniejszego INSERT/UPDATE. PRIMARY KEY automatycznie tworzy indeks.
 
 ---
 
@@ -534,11 +534,11 @@ Co to jest indeks w bazie danych?
 Co to jest diagram E-R?
 
 - A) Diagram przepływu danych w aplikacji
-- B) Diagram Entity-Relationship — graficzne przedstawienie struktury bazy danych
+- B) Diagram Entity-Relationship, graficzne przedstawienie struktury bazy danych
 - C) Diagram architektury serwera
 - D) Schemat sieci komputerowej
 
-**Odpowiedź: B** — Diagram E-R (Chen, UML, Crow's Foot) przedstawia encje (tabele), ich atrybuty i relacje (1:1, 1:N, M:N) między nimi.
+**Odpowiedź: B** - Diagram E-R (Chen, UML, Crow's Foot) przedstawia encje (tabele), ich atrybuty i relacje (1:1, 1:N, M:N) między nimi.
 
 ---
 
@@ -550,11 +550,11 @@ Które polecenie SQL nadaje użytkownikowi uprawnienia?
 - C) `GRANT SELECT ON baza.* TO 'user'@'localhost';`
 - D) `ADD PERMISSION SELECT TO user;`
 
-**Odpowiedź: C** — DCL (Data Control Language): `GRANT` nadaje uprawnienia, `REVOKE` odbiera. Po GRANT wymagane `FLUSH PRIVILEGES`.
+**Odpowiedź: C** - DCL (Data Control Language): `GRANT` nadaje uprawnienia, `REVOKE` odbiera. Po GRANT wymagane `FLUSH PRIVILEGES`.
 
 ---
 
-## DZIAŁ 6: PHP (INF.03.5) — 10 pytań
+## DZIAŁ 6: PHP (INF.03.5) - 10 pytań
 
 ### Pytanie 46
 Jak w PHP sprawdzić czy zmienna `$_GET['id']` istnieje?
@@ -564,7 +564,7 @@ Jak w PHP sprawdzić czy zmienna `$_GET['id']` istnieje?
 - C) `if (exists($_GET['id']))`
 - D) `if ($_GET['id'])`
 
-**Odpowiedź: B** — `isset()` zwraca true jeśli zmienna istnieje i nie jest NULL. Opcja D zadziała ale rzuci Notice jeśli 'id' nie istnieje.
+**Odpowiedź: B**, `isset()` zwraca true jeśli zmienna istnieje i nie jest NULL. Opcja D zadziała ale rzuci Notice jeśli 'id' nie istnieje.
 
 ---
 
@@ -572,23 +572,23 @@ Jak w PHP sprawdzić czy zmienna `$_GET['id']` istnieje?
 Co robi `session_start()` w PHP?
 
 - A) Tworzy nową sesję tylko jeśli użytkownik jest zalogowany
-- B) Inicjuje lub kontynuuje istniejącą sesję — musi być przed jakimkolwiek outputem
+- B) Inicjuje lub kontynuuje istniejącą sesję, musi być przed jakimkolwiek outputem
 - C) Uruchamia serwer sesji PHP
 - D) Czyści wszystkie sesje
 
-**Odpowiedź: B** — `session_start()` MUSI być wywołane przed `echo`, HTML, itp. Wysyła nagłówek HTTP z identyfikatorem sesji.
+**Odpowiedź: B**, `session_start()` MUSI być wywołane przed `echo`, HTML, itp. Wysyła nagłówek HTTP z identyfikatorem sesji.
 
 ---
 
 ### Pytanie 48
 Która metoda HTTP jest bezpieczniejsza do wysyłania haseł?
 
-- A) GET — bo jest zaszyfrowane
-- B) POST — dane nie są widoczne w URL (ale bez HTTPS dalej niezaszyfrowane)
-- C) PUT — dedykowane do haseł
+- A) GET, bo jest zaszyfrowane
+- B) POST, dane nie są widoczne w URL (ale bez HTTPS dalej niezaszyfrowane)
+- C) PUT, dedykowane do haseł
 - D) Obie są tak samo bezpieczne
 
-**Odpowiedź: B** — POST nie wysyła danych w URL (nie widać w historii, logach). GET widoczne w URL, historii, logach serwera. Oba wymagają HTTPS do prawdziwego bezpieczeństwa.
+**Odpowiedź: B** - POST nie wysyła danych w URL (nie widać w historii, logach). GET widoczne w URL, historii, logach serwera. Oba wymagają HTTPS do prawdziwego bezpieczeństwa.
 
 ---
 
@@ -600,7 +600,7 @@ Co robi `$polaczenie->real_escape_string($tekst)` w PHP MySQLi?
 - C) Usuwa HTML z tekstu
 - D) Konwertuje tekst na UTF-8
 
-**Odpowiedź: B** — Escapuje: `'`, `"`, `\`, `\0`, `\n`. Bezpieczniejsze: prepared statements z `bind_param()`.
+**Odpowiedź: B** - Escapuje: `'`, `"`, `\`, `\0`, `\n`. Bezpieczniejsze: prepared statements z `bind_param()`.
 
 ---
 
@@ -612,7 +612,7 @@ Jak wyświetlić zmienną `$imie` w PHP wewnątrz tekstu HTML?
 - C) `${imie}`
 - D) Odpowiedzi A i B są poprawne
 
-**Odpowiedź: B** — `echo` + `htmlspecialchars()` = bezpieczne wyświetlenie (chroni przed XSS). Sam `echo $imie` działa ale może być niebezpieczny jeśli $imie zawiera `<script>`.
+**Odpowiedź: B**, `echo` + `htmlspecialchars()` = bezpieczne wyświetlenie (chroni przed XSS). Sam `echo $imie` działa ale może być niebezpieczny jeśli $imie zawiera `<script>`.
 
 ---
 
@@ -624,7 +624,7 @@ Co oznacza `$_FILES['zdjecie']['error'] === 0` w PHP?
 - C) Plik przesłany pomyślnie (UPLOAD_ERR_OK = 0)
 - D) Brak pliku
 
-**Odpowiedź: C** — `UPLOAD_ERR_OK = 0` = sukces. Inne: 1 = za duży (php.ini), 2 = za duży (HTML form), 3 = częściowy upload, 4 = brak pliku.
+**Odpowiedź: C**, `UPLOAD_ERR_OK = 0` = sukces. Inne: 1 = za duży (php.ini), 2 = za duży (HTML form), 3 = częściowy upload, 4 = brak pliku.
 
 ---
 
@@ -636,7 +636,7 @@ Jaki nagłówek PHP wysyłamy przed zwróceniem danych JSON?
 - C) `header('Data-Type: json');`
 - D) `header('Return: json');`
 
-**Odpowiedź: B** — `header('Content-Type: application/json; charset=utf-8')` informuje przeglądarkę/JS że odpowiedź to JSON.
+**Odpowiedź: B**, `header('Content-Type: application/json; charset=utf-8')` informuje przeglądarkę/JS że odpowiedź to JSON.
 
 ---
 
@@ -648,7 +648,7 @@ Co to jest SQL Injection?
 - C) Metoda tworzenia kopii bazy danych
 - D) Błąd składni SQL
 
-**Odpowiedź: B** — SQL Injection: `' OR '1'='1` w polu logowania obchodzi autoryzację. Ochrona: prepared statements, intval() dla liczb, real_escape_string().
+**Odpowiedź: B** - SQL Injection: `' OR '1'='1` w polu logowania obchodzi autoryzację. Ochrona: prepared statements, intval() dla liczb, real_escape_string().
 
 ---
 
@@ -660,7 +660,7 @@ Jak PHP przekierowuje użytkownika na inną stronę?
 - C) `php_redirect("strona.php");`
 - D) `goto("strona.php");`
 
-**Odpowiedź: B** — `header("Location: ...")` wysyła nagłówek HTTP 302. MUSI być przed jakimkolwiek outputem. `exit` po header() aby zatrzymać wykonanie skryptu.
+**Odpowiedź: B**, `header("Location: ...")` wysyła nagłówek HTTP 302. MUSI być przed jakimkolwiek outputem. `exit` po header() aby zatrzymać wykonanie skryptu.
 
 ---
 
@@ -672,11 +672,11 @@ Jak w PHP zahashować hasło bezpiecznie?
 - C) `password_hash($_POST['haslo'], PASSWORD_BCRYPT)`
 - D) `base64_encode($_POST['haslo'])`
 
-**Odpowiedź: C** — `password_hash()` z PASSWORD_BCRYPT używa bcrypt z solą. MD5 i SHA1 są kryptograficznie złamane (nie używaj do haseł). Base64 = enkodowanie, nie haszowanie.
+**Odpowiedź: C**, `password_hash()` z PASSWORD_BCRYPT używa bcrypt z solą. MD5 i SHA1 są kryptograficznie złamane (nie używaj do haseł). Base64 = enkodowanie, nie haszowanie.
 
 ---
 
-## DZIAŁ 7: CMS — WordPress i Joomla (INF.03.3) — 5 pytań
+## DZIAŁ 7: CMS - WordPress i Joomla (INF.03.3) - 5 pytań
 
 ### Pytanie 56
 Jaka jest różnica między "Wpisem" a "Stroną" w WordPress?
@@ -686,7 +686,7 @@ Jaka jest różnica między "Wpisem" a "Stroną" w WordPress?
 - C) Wpisy mają CSS, strony nie
 - D) Strony są płatne, wpisy darmowe
 
-**Odpowiedź: B** — Posts (wpisy) = chronologiczne, kategorie, tagi. Pages (strony) = hierarchiczne, statyczne. To podstawowa różnica w WordPress.
+**Odpowiedź: B** - Posts (wpisy) = chronologiczne, kategorie, tagi. Pages (strony) = hierarchiczne, statyczne. To podstawowa różnica w WordPress.
 
 ---
 
@@ -698,7 +698,7 @@ Co to są wtyczki w WordPress?
 - C) Pliki konfiguracyjne serwera
 - D) Skróty klawiaturowe edytora
 
-**Odpowiedź: B** — Plugins = rozszerzenia funkcjonalności. Themes = wygląd. Popularne: Yoast SEO, WooCommerce, Contact Form 7.
+**Odpowiedź: B** - Plugins = rozszerzenia funkcjonalności. Themes = wygląd. Popularne: Yoast SEO, WooCommerce, Contact Form 7.
 
 ---
 
@@ -710,7 +710,7 @@ W jakim folderze na serwerze umieszczamy WordPress przy lokalnej instalacji w XA
 - C) `C:\xampp\htdocs\wordpress\`
 - D) `C:\xampp\php\`
 
-**Odpowiedź: C** — XAMPP: pliki stron w `htdocs/`. MAMP (Mac): w `htdocs/`. Dostęp: `http://localhost/wordpress/`.
+**Odpowiedź: C** - XAMPP: pliki stron w `htdocs/`. MAMP (Mac): w `htdocs/`. Dostęp: `http://localhost/wordpress/`.
 
 ---
 
@@ -722,7 +722,7 @@ Czym jest motyw (theme) w WordPress?
 - C) Kategorią wpisów
 - D) Rodzajem użytkownika
 
-**Odpowiedź: B** — Theme = szablony PHP + CSS + JS kontrolujące prezentację. Można instalować gotowe (wp-admin → Wygląd → Motywy) lub tworzyć własne.
+**Odpowiedź: B** - Theme = szablony PHP + CSS + JS kontrolujące prezentację. Można instalować gotowe (wp-admin → Wygląd → Motywy) lub tworzyć własne.
 
 ---
 
@@ -734,7 +734,7 @@ Jakie są główne komponenty Joomla (odpowiedniki WordPress)?
 - C) Tematy, Artykuły, Rozszerzenia
 - D) Apps, Themes, Widgets
 
-**Odpowiedź: B** — Joomla: **Komponenty** (duże funkcje, np. sklep), **Moduły** (bloki na stronie, np. menu, login), **Wtyczki** (małe rozszerzenia, eventy). WordPress: motyw + wtyczki.
+**Odpowiedź: B** - Joomla: **Komponenty** (duże funkcje, np. sklep), **Moduły** (bloki na stronie, np. menu, login), **Wtyczki** (małe rozszerzenia, eventy). WordPress: motyw + wtyczki.
 
 ---
 

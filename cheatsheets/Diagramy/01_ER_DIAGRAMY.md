@@ -1,4 +1,4 @@
-# Diagramy E-R (Entity-Relationship) — INF.03 Technik Programista
+# Diagramy E-R (Entity-Relationship) - INF.03 Technik Programista
 
 > Diagramy encja-relacja (E-R) opisują strukturę bazy danych: jakie tabele istnieją,
 > jakie mają kolumny i jak są ze sobą powiązane przez klucze obce (FK).
@@ -15,7 +15,7 @@
 6. [Schemat bazy E-SKLEP](#6-schemat-bazy-e-sklep)
 7. [Schemat bazy SZKOLA](#7-schemat-bazy-szkola)
 8. [Jak czytać relacje z SQL](#8-jak-czytac-relacje-z-sql)
-9. [Typy relacji — podsumowanie](#9-typy-relacji-podsumowanie)
+9. [Typy relacji, podsumowanie](#9-typy-relacji-podsumowanie)
 
 ---
 
@@ -61,7 +61,7 @@ o<          zero lub wiele (opcjonalny wiele)
 
 ## 2. NOTACJA CROW'S FOOT W ASCII
 
-> Crow's Foot (kurza łapka) — najpopularniejsza notacja E-R używana w egzaminach.
+> Crow's Foot (kurza łapka), najpopularniejsza notacja E-R używana w egzaminach.
 > Końcówki linii relacji pokazują liczność po każdej stronie.
 
 ```
@@ -144,19 +144,19 @@ Zapis: >------< (wiele do wielu przez tabelę łączącą)
 
 ## 3. NOTACJA CHENA W ASCII
 
-> Notacja Chena — historyczna, używana w teorii. Prostokąty = encje,
+> Notacja Chena, historyczna, używana w teorii. Prostokąty = encje,
 > elipsy = atrybuty, romby = relacje.
 
 ```
 SYMBOLE NOTACJI CHENA:
 ======================
 
-  [ENCJA]         — prostokąt = encja (tabela)
-  (atrybut)       — elipsa = atrybut (kolumna)
-  <RELACJA>       — romb = relacja między encjami
-  (PK_atrybut)    — atrybut podkreślony = klucz główny (oznaczamy jako PK)
+  [ENCJA]         - prostokąt = encja (tabela)
+  (atrybut)       - elipsa = atrybut (kolumna)
+  <RELACJA>       - romb = relacja między encjami
+  (PK_atrybut)    - atrybut podkreślony = klucz główny (oznaczamy jako PK)
 
-PRZYKŁAD — baza SZKOŁA w notacji Chena:
+PRZYKŁAD, baza SZKOŁA w notacji Chena:
 
          (idUcznia)   (imie)   (nazwisko)
               |          |          |
@@ -171,7 +171,7 @@ PRZYKŁAD — baza SZKOŁA w notacji Chena:
                     |
               (nazwa_klasy)
 
-PRZYKŁAD — relacja M:N w notacji Chena:
+PRZYKŁAD, relacja M:N w notacji Chena:
 
     [STUDENT]---<ZAPISANY_NA>---[KURS]
          1               N
@@ -256,16 +256,16 @@ OPIS RELACJI:
   Implementacja: tabela pośrednia POTRAWY_SKLADNIKI z kluczem złożonym.
 ```
 
-### 4.3 SQL — CREATE TABLE dla bazy PRZEPISY
+### 4.3 SQL - CREATE TABLE dla bazy PRZEPISY
 
 ```sql
--- Tabela bez zależności — tworzona pierwsza
+-- Tabela bez zależności, tworzona pierwsza
 CREATE TABLE rodzaje (
     idRodzaje INT PRIMARY KEY AUTO_INCREMENT,
     rodzaj    VARCHAR(50) NOT NULL
 );
 
--- Tabela bez zależności — tworzona pierwsza
+-- Tabela bez zależności, tworzona pierwsza
 CREATE TABLE skladniki (
     idSkladniki INT PRIMARY KEY AUTO_INCREMENT,
     skladnik    VARCHAR(100) NOT NULL
@@ -280,7 +280,7 @@ CREATE TABLE potrawy (
     FOREIGN KEY (idRodzaje) REFERENCES rodzaje(idRodzaje)
 );
 
--- Tabela łącząca M:N — tworzona ostatnia
+-- Tabela łącząca M:N, tworzona ostatnia
 CREATE TABLE potrawy_skladniki (
     idPotrawy   INT NOT NULL,
     idSkladniki INT NOT NULL,
@@ -299,7 +299,7 @@ TWORZENIE (od niezależnych do zależnych):
   3. potrawy          (FK -> rodzaje)
   4. potrawy_skladniki (FK -> potrawy, skladniki)
 
-USUWANIE (odwrotna kolejność — najpierw zależne):
+USUWANIE (odwrotna kolejność, najpierw zależne):
   1. DROP TABLE potrawy_skladniki;
   2. DROP TABLE potrawy;
   3. DROP TABLE skladniki;
@@ -372,10 +372,10 @@ OPIS RELACJI:
   Każdy pomiar dotyczy jednego miesiąca.
 
 UWAGA: Tabela POMIARY ma DWA klucze obce (idMiasto i idMiesiace).
-       Jest "centrum" schematu — łączy ze sobą 3 pozostałe tabele.
+       Jest "centrum" schematu, łączy ze sobą 3 pozostałe tabele.
 ```
 
-### 5.3 SQL — CREATE TABLE dla bazy POGODA
+### 5.3 SQL - CREATE TABLE dla bazy POGODA
 
 ```sql
 CREATE TABLE wojewodztwa (
@@ -434,7 +434,7 @@ POMIARY:     Warszawa/Styczeń: 2.5°C, 1013 hPa
 
 ## 6. SCHEMAT BAZY E-SKLEP
 
-> Przykładowy schemat typowego sklepu internetowego — często pojawia się
+> Przykładowy schemat typowego sklepu internetowego, często pojawia się
 > na egzaminach jako zadanie projektowe.
 
 ### 6.1 Diagram E-R
@@ -491,7 +491,7 @@ OPIS WSZYSTKICH RELACJI:
     -> Tabela pośrednia: ZAMOWIENIA_PRODUKTY
 ```
 
-### 6.2 SQL — CREATE TABLE dla E-SKLEP
+### 6.2 SQL - CREATE TABLE dla E-SKLEP
 
 ```sql
 CREATE TABLE kategorie (
@@ -543,7 +543,7 @@ CREATE TABLE zamowienia_produkty (
 
 ## 7. SCHEMAT BAZY SZKOLA
 
-> Przykładowy schemat systemu szkolnego — typowe zadanie egzaminacyjne.
+> Przykładowy schemat systemu szkolnego, typowe zadanie egzaminacyjne.
 
 ### 7.1 Diagram E-R
 
@@ -593,13 +593,13 @@ OPIS RELACJI:
     Do jednej klasy należy wielu uczniów.
     Każdy uczeń należy do jednej klasy.
 
-  UCZNIOWIE (M:N) PRZEDMIOTY — przez OCENY
+  UCZNIOWIE (M:N) PRZEDMIOTY, przez OCENY
     Jeden uczeń ma oceny z wielu przedmiotów.
     Z jednego przedmiotu oceny ma wielu uczniów.
     -> Tabela OCENY łączy uczniów z przedmiotami.
 ```
 
-### 7.2 SQL — CREATE TABLE dla SZKOLA
+### 7.2 SQL - CREATE TABLE dla SZKOLA
 
 ```sql
 CREATE TABLE nauczyciele (
@@ -718,7 +718,7 @@ Odczyt:
   - Relacja: PRACOWNICY (1) -----> (1) SZCZEGOLY_PRACOWNIKA
 ```
 
-### 8.4 Tabela decyzyjna — rozpoznawanie relacji
+### 8.4 Tabela decyzyjna: rozpoznawanie relacji
 
 ```
 +------------------------------------------+-------------------+
@@ -733,7 +733,7 @@ Odczyt:
 
 ---
 
-## 9. TYPY RELACJI — PODSUMOWANIE
+## 9. TYPY RELACJI - PODSUMOWANIE
 
 ### 9.1 Szybka ściągawka
 
@@ -808,10 +808,10 @@ NARUSZENIE:
   -> BLAD! Naruszenie integralności referencyjnej.
 
 OPCJE ON DELETE / ON UPDATE:
-  RESTRICT  — zabroń usunięcia rekordu, na który wskazuje FK (domyślne)
-  CASCADE   — usuń/zaktualizuj rekordy zależne automatycznie
-  SET NULL  — ustaw FK na NULL przy usunięciu referenced
-  NO ACTION — jak RESTRICT, sprawdzane na koncu transakcji
+  RESTRICT  - zabroń usunięcia rekordu, na który wskazuje FK (domyślne)
+  CASCADE   - usuń/zaktualizuj rekordy zależne automatycznie
+  SET NULL  - ustaw FK na NULL przy usunięciu referenced
+  NO ACTION, jak RESTRICT, sprawdzane na koncu transakcji
 
 PRZYKŁAD:
   FOREIGN KEY (id_kli) REFERENCES klienci(id_kli)
@@ -821,5 +821,5 @@ PRZYKŁAD:
 
 ---
 
-*Plik wygenerowany dla kursu INF.03 — Technik Programista*
+*Plik wygenerowany dla kursu INF.03 - Technik Programista*
 *Dotyczy: egzaminy 2026-01-07, 2026-01-10 oraz materiał ogólny*

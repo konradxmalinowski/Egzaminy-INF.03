@@ -46,7 +46,7 @@ CREATE TABLE potrawy_skladniki (
 );
 ```
 
-### Dane testowe — baza `przepisy`
+### Dane testowe: baza `przepisy`
 
 ```sql
 USE przepisy;
@@ -169,7 +169,7 @@ CREATE TABLE pomiary (
 );
 ```
 
-### Dane testowe — baza `pogoda`
+### Dane testowe: baza `pogoda`
 
 ```sql
 USE pogoda;
@@ -214,7 +214,7 @@ INSERT INTO pomiary (temperatura, cisnienie, wilgotnosc, idMiasto, idMiesiace) V
 
 ---
 
-## POZIOM 1 — SELECT podstawowy
+## POZIOM 1 - SELECT podstawowy
 
 ---
 
@@ -222,7 +222,7 @@ INSERT INTO pomiary (temperatura, cisnienie, wilgotnosc, idMiasto, idMiesiace) V
 
 **Treść:** Wyświetl wszystkie rekordy z tabeli `potrawy`. Pokaż wszystkie kolumny.
 
-**Wskazówka:** Użyj `SELECT *` — gwiazdka wybiera wszystkie kolumny.
+**Wskazówka:** Użyj `SELECT *`, gwiazdka wybiera wszystkie kolumny.
 
 **Rozwiązanie:**
 ```sql
@@ -252,7 +252,7 @@ WHERE czas_przygotowania < 30;
 ```
 
 **Wyjaśnienie:**
-`WHERE czas_przygotowania < 30` filtruje wiersze — pozostaną tylko te, gdzie wartość w kolumnie `czas_przygotowania` jest mniejsza niż 30. Operatory porównania w SQL: `=`, `<`, `>`, `<=`, `>=`, `<>` (różne od).
+`WHERE czas_przygotowania < 30` filtruje wiersze, pozostaną tylko te, gdzie wartość w kolumnie `czas_przygotowania` jest mniejsza niż 30. Operatory porównania w SQL: `=`, `<`, `>`, `<=`, `>=`, `<>` (różne od).
 
 ---
 
@@ -260,7 +260,7 @@ WHERE czas_przygotowania < 30;
 
 **Treść:** Wyświetl `idSkladniki`, `skladnik` i `jednostka` ze wszystkich składników. Posortuj wyniki alfabetycznie według nazwy składnika.
 
-**Wskazówka:** Użyj `ORDER BY` z `ASC` (rosnąco, domyślne). Dla porządku malejącego — `DESC`.
+**Wskazówka:** Użyj `ORDER BY` z `ASC` (rosnąco, domyślne). Dla porządku malejącego, `DESC`.
 
 **Rozwiązanie:**
 ```sql
@@ -292,7 +292,7 @@ LIMIT 5;
 ```
 
 **Wyjaśnienie:**
-`LIMIT 5` ogranicza wynik do maksymalnie 5 wierszy. Można też pominąć wiersze: `LIMIT 10, 5` — pomija pierwsze 10 i zwraca kolejne 5 (strona 2). Przydatne przy paginacji. Na egzaminie: `LIMIT` zawsze na końcu zapytania (za `ORDER BY`, `WHERE`, itp.).
+`LIMIT 5` ogranicza wynik do maksymalnie 5 wierszy. Można też pominąć wiersze: `LIMIT 10, 5`, pomija pierwsze 10 i zwraca kolejne 5 (strona 2). Przydatne przy paginacji. Na egzaminie: `LIMIT` zawsze na końcu zapytania (za `ORDER BY`, `WHERE`, itp.).
 
 ---
 
@@ -312,11 +312,11 @@ ORDER BY rodzaj;
 ```
 
 **Wyjaśnienie:**
-`DISTINCT` eliminuje duplikaty z wyników. W tabeli `rodzaje` każdy rodzaj powinien być unikalny (bo to tabela słownikowa), ale `DISTINCT` jest szczególnie przydatne np. gdy pytamy o unikalne województwa z tabeli `pomiary` (gdzie mogą się powtarzać). Przykład: `SELECT DISTINCT idMiasto FROM pomiary` — pokaże tylko te miasta, dla których istnieją pomiary.
+`DISTINCT` eliminuje duplikaty z wyników. W tabeli `rodzaje` każdy rodzaj powinien być unikalny (bo to tabela słownikowa), ale `DISTINCT` jest szczególnie przydatne np. gdy pytamy o unikalne województwa z tabeli `pomiary` (gdzie mogą się powtarzać). Przykład: `SELECT DISTINCT idMiasto FROM pomiary`, pokaże tylko te miasta, dla których istnieją pomiary.
 
 ---
 
-## POZIOM 2 — JOIN
+## POZIOM 2 - JOIN
 
 ---
 
@@ -337,7 +337,7 @@ ORDER BY r.rodzaj, p.nazwa;
 ```
 
 **Wyjaśnienie:**
-`JOIN` (czyli `INNER JOIN`) łączy wiersze z dwóch tabel na podstawie warunku `ON`. Tutaj: `p.idRodzaje = r.idRodzaje` — złącz wiersz z `potrawy` z odpowiednim wierszem z `rodzaje`, gdzie wartości `idRodzaje` są równe. Aliasy `AS p` i `AS r` skracają nazwy tabel — zamiast `potrawy.nazwa` piszemy `p.nazwa`.
+`JOIN` (czyli `INNER JOIN`) łączy wiersze z dwóch tabel na podstawie warunku `ON`. Tutaj: `p.idRodzaje = r.idRodzaje`, złącz wiersz z `potrawy` z odpowiednim wierszem z `rodzaje`, gdzie wartości `idRodzaje` są równe. Aliasy `AS p` i `AS r` skracają nazwy tabel, zamiast `potrawy.nazwa` piszemy `p.nazwa`.
 
 ---
 
@@ -358,7 +358,7 @@ ORDER BY w.wojewodztwo ASC, m.miasto ASC;
 ```
 
 **Wyjaśnienie:**
-Zasada działania taka sama jak w Zadaniu 6 — `JOIN` po kluczu obcym. `ORDER BY w.wojewodztwo ASC, m.miasto ASC` sortuje najpierw według województwa, a gdy województwa są takie same — według nazwy miasta. Wielopoziomowe sortowanie jest bardzo przydatne na egzaminie.
+Zasada działania taka sama jak w Zadaniu 6, `JOIN` po kluczu obcym. `ORDER BY w.wojewodztwo ASC, m.miasto ASC` sortuje najpierw według województwa, a gdy województwa są takie same, według nazwy miasta. Wielopoziomowe sortowanie jest bardzo przydatne na egzaminie.
 
 ---
 
@@ -384,7 +384,7 @@ ORDER BY mies.numer_miesiaca ASC;
 ```
 
 **Wyjaśnienie:**
-Każdy kolejny `JOIN` dodaje nową tabelę do złączenia. Kolejność: zacznij od tabeli z danymi (`pomiary`), potem dołączaj tabele słownikowe. Aliasy `mies` zamiast `miesiace` — unikamy konfliktu z innymi skrótami. Sortowanie po `numer_miesiaca` (liczba) zamiast `miesiac` (tekst) — inaczej marzec byłby przed lutym (sortowanie alfabetyczne).
+Każdy kolejny `JOIN` dodaje nową tabelę do złączenia. Kolejność: zacznij od tabeli z danymi (`pomiary`), potem dołączaj tabele słownikowe. Aliasy `mies` zamiast `miesiace`, unikamy konfliktu z innymi skrótami. Sortowanie po `numer_miesiaca` (liczba) zamiast `miesiac` (tekst), inaczej marzec byłby przed lutym (sortowanie alfabetyczne).
 
 ---
 
@@ -409,7 +409,7 @@ ORDER BY pot.nazwa, sk.skladnik;
 ```
 
 **Wyjaśnienie:**
-Tabela `potrawy_skladniki` to tabela pośrednia (asocjacyjna) — realizuje relację wiele-do-wielu między `potrawy` a `skladniki`. Jedna potrawa może mieć wiele składników, jeden składnik może być w wielu potrawach. `AS potrawa` w SELECT tworzy alias dla kolumny w wynikach (ładniejszy nagłówek).
+Tabela `potrawy_skladniki` to tabela pośrednia (asocjacyjna), realizuje relację wiele-do-wielu między `potrawy` a `skladniki`. Jedna potrawa może mieć wiele składników, jeden składnik może być w wielu potrawach. `AS potrawa` w SELECT tworzy alias dla kolumny w wynikach (ładniejszy nagłówek).
 
 ---
 
@@ -435,11 +435,11 @@ ORDER BY woj.wojewodztwo, mia.miasto, mies.numer_miesiaca;
 ```
 
 **Wyjaśnienie:**
-Można złączyć dowolną liczbę tabel — każdy `JOIN` jest niezależny. Zauważ że `JOIN` na `wojewodztwa` nie jest bezpośrednio z `pomiary` — idzie przez `miasta` (łańcuch: pomiary → miasta → wojewodztwa). Porządkowanie: najpierw woj → miasto → numer miesiąca — wyniki są logicznie pogrupowane.
+Można złączyć dowolną liczbę tabel, każdy `JOIN` jest niezależny. Zauważ że `JOIN` na `wojewodztwa` nie jest bezpośrednio z `pomiary`, idzie przez `miasta` (łańcuch: pomiary → miasta → wojewodztwa). Porządkowanie: najpierw woj → miasto → numer miesiąca, wyniki są logicznie pogrupowane.
 
 ---
 
-## POZIOM 3 — GROUP BY i agregacja
+## POZIOM 3 - GROUP BY i agregacja
 
 ---
 
@@ -462,7 +462,7 @@ ORDER BY liczba_potraw DESC;
 ```
 
 **Wyjaśnienie:**
-`GROUP BY` grupuje wyniki — wszystkie wiersze z tym samym `rodzaj` tworzą jedną grupę. `COUNT(p.idPotrawy)` zlicza niepuste wartości `idPotrawy` w każdej grupie. Użycie `LEFT JOIN` zamiast zwykłego `JOIN` gwarantuje że zobaczymy też rodzaje bez żadnej potrawy (z liczbą 0). W `GROUP BY` wymieniamy wszystkie kolumny z `SELECT` które NIE są funkcjami agregującymi.
+`GROUP BY` grupuje wyniki, wszystkie wiersze z tym samym `rodzaj` tworzą jedną grupę. `COUNT(p.idPotrawy)` zlicza niepuste wartości `idPotrawy` w każdej grupie. Użycie `LEFT JOIN` zamiast zwykłego `JOIN` gwarantuje że zobaczymy też rodzaje bez żadnej potrawy (z liczbą 0). W `GROUP BY` wymieniamy wszystkie kolumny z `SELECT` które NIE są funkcjami agregującymi.
 
 ---
 
@@ -485,7 +485,7 @@ ORDER BY srednia_temperatura DESC;
 ```
 
 **Wyjaśnienie:**
-`AVG(p.temperatura)` oblicza średnią arytmetyczną wartości w kolumnie `temperatura` dla każdej grupy (każdego miasta). `ROUND(wartosc, 2)` zaokrągla do 2 miejsc po przecinku. Wzorzec `ROUND(AVG(kolumna), N)` jest klasycznym wzorcem egzaminacyjnym — zapamiętaj go!
+`AVG(p.temperatura)` oblicza średnią arytmetyczną wartości w kolumnie `temperatura` dla każdej grupy (każdego miasta). `ROUND(wartosc, 2)` zaokrągla do 2 miejsc po przecinku. Wzorzec `ROUND(AVG(kolumna), N)` jest klasycznym wzorcem egzaminacyjnym, zapamiętaj go!
 
 ---
 
@@ -510,13 +510,13 @@ ORDER BY m.miasto ASC;
 ```
 
 **Wyjaśnienie:**
-Możesz użyć wielu funkcji agregujących w jednym zapytaniu. `MAX() - MIN()` oblicza amplitudę temperatury — to dobry przykład na arytmetykę na wynikach funkcji agregujących. Funkcje agregujące w SQL: `COUNT()`, `SUM()`, `AVG()`, `MAX()`, `MIN()`.
+Możesz użyć wielu funkcji agregujących w jednym zapytaniu. `MAX() - MIN()` oblicza amplitudę temperatury, to dobry przykład na arytmetykę na wynikach funkcji agregujących. Funkcje agregujące w SQL: `COUNT()`, `SUM()`, `AVG()`, `MAX()`, `MIN()`.
 
 ---
 
 ### Zadanie 14: Policz ile składników ma każda potrawa
 
-**Treść:** Wyświetl `nazwa` potrawy i `liczba_skladnikow`. Posortuj malejąco — potrawy z największą liczbą składników na górze.
+**Treść:** Wyświetl `nazwa` potrawy i `liczba_skladnikow`. Posortuj malejąco, potrawy z największą liczbą składników na górze.
 
 **Wskazówka:** Tabela pośrednia `potrawy_skladniki` przechowuje powiązania. Policz wiersze dla każdej potrawy.
 
@@ -533,7 +533,7 @@ ORDER BY liczba_skladnikow DESC;
 ```
 
 **Wyjaśnienie:**
-Grupujemy po `p.idPotrawy` (i `p.nazwa` dla poprawności) — każda potrawa to jedna grupa. `COUNT(ps.idSkladniki)` zlicza rekordy w tabeli `potrawy_skladniki` dla danej potrawy, co odpowiada liczbie składników. Pamiętaj: `COUNT(*)` zlicza wszystkie wiersze w grupie (nawet NULL), `COUNT(kolumna)` pomija NULL.
+Grupujemy po `p.idPotrawy` (i `p.nazwa` dla poprawności), każda potrawa to jedna grupa. `COUNT(ps.idSkladniki)` zlicza rekordy w tabeli `potrawy_skladniki` dla danej potrawy, co odpowiada liczbie składników. Pamiętaj: `COUNT(*)` zlicza wszystkie wiersze w grupie (nawet NULL), `COUNT(kolumna)` pomija NULL.
 
 ---
 
@@ -557,17 +557,17 @@ ORDER BY srednia_temperatura DESC;
 ```
 
 **Wyjaśnienie:**
-Kluczowa różnica: `WHERE` działa na pojedyncze wiersze PRZED grupowaniem. `HAVING` działa na grupy PO pogrupowaniu. Zasada: jeśli filtr zawiera funkcję agregującą (`AVG`, `COUNT`, `SUM`, `MAX`, `MIN`) — użyj `HAVING`. Możesz też łączyć: `WHERE` (filtr wierszy) + `GROUP BY` + `HAVING` (filtr grup).
+Kluczowa różnica: `WHERE` działa na pojedyncze wiersze PRZED grupowaniem. `HAVING` działa na grupy PO pogrupowaniu. Zasada: jeśli filtr zawiera funkcję agregującą (`AVG`, `COUNT`, `SUM`, `MAX`, `MIN`), użyj `HAVING`. Możesz też łączyć: `WHERE` (filtr wierszy) + `GROUP BY` + `HAVING` (filtr grup).
 
 ---
 
-## POZIOM 4 — Wzorce egzaminacyjne
+## POZIOM 4 - Wzorce egzaminacyjne
 
 ---
 
-### Zadanie 16: SELECT z JOIN + WHERE — potrawa o id=7
+### Zadanie 16: SELECT z JOIN + WHERE: potrawa o id=7
 
-**Treść:** Wyświetl pełne informacje o potrawie o `idPotrawy = 7`: jej `nazwa`, `opis`, `czas_przygotowania` oraz `rodzaj`. To klasyczny wzorzec z egzaminów — pokaż szczegóły konkretnego rekordu z dołączonymi danymi słownikowymi.
+**Treść:** Wyświetl pełne informacje o potrawie o `idPotrawy = 7`: jej `nazwa`, `opis`, `czas_przygotowania` oraz `rodzaj`. To klasyczny wzorzec z egzaminów, pokaż szczegóły konkretnego rekordu z dołączonymi danymi słownikowymi.
 
 **Wskazówka:** Połącz `JOIN` z `WHERE`. Filtruj po `idPotrawy` z tabeli `potrawy`.
 
@@ -586,15 +586,15 @@ WHERE p.idPotrawy = 7;
 ```
 
 **Wyjaśnienie:**
-To jest wzorzec "pobierz szczegóły z JOIN" — bardzo typowy na egzaminie. `WHERE p.idPotrawy = 7` ogranicza wynik do jednego wiersza (zakładając że `idPotrawy` jest kluczem głównym). Kolejność klauzul w SELECT: `SELECT` → `FROM` → `JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `ORDER BY` → `LIMIT`.
+To jest wzorzec "pobierz szczegóły z JOIN", bardzo typowy na egzaminie. `WHERE p.idPotrawy = 7` ogranicza wynik do jednego wiersza (zakładając że `idPotrawy` jest kluczem głównym). Kolejność klauzul w SELECT: `SELECT` → `FROM` → `JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `ORDER BY` → `LIMIT`.
 
 ---
 
-### Zadanie 17: SELECT z ROUND(AVG()) + GROUP BY — wzorzec pogodowy
+### Zadanie 17: SELECT z ROUND(AVG()) + GROUP BY: wzorzec pogodowy
 
 **Treść:** Dla każdego miesiąca oblicz: `miesiac`, `srednia_temperatura`, `srednie_cisnienie` i `srednia_wilgotnosc`. Zaokrąglij temperaturę do 1 miejsca, ciśnienie do 0, wilgotność do 0. Posortuj według numeru miesiąca.
 
-**Wskazówka:** To rozbudowany wzorzec z kilkoma `ROUND(AVG(...))` — typowy dla zadań z bazy pogodowej.
+**Wskazówka:** To rozbudowany wzorzec z kilkoma `ROUND(AVG(...))`, typowy dla zadań z bazy pogodowej.
 
 **Rozwiązanie:**
 ```sql
@@ -615,11 +615,11 @@ Wzorzec do zapamiętania: `ROUND(AVG(kolumna), N) AS alias` dla każdej mierzone
 
 ---
 
-### Zadanie 18: INSERT — wstaw nowy rodzaj potrawy
+### Zadanie 18: INSERT: wstaw nowy rodzaj potrawy
 
 **Treść:** Wstaw do tabeli `rodzaje` nowy rekord z `rodzaj = 'Napoje'`. Sprawdź poprawność wstawienia.
 
-**Wskazówka:** Użyj `INSERT INTO ... VALUES ...`. Kolumnę `idRodzaje` pomiń — jest AUTO_INCREMENT.
+**Wskazówka:** Użyj `INSERT INTO ... VALUES ...`. Kolumnę `idRodzaje` pomiń, jest AUTO_INCREMENT.
 
 **Rozwiązanie:**
 ```sql
@@ -638,11 +638,11 @@ SELECT LAST_INSERT_ID();
 ```
 
 **Wyjaśnienie:**
-`INSERT INTO tabela (kolumna1, kolumna2) VALUES (wartosc1, wartosc2)` — wymieniamy kolumny (pomijamy AUTO_INCREMENT) i odpowiadające wartości. Można wstawić wiele wierszy naraz: `VALUES ('Napoje'), ('Koktajle'), ('Soki')`. `LAST_INSERT_ID()` zwraca id ostatnio wstawionego rekordu (przydatne gdy chcemy od razu powiązać z innymi tabelami).
+`INSERT INTO tabela (kolumna1, kolumna2) VALUES (wartosc1, wartosc2)`, wymieniamy kolumny (pomijamy AUTO_INCREMENT) i odpowiadające wartości. Można wstawić wiele wierszy naraz: `VALUES ('Napoje'), ('Koktajle'), ('Soki')`. `LAST_INSERT_ID()` zwraca id ostatnio wstawionego rekordu (przydatne gdy chcemy od razu powiązać z innymi tabelami).
 
 ---
 
-### Zadanie 19: ALTER TABLE — dodaj kolumnę do tabeli potrawy
+### Zadanie 19: ALTER TABLE: dodaj kolumnę do tabeli potrawy
 
 **Treść:** Dodaj do tabeli `potrawy` nową kolumnę `trudnosc` typu `VARCHAR(20)`, która może przyjmować wartości: 'łatwa', 'średnia', 'trudna'. Kolumna ma mieć wartość domyślną `'średnia'`.
 
@@ -670,17 +670,17 @@ SELECT idPotrawy, nazwa, trudnosc FROM potrawy LIMIT 5;
 
 ---
 
-### Zadanie 20: UPDATE — zmień opis potrawy o id=1
+### Zadanie 20: UPDATE: zmień opis potrawy o id=1
 
 **Treść:** Zaktualizuj opis potrawy o `idPotrawy = 1`. Zmień `opis` na `'Klasyczny barszcz czerwony na wywarze z warzyw i buraków, podawany z uszkami lub krokietem'` oraz `czas_przygotowania` na `75`.
 
-**Wskazówka:** Użyj `UPDATE ... SET ... WHERE ...`. ZAWSZE używaj `WHERE` przy UPDATE — bez niego zaktualizujesz WSZYSTKIE wiersze!
+**Wskazówka:** Użyj `UPDATE ... SET ... WHERE ...`. ZAWSZE używaj `WHERE` przy UPDATE, bez niego zaktualizujesz WSZYSTKIE wiersze!
 
 **Rozwiązanie:**
 ```sql
 USE przepisy;
 
--- Przed zmianą — sprawdź stan
+-- Przed zmianą, sprawdź stan
 SELECT idPotrawy, nazwa, opis, czas_przygotowania
 FROM potrawy
 WHERE idPotrawy = 1;
@@ -691,22 +691,22 @@ SET opis               = 'Klasyczny barszcz czerwony na wywarze z warzyw i burak
     czas_przygotowania = 75
 WHERE idPotrawy = 1;
 
--- Po zmianie — weryfikacja
+-- Po zmianie, weryfikacja
 SELECT idPotrawy, nazwa, opis, czas_przygotowania
 FROM potrawy
 WHERE idPotrawy = 1;
 ```
 
 **Wyjaśnienie:**
-`UPDATE tabela SET kolumna1 = wartosc1, kolumna2 = wartosc2 WHERE warunek` — można aktualizować wiele kolumn jednocześnie oddzielając przecinkami. KRYTYCZNE: klauzula `WHERE` jest obowiązkowa w praktyce — bez niej zmieniasz KAŻDY wiersz w tabeli! Na egzaminie zawsze sprawdzaj stan przed i po operacji `UPDATE`.
+`UPDATE tabela SET kolumna1 = wartosc1, kolumna2 = wartosc2 WHERE warunek`, można aktualizować wiele kolumn jednocześnie oddzielając przecinkami. KRYTYCZNE: klauzula `WHERE` jest obowiązkowa w praktyce, bez niej zmieniasz KAŻDY wiersz w tabeli! Na egzaminie zawsze sprawdzaj stan przed i po operacji `UPDATE`.
 
 ---
 
-## POZIOM 5 — Zaawansowane
+## POZIOM 5 - Zaawansowane
 
 ---
 
-### Zadanie 21: Podzapytanie — potrawy których czas > średni czas
+### Zadanie 21: Podzapytanie: potrawy których czas > średni czas
 
 **Treść:** Wyświetl `nazwa` i `czas_przygotowania` potraw, których czas przygotowania jest dłuższy niż średni czas przygotowania wszystkich potraw. Wyświetl też samą wartość średnią.
 
@@ -729,15 +729,15 @@ ORDER BY czas_przygotowania DESC;
 ```
 
 **Wyjaśnienie:**
-Podzapytanie `(SELECT AVG(czas_przygotowania) FROM potrawy)` jest wykonywane osobno i zwraca jedną wartość (skalar). Główne zapytanie porównuje każdy wiersz z tą wartością. Podzapytania mogą być: w `WHERE`, `HAVING`, `SELECT`, `FROM`. W podzapytaniu w `SELECT` — można wyświetlić wynik agregacji obok każdego wiersza (bez GROUP BY).
+Podzapytanie `(SELECT AVG(czas_przygotowania) FROM potrawy)` jest wykonywane osobno i zwraca jedną wartość (skalar). Główne zapytanie porównuje każdy wiersz z tą wartością. Podzapytania mogą być: w `WHERE`, `HAVING`, `SELECT`, `FROM`. W podzapytaniu w `SELECT`, można wyświetlić wynik agregacji obok każdego wiersza (bez GROUP BY).
 
 ---
 
-### Zadanie 22: LEFT JOIN — potrawy bez składników
+### Zadanie 22: LEFT JOIN: potrawy bez składników
 
 **Treść:** Wyświetl `nazwa` potraw, które NIE mają żadnych składników przypisanych w tabeli `potrawy_skladniki`.
 
-**Wskazówka:** `LEFT JOIN` zwraca WSZYSTKIE wiersze z lewej tabeli, nawet gdy nie ma dopasowania w prawej. Gdy nie ma dopasowania — wartości z prawej tabeli są NULL. Filtruj po `IS NULL`.
+**Wskazówka:** `LEFT JOIN` zwraca WSZYSTKIE wiersze z lewej tabeli, nawet gdy nie ma dopasowania w prawej. Gdy nie ma dopasowania, wartości z prawej tabeli są NULL. Filtruj po `IS NULL`.
 
 **Rozwiązanie:**
 ```sql
@@ -755,11 +755,11 @@ Wzorzec "znajdź sieroty" (orphan records): `LEFT JOIN` + `WHERE prawa_tabela.kl
 
 ---
 
-### Zadanie 23: LIKE — składniki zawierające "mąk"
+### Zadanie 23: LIKE: składniki zawierające "mąk"
 
 **Treść:** Wyświetl wszystkie składniki, których nazwa zawiera ciąg znaków `'mąk'` (np. mąka pszenna, mąka ziemniaczana). Wyszukiwanie ma być niezależne od pozycji w nazwie.
 
-**Wskazówka:** Operator `LIKE` z `%` (dowolny ciąg znaków). `%mąk%` — mąk może być gdziekolwiek w nazwie.
+**Wskazówka:** Operator `LIKE` z `%` (dowolny ciąg znaków). `%mąk%`, mąk może być gdziekolwiek w nazwie.
 
 **Rozwiązanie:**
 ```sql
@@ -779,7 +779,7 @@ ORDER BY skladnik;
 ```
 
 **Wyjaśnienie:**
-Operator `LIKE` służy do dopasowywania wzorców tekstowych. Znaki specjalne: `%` — zastępuje dowolną liczbę dowolnych znaków (zero lub więcej), `_` — zastępuje dokładnie jeden dowolny znak. Rozróżnienie wielkości liter zależy od collation bazy. Na MAMP z `utf8mb4_polish_ci` — wyszukiwanie jest case-insensitive (nie rozróżnia wielkości).
+Operator `LIKE` służy do dopasowywania wzorców tekstowych. Znaki specjalne: `%`, zastępuje dowolną liczbę dowolnych znaków (zero lub więcej), `_`, zastępuje dokładnie jeden dowolny znak. Rozróżnienie wielkości liter zależy od collation bazy. Na MAMP z `utf8mb4_polish_ci`, wyszukiwanie jest case-insensitive (nie rozróżnia wielkości).
 
 ---
 
@@ -811,11 +811,11 @@ FROM potrawy;
 ```
 
 **Wyjaśnienie:**
-`COUNT(*)` zlicza wszystkie wiersze (łącznie z NULL). `COUNT(kolumna)` pomija NULL. `AS alias` nadaje nazwę kolumnie w wynikach — niezbędne gdy kolumna jest wynikiem funkcji lub wyrażenia. `CASE WHEN ... THEN ... END` w COUNT pozwala zliczać wiersze spełniające warunek — zaawansowany ale użyteczny wzorzec.
+`COUNT(*)` zlicza wszystkie wiersze (łącznie z NULL). `COUNT(kolumna)` pomija NULL. `AS alias` nadaje nazwę kolumnie w wynikach, niezbędne gdy kolumna jest wynikiem funkcji lub wyrażenia. `CASE WHEN ... THEN ... END` w COUNT pozwala zliczać wiersze spełniające warunek, zaawansowany ale użyteczny wzorzec.
 
 ---
 
-### Zadanie 25: CREATE TABLE — stwórz tabelę `opinie` z FK do potrawy
+### Zadanie 25: CREATE TABLE: stwórz tabelę `opinie` z FK do potrawy
 
 **Treść:** Stwórz tabelę `opinie` w bazie `przepisy`. Tabela ma zawierać: unikalny identyfikator, ocenę (1-5), treść opinii (do 500 znaków), datę dodania (automatycznie ustawioną na bieżący moment), oraz klucz obcy do tabeli `potrawy`.
 
@@ -856,11 +856,11 @@ JOIN potrawy AS p ON o.idPotrawy = p.idPotrawy;
 ```
 
 **Wyjaśnienie:**
-`TINYINT` — liczba całkowita 1-127 (wydajniejsze niż INT dla małych wartości). `DEFAULT CURRENT_TIMESTAMP` — automatycznie wpisuje datę i godzinę wstawienia rekordu (bez potrzeby podawania w INSERT). `CONSTRAINT fk_... FOREIGN KEY` — klucz obcy z nazwanym ograniczeniem (łatwiej usunąć/zmodyfikować). `ON DELETE CASCADE` — gdy usuniesz potrawę, wszystkie jej opinie też znikną. `CHECK (ocena BETWEEN 1 AND 5)` — ograniczenie wartości do zakresu 1-5 (MySQL 8.0+).
+`TINYINT`, liczba całkowita 1-127 (wydajniejsze niż INT dla małych wartości). `DEFAULT CURRENT_TIMESTAMP`, automatycznie wpisuje datę i godzinę wstawienia rekordu (bez potrzeby podawania w INSERT). `CONSTRAINT fk_... FOREIGN KEY`, klucz obcy z nazwanym ograniczeniem (łatwiej usunąć/zmodyfikować). `ON DELETE CASCADE`, gdy usuniesz potrawę, wszystkie jej opinie też znikną. `CHECK (ocena BETWEEN 1 AND 5)`, ograniczenie wartości do zakresu 1-5 (MySQL 8.0+).
 
 ---
 
-## PODSUMOWANIE — Wzorce egzaminacyjne SQL
+## PODSUMOWANIE - Wzorce egzaminacyjne SQL
 
 ### Kolejność klauzul SELECT (zawsze w tej kolejności!)
 
@@ -907,7 +907,7 @@ SELECT nazwa FROM potrawy
 WHERE czas_przygotowania > (SELECT AVG(czas_przygotowania) FROM potrawy);
 ```
 
-### Typy danych — przypomnienie
+### Typy danych: przypomnienie
 
 | Typ              | Opis                                  | Przykład użycia           |
 |------------------|---------------------------------------|---------------------------|
@@ -923,4 +923,4 @@ WHERE czas_przygotowania > (SELECT AVG(czas_przygotowania) FROM potrawy);
 
 ---
 
-*Ćwiczenia: INF.03.4 — Bazy Danych | SQL | Technik Programista | 25 zadań z rozwiązaniami*
+*Ćwiczenia: INF.03.4 - Bazy Danych | SQL | Technik Programista | 25 zadań z rozwiązaniami*

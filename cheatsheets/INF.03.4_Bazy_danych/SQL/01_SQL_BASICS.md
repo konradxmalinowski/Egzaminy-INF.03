@@ -1,8 +1,8 @@
-# 📚 ŚCIĄGAWKA: SQL PODSTAWY (INF.03.4 - Bazy danych)
+# ŚCIĄGAWKA: SQL PODSTAWY (INF.03.4 - Bazy danych)
 
 ---
 
-## 1️⃣ CO TO JEST SQL?
+## 1. CO TO JEST SQL?
 
 **SQL** = Structured Query Language
 - Język służący do komunikacji z bazami danych
@@ -11,7 +11,7 @@
 
 ---
 
-## 2️⃣ KATEGORIE POLECEŃ SQL
+## 2. KATEGORIE POLECEŃ SQL
 
 ### DDL (Data Definition Language) - Definicja danych
 ```sql
@@ -44,7 +44,7 @@ BEGIN    -- Rozpoczęcie transakcji
 
 ---
 
-## 3️⃣ TYPY DANYCH W BAZIE
+## 3. TYPY DANYCH W BAZIE
 
 ### Typ liczbowy
 ```sql
@@ -83,7 +83,7 @@ BLOB                    -- Dane binarne (obrazy, pliki)
 
 ---
 
-## 4️⃣ DDL - TWORZENIE STRUKTURY BAZY
+## 4. DDL - TWORZENIE STRUKTURY BAZY
 
 ### CREATE DATABASE - Tworzenie bazy danych
 ```sql
@@ -137,7 +137,7 @@ ALTER TABLE pracownicy CHANGE COLUMN imie imie_pracownika VARCHAR(100);
 
 ---
 
-## 5️⃣ DML - MANIPULACJA DANYMI
+## 5. DML - MANIPULACJA DANYMI
 
 ### SELECT - Pobieranie danych
 
@@ -256,7 +256,7 @@ ORDER BY srednia DESC;
 
 ---
 
-## 6️⃣ JOINS - POŁĄCZENIA TABEL
+## 6. JOINS - POŁĄCZENIA TABEL
 
 ### INNER JOIN (JOIN) - Tylko wspólne rekordy
 ```sql
@@ -306,7 +306,7 @@ FULL JOIN   - Wszystko          [◀▶▶]
 
 ---
 
-## 7️⃣ PODZAPYTANIA (SUBQUERIES)
+## 7. PODZAPYTANIA (SUBQUERIES)
 
 ### Podzapytanie w WHERE
 ```sql
@@ -357,7 +357,7 @@ WHERE id NOT IN (SELECT pracownik_id FROM zamowienia);
 
 ---
 
-## 8️⃣ OPERATORY
+## 8. OPERATORY
 
 ### Operatory porównania
 ```sql
@@ -403,7 +403,7 @@ COALESCE(col1, col2, 0) -- Pierwszy nie-NULL
 
 ---
 
-## 9️⃣ WIDOKI (VIEWS)
+## 9. WIDOKI (VIEWS)
 
 ```sql
 -- Tworzenie widoku
@@ -427,7 +427,7 @@ WHERE departament = 'IT' AND aktywny = TRUE;
 
 ---
 
-## 🔟 INDEKSY
+## 10. INDEKSY
 
 ```sql
 -- Tworzenie indeksu (przyspieszenie wyszukiwania)
@@ -446,7 +446,7 @@ SHOW INDEX FROM pracownicy;
 
 ---
 
-## 1️⃣1️⃣ TRANSAKCJE (TRANSACTIONS)
+## 1.1. TRANSAKCJE (TRANSACTIONS)
 
 ### ACID Właściwości
 - **A**tomicity - Wszystko lub nic
@@ -481,7 +481,7 @@ COMMIT;
 
 ---
 
-## 1️⃣2️⃣ PODSUMOWANIE DO EGZAMINU
+## 1.2. PODSUMOWANIE DO EGZAMINU
 
 | Polecenie | Zadanie | Kategoria |
 |-----------|---------|-----------|
@@ -500,4 +500,4 @@ COMMIT;
 
 ---
 
-**Powodzenia na egzaminie! 🎓**
+**Powodzenia na egzaminie! **

@@ -1,8 +1,8 @@
-# 🎨 ŚCIĄGAWKA: CSS - Selektory i Właściwości (INF.03.3)
+# ŚCIĄGAWKA: CSS - Selektory i Właściwości (INF.03.3)
 
 ---
 
-## 1️⃣ RODZAJE SELEKTORÓW
+## 1. RODZAJE SELEKTORÓW
 
 ### Selektor uniwersalny
 ```css
@@ -58,7 +58,7 @@ button.btn:hover { background: darkblue; }
 
 ---
 
-## 2️⃣ PSEUDO-KLASY I PSEUDO-ELEMENTY
+## 2. PSEUDO-KLASY I PSEUDO-ELEMENTY
 
 ### Pseudo-klasy (stan elementu)
 ```css
@@ -80,7 +80,7 @@ li:nth-of-type(3) { color: red; }
 ### Pseudo-elementy (dodatkowe elementy)
 ```css
 p::before { content: "▶ "; }       /* Przed zawartością */
-p::after { content: " ✓"; }        /* Po zawartości */
+p::after { content: " "; }        /* Po zawartości */
 p::first-line { font-weight: bold; }
 p::first-letter { font-size: 2em; }
 input::placeholder { color: gray; }
@@ -88,7 +88,7 @@ input::placeholder { color: gray; }
 
 ---
 
-## 3️⃣ BOX MODEL
+## 3. BOX MODEL
 
 ```css
 div {
@@ -110,7 +110,7 @@ div {
 
 ---
 
-## 4️⃣ DISPLAY PROPERTIES
+## 4. DISPLAY PROPERTIES
 
 ```css
 /* Block */
@@ -145,7 +145,7 @@ button { display: inline-block; } /* Inline, ale z box model */
 
 ---
 
-## 5️⃣ POZYCJONOWANIE
+## 5. POZYCJONOWANIE
 
 ```css
 div {
@@ -163,7 +163,7 @@ div {
 
 ---
 
-## 6️⃣ KOLORY I TŁO
+## 6. KOLORY I TŁO
 
 ```css
 div {
@@ -196,7 +196,7 @@ div {
 
 ---
 
-## 7️⃣ TYPOGRAPHY
+## 7. TYPOGRAPHY
 
 ```css
 p {
@@ -220,7 +220,7 @@ p {
 
 ---
 
-## 8️⃣ RESPONSYWNOŚĆ
+## 8. RESPONSYWNOŚĆ
 
 ### Media queries
 ```css
@@ -265,7 +265,7 @@ div {
 
 ---
 
-## 9️⃣ TRANSFORMACJE I ANIMACJE
+## 9. TRANSFORMACJE I ANIMACJE
 
 ### Transform
 ```css
@@ -304,7 +304,7 @@ button:hover {
 
 ---
 
-## 🔟 SHADOWS I EFFECTS
+## 10. SHADOWS I EFFECTS
 
 ```css
 div {
@@ -326,7 +326,7 @@ div {
 
 ---
 
-## 1️⃣1️⃣ WIDOCZNOŚĆ I PRZEPEŁNIENIE
+## 1.1. WIDOCZNOŚĆ I PRZEPEŁNIENIE
 
 ```css
 div {
@@ -354,7 +354,7 @@ div {
 
 ---
 
-## 1️⃣2️⃣ FLEXBOX ZAAWANSOWANY
+## 1.2. FLEXBOX ZAAWANSOWANY
 
 ```css
 .container {
@@ -391,7 +391,7 @@ div {
 
 ---
 
-## 1️⃣3️⃣ PODSUMOWANIE DO EGZAMINU
+## 1.3. PODSUMOWANIE DO EGZAMINU
 
 | Właściwość | Zastosowanie |
 |-----------|--------------|
@@ -408,4 +408,4 @@ div {
 
 ---
 
-**Powodzenia na egzaminie! 🎓**
+**Powodzenia na egzaminie! **

@@ -1,4 +1,4 @@
-# Przepływ Danych — Diagramy i Protokoły — INF.03 Technik Programista
+# Przepływ Danych: Diagramy i Protokoły - INF.03 Technik Programista
 
 > Diagramy przepływu danych pokazują, jak informacja przemieszcza się przez system:
 > od klienta przez sieć, serwer, PHP, bazę danych i z powrotem.
@@ -137,7 +137,7 @@ OPTIONS Sprawdź dostępne metody
 > Szczegółowy diagram kroków od połączenia PHP z MySQL do wyświetlenia danych.
 
 ```
-PRZEPŁYW PHP + MYSQL — KROK PO KROKU:
+PRZEPŁYW PHP + MYSQL - KROK PO KROKU:
 =======================================
 
 KROK 1: NAWIĄZANIE POŁĄCZENIA
@@ -283,7 +283,7 @@ Brak uprawnień   -> sprawdź GRANT dla użytkownika MySQL
 > komunikację sieciową w 7 warstwach. Każda warstwa odpowiada za inne zadania.
 
 ```
-MODEL OSI — 7 WARSTW:
+MODEL OSI - 7 WARSTW:
 ======================
 
 NADAWCA (Komputer A)              ODBIORCA (Komputer B)
@@ -511,7 +511,7 @@ TCP 3-WAY HANDSHAKE (nawiązanie połączenia):
     |<----- FIN-ACK ---------------------|
     |------ ACK ------------------------>|
 
-TCP vs UDP — PORÓWNANIE:
+TCP vs UDP - PORÓWNANIE:
 ========================
 +====================+==================+==================+
 |  Cecha             |       TCP        |       UDP        |
@@ -534,7 +534,7 @@ TCP vs UDP — PORÓWNANIE:
 > przez weryfikację hasła po sesję użytkownika.
 
 ```
-PRZEPŁYW LOGOWANIA — KOMPLETNY DIAGRAM:
+PRZEPŁYW LOGOWANIA - KOMPLETNY DIAGRAM:
 ========================================
 
 KROK 1: FORMULARZ LOGOWANIA
@@ -819,7 +819,7 @@ PRZEPŁYW ŻĄDANIA W WORDPRESS (szczegółowy):
 > na adresy IP (np. 93.184.216.34).
 
 ```
-PRZEPŁYW DNS — OD URL DO IP:
+PRZEPŁYW DNS - OD URL DO IP:
 =============================
 
 SCENARIUSZ: Użytkownik wpisuje https://example.com
@@ -941,7 +941,7 @@ Przeglądarka <- Resolver ISP <---------------------------+
 > szyfrowania komunikacji. HTTPS = HTTP + TLS.
 
 ```
-TLS HANDSHAKE — NAWIĄZANIE BEZPIECZNEGO POŁĄCZENIA:
+TLS HANDSHAKE - NAWIĄZANIE BEZPIECZNEGO POŁĄCZENIA:
 =====================================================
 
 KLIENT (Przeglądarka)           SERWER (example.com)
@@ -1002,14 +1002,14 @@ KLIENT WERYFIKUJE CERTYFIKAT:
 
 KLUCZOWE POJĘCIA:
 ==================
-CA (Certificate Authority) — urząd certyfikacji (Let's Encrypt, Comodo, DigiCert)
-Certyfikat SSL — plik z kluczem publicznym i podpisem CA
-Klucz publiczny — można udostępniać (szyfrowanie)
-Klucz prywatny — SECRET! Tylko serwer go zna (deszyfrowanie)
-Diffie-Hellman — protokół wymiany kluczy bez przesyłania ich przez sieć
-Symetryczne szyfrowanie — ten sam klucz do szyfrowania i deszyfrowania (AES)
-Asymetryczne szyfrowanie — para kluczy (publiczny/prywatny) — RSA, ECC
-PFS (Perfect Forward Secrecy) — TLS 1.3: kompromitacja klucza serwera
+CA (Certificate Authority), urząd certyfikacji (Let's Encrypt, Comodo, DigiCert)
+Certyfikat SSL, plik z kluczem publicznym i podpisem CA
+Klucz publiczny, można udostępniać (szyfrowanie)
+Klucz prywatny - SECRET! Tylko serwer go zna (deszyfrowanie)
+Diffie-Hellman, protokół wymiany kluczy bez przesyłania ich przez sieć
+Symetryczne szyfrowanie, ten sam klucz do szyfrowania i deszyfrowania (AES)
+Asymetryczne szyfrowanie, para kluczy (publiczny/prywatny) - RSA, ECC
+PFS (Perfect Forward Secrecy) - TLS 1.3: kompromitacja klucza serwera
                                  nie ujawni dawnych sesji
 
 HTTPS vs HTTP:
@@ -1400,7 +1400,7 @@ SCHEMAT WZORCA PRG:
 
 ---
 
-## TABELA PODSUMOWUJĄCA — PROTOKOŁY I PORTY
+## TABELA PODSUMOWUJĄCA - PROTOKOŁY I PORTY
 
 ```
 +==================+========+===========+====================+
@@ -1434,5 +1434,5 @@ SCHEMAT WZORCA PRG:
 
 ---
 
-*Plik wygenerowany dla kursu INF.03 — Technik Programista*
+*Plik wygenerowany dla kursu INF.03 - Technik Programista*
 *Dotyczy: przepływ danych, protokoły sieciowe, bezpieczeństwo PHP*

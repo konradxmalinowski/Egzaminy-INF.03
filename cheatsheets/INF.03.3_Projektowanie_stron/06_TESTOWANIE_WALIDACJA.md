@@ -522,7 +522,7 @@ body { color: #888888; background: #ffffff; } /* kontrast 3.5:1 - zbyt mały */
 <p id="wskazowka">Podaj min. 8 znaków.</p>
 
 <!-- aria-hidden - ukrycie przed screen readerami -->
-<span aria-hidden="true">★</span>
+<span aria-hidden="true"></span>
 
 <!-- aria-expanded - stan rozwinięcia -->
 <button aria-expanded="false" aria-controls="menu">Menu</button>

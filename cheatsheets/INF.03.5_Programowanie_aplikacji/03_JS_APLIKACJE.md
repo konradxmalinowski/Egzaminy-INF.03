@@ -1,30 +1,30 @@
 # ŚCIĄGAWKA: JavaScript w Aplikacjach Webowych (INF.03.5)
 
 > Zakres: programowanie po stronie klienta, komunikacja z PHP, DOM, zdarzenia, bezpieczeństwo
-> Egzamin: INF.03 — Technik Programista
+> Egzamin: INF.03 - Technik Programista
 
 ---
 
 ## SPIS TREŚCI
 
-1. [Klient vs Serwer — gdzie działa JS?](#1-klient-vs-serwer)
-2. [DOM Manipulation — praktyczne wzorce](#2-dom-manipulation)
+1. [Klient vs Serwer, gdzie działa JS?](#1-klient-vs-serwer)
+2. [DOM Manipulation, praktyczne wzorce](#2-dom-manipulation)
 3. [Fetch API z backendem PHP](#3-fetch-api)
-4. [AJAX — XMLHttpRequest i Fetch](#4-ajax)
+4. [AJAX - XMLHttpRequest i Fetch](#4-ajax)
 5. [LocalStorage i SessionStorage](#5-localstorage-i-sessionstorage)
-6. [JSON — stringify, parse, walidacja](#6-json)
+6. [JSON, stringify, parse, walidacja](#6-json)
 7. [Obsługa formularzy HTML](#7-obsluga-formularzy)
 8. [Zdarzenia i delegacja](#8-zdarzenia-i-delegacja)
 9. [Komunikacja PHP ↔ JS](#9-komunikacja-php-js)
 10. [Bezpieczeństwo JavaScript](#10-bezpieczenstwo)
-11. [Moduły ES6 — import/export](#11-moduly-es6)
+11. [Moduły ES6, import/export](#11-moduly-es6)
 12. [Promises vs async/await](#12-promises-vs-asyncawait)
 13. [Error handling](#13-error-handling)
 14. [Najczęstsze błędy JS](#14-najczestsze-bledy)
 15. [Debugging](#15-debugging)
 16. [Wzorce projektowe](#16-wzorce-projektowe)
 17. [Przykłady z egzaminu INF.03](#17-przyklady-z-egzaminu)
-18. [Anti-patterns — czego unikać](#18-anti-patterns)
+18. [Anti-patterns, czego unikać](#18-anti-patterns)
 19. [Kompatybilność i transpilacja](#19-kompatybilnosc-i-transpilacja)
 20. [jQuery vs Vanilla JS](#20-jquery-vs-vanilla-js)
 
@@ -51,9 +51,9 @@ Przeglądarka ← HTML+CSS+JS ← Serwer Apache/MAMP
 - JS wykonywany na serwerze, podobnie jak PHP
 - Ma dostęp do: systemu plików (`fs`), bazy danych, portów sieciowych
 - NIE ma dostępu do: DOM, window (bo nie ma przeglądarki)
-- Na egzaminie INF.03 — głównie JS po stronie klienta, PHP po stronie serwera
+- Na egzaminie INF.03, głównie JS po stronie klienta, PHP po stronie serwera
 
-### Porównanie — tabela
+### Porównanie: tabela
 
 | Cecha                    | JS (przeglądarka)    | Node.js (serwer)    | PHP (serwer)        |
 |--------------------------|----------------------|---------------------|---------------------|
@@ -98,7 +98,7 @@ const els = document.getElementsByTagName('li');
 // Iteracja
 els.forEach(el => console.log(el.textContent));
 
-// HTMLCollection nie ma forEach — konwersja:
+// HTMLCollection nie ma forEach, konwersja:
 Array.from(els).forEach(el => console.log(el));
 ```
 
@@ -126,7 +126,7 @@ el.remove();
 parent.removeChild(el);
 ```
 
-### Formularz dynamiczny — dodawanie/usuwanie pól
+### Formularz dynamiczny: dodawanie/usuwanie pól
 
 ```javascript
 // HTML:
@@ -224,13 +224,13 @@ document.getElementById('moiFormularz').addEventListener('submit', function(e) {
         divBledow.style.display = 'block';
     } else {
         divBledow.style.display = 'none';
-        // Tutaj wysyłamy dane — np. przez fetch do PHP
+        // Tutaj wysyłamy dane, np. przez fetch do PHP
         wyslijFormularz(new FormData(this));
     }
 });
 ```
 
-### Dynamiczne tabele — dodawanie wierszy
+### Dynamiczne tabele: dodawanie wierszy
 
 ```javascript
 // Dodaj wiersz do tabeli
@@ -240,7 +240,7 @@ function dodajWiersz(tabela, dane) {
 
     dane.forEach(wartosc => {
         const td = document.createElement('td');
-        td.textContent = wartosc; // textContent — bezpieczne!
+        td.textContent = wartosc; // textContent, bezpieczne!
         tr.appendChild(td);
     });
 
@@ -265,7 +265,7 @@ dodajWiersz(tabela, ['Anna Nowak', 'anna@example.com', '2024-02-15']);
 
 ## 3. Fetch API
 
-### GET request do PHP — odbieranie JSON
+### GET request do PHP: odbieranie JSON
 
 ```javascript
 // PHP: pobierz_dane.php zwraca JSON: {"status":"ok","dane":[...]}
@@ -294,7 +294,7 @@ function wyswietlDane(dane) {
 
     dane.forEach(function(element) {
         const li = document.createElement('li');
-        li.textContent = element.nazwa + ' — ' + element.cena + ' zł';
+        li.textContent = element.nazwa + ' - ' + element.cena + ' zł';
         lista.appendChild(li);
     });
 }
@@ -310,7 +310,7 @@ fetch(`szukaj.php?id=${id}&kategoria=${encodeURIComponent(kategoria)}`)
     .then(r => r.json())
     .then(dane => console.log(dane));
 
-// Lub z URLSearchParams (bezpieczniejsze — automatycznie koduje):
+// Lub z URLSearchParams (bezpieczniejsze, automatycznie koduje):
 const params = new URLSearchParams({
     id: 5,
     kategoria: 'elektronika',
@@ -347,7 +347,7 @@ async function wyslijJSON(dane) {
     }
 }
 
-// Metoda 2: FormData (multipart — też obsługuje pliki)
+// Metoda 2: FormData (multipart, też obsługuje pliki)
 async function wyslijFormularz(formularz) {
     const formData = new FormData(formularz);
 
@@ -355,7 +355,7 @@ async function wyslijFormularz(formularz) {
         const response = await fetch('zapisz.php', {
             method: 'POST',
             body: formData
-            // NIE ustawiaj Content-Type — przeglądarka ustawi go automatycznie z boundary
+            // NIE ustawiaj Content-Type, przeglądarka ustawi go automatycznie z boundary
         });
 
         const wynik = await response.json();
@@ -369,14 +369,14 @@ async function wyslijFormularz(formularz) {
 // $_POST['pole'] lub json_decode(file_get_contents('php://input'), true)
 ```
 
-### Obsługa błędów sieciowych — kompletny wzorzec
+### Obsługa błędów sieciowych: kompletny wzorzec
 
 ```javascript
 async function bezpieczneFetch(url, opcje = {}) {
     try {
         const response = await fetch(url, opcje);
 
-        // Błąd HTTP (404, 500 itp.) — fetch NIE rzuca wyjątku dla błędów HTTP!
+        // Błąd HTTP (404, 500 itp.), fetch NIE rzuca wyjątku dla błędów HTTP!
         if (!response.ok) {
             throw new Error(`Błąd HTTP: ${response.status} ${response.statusText}`);
         }
@@ -413,7 +413,7 @@ bezpieczneFetch('api.php?akcja=lista')
 
 ## 4. AJAX
 
-### XMLHttpRequest (stary sposób — nadal na egzaminach!)
+### XMLHttpRequest (stary sposób: nadal na egzaminach!)
 
 ```javascript
 // GET z XMLHttpRequest
@@ -485,7 +485,7 @@ document.querySelectorAll('.ajax-link').forEach(function(link) {
 });
 ```
 
-### Live search — wyszukiwanie w locie
+### Live search: wyszukiwanie w locie
 
 ```javascript
 // HTML: <input id="szukaj" type="search" placeholder="Szukaj...">
@@ -494,7 +494,7 @@ document.querySelectorAll('.ajax-link').forEach(function(link) {
 const inputSzukaj = document.getElementById('szukaj');
 const wyniki = document.getElementById('wyniki-szukania');
 
-// Debouncing — czekamy 300ms po wpisaniu zanim wysyłamy zapytanie
+// Debouncing, czekamy 300ms po wpisaniu zanim wysyłamy zapytanie
 let timer;
 
 inputSzukaj.addEventListener('input', function() {
@@ -536,7 +536,7 @@ function escapeHTML(str) {
 }
 ```
 
-### Infinite scroll — ładowanie kolejnych wyników
+### Infinite scroll: ładowanie kolejnych wyników
 
 ```javascript
 let strona = 1;
@@ -606,7 +606,7 @@ window.addEventListener('scroll', function() {
 // Zapisywanie
 localStorage.setItem('klucz', 'wartość');
 localStorage.setItem('liczba', String(42));          // wartości MUSZĄ być stringiem
-localStorage.setItem('obiekt', JSON.stringify({a:1})); // obiekty — JSON.stringify
+localStorage.setItem('obiekt', JSON.stringify({a:1})); // obiekty - JSON.stringify
 
 // Odczytywanie
 const wartosc = localStorage.getItem('klucz');       // zwraca null jeśli nie ma
@@ -735,7 +735,7 @@ function ustawMotyw(motyw) {
     localStorage.setItem('motyw', motyw);
 }
 
-// Przy ładowaniu strony — przywróć ustawienia
+// Przy ładowaniu strony, przywróć ustawienia
 document.addEventListener('DOMContentLoaded', function() {
     const motyw = localStorage.getItem('motyw') || 'jasny';
     document.body.className = motyw;
@@ -801,10 +801,10 @@ console.log(odpowiedz.dane[0].kategoria.nazwa); // 'Elektronika'
 
 // Iteracja z destrukturyzacją
 odpowiedz.dane.forEach(({ id, nazwa, kategoria, cena }) => {
-    console.log(`${id}: ${nazwa} (${kategoria.nazwa}) — ${cena} zł`);
+    console.log(`${id}: ${nazwa} (${kategoria.nazwa}) - ${cena} zł`);
 });
 
-// Optional chaining — bezpieczny dostęp
+// Optional chaining, bezpieczny dostęp
 const pierwszaKategoria = odpowiedz?.dane?.[0]?.kategoria?.nazwa;
 // nie rzuca błędu jeśli jakaś właściwość nie istnieje
 
@@ -946,25 +946,25 @@ document.getElementById('nip').addEventListener('blur', function() {
 });
 ```
 
-### preventDefault — najważniejsze zastosowania
+### preventDefault: najważniejsze zastosowania
 
 ```javascript
-// 1. Formularz — zapobiegamy wysłaniu i robimy to przez AJAX
+// 1. Formularz, zapobiegamy wysłaniu i robimy to przez AJAX
 formularz.addEventListener('submit', e => e.preventDefault());
 
-// 2. Link — zapobiegamy nawigacji
+// 2. Link, zapobiegamy nawigacji
 link.addEventListener('click', function(e) {
     e.preventDefault();
     // własna logika...
 });
 
-// 3. Kliknięcie prawym — własne menu kontekstowe
+// 3. Kliknięcie prawym, własne menu kontekstowe
 document.addEventListener('contextmenu', function(e) {
     e.preventDefault();
     pokazMenuKontekstowe(e.clientX, e.clientY);
 });
 
-// 4. Drag and drop — zezwolenie na upuszczanie
+// 4. Drag and drop, zezwolenie na upuszczanie
 dropZone.addEventListener('dragover', e => e.preventDefault());
 dropZone.addEventListener('drop', function(e) {
     e.preventDefault();
@@ -1018,19 +1018,19 @@ window.addEventListener('beforeunload', function(e) {
 });
 ```
 
-### Event delegation — dla dynamicznych elementów
+### Event delegation: dla dynamicznych elementów
 
 ```javascript
 // PROBLEM: elementy dodane dynamicznie nie mają event listenerów
 
-// ZLE — nie działa dla dynamicznie dodanych .przycisk
+// ZLE, nie działa dla dynamicznie dodanych .przycisk
 document.querySelectorAll('.przycisk').forEach(btn => {
     btn.addEventListener('click', handler); // tylko istniejące elementy!
 });
 
-// DOBRZE — delegacja na rodzica
+// DOBRZE, delegacja na rodzica
 document.getElementById('kontener').addEventListener('click', function(e) {
-    // e.target — element na który faktycznie kliknięto
+    // e.target, element na który faktycznie kliknięto
     if (e.target.matches('.przycisk')) {
         handler.call(e.target, e);
     }
@@ -1052,10 +1052,10 @@ document.getElementById('tabela').addEventListener('click', function(e) {
 });
 ```
 
-### Debouncing — opóźnienie wykonania
+### Debouncing: opóźnienie wykonania
 
 ```javascript
-// Debounce — wykonaj funkcję dopiero gdy użytkownik PRZESTAŁ wpisywać
+// Debounce, wykonaj funkcję dopiero gdy użytkownik PRZESTAŁ wpisywać
 function debounce(fn, opoznienie) {
     let timer;
     return function(...args) {
@@ -1071,10 +1071,10 @@ const debouncedSzukaj = debounce(function(e) {
 document.getElementById('szukaj').addEventListener('input', debouncedSzukaj);
 ```
 
-### Throttling — ograniczenie częstotliwości
+### Throttling: ograniczenie częstotliwości
 
 ```javascript
-// Throttle — wykonaj funkcję co najwyżej raz na X ms
+// Throttle, wykonaj funkcję co najwyżej raz na X ms
 function throttle(fn, limit) {
     let ostatnieWywolanie = 0;
     return function(...args) {
@@ -1145,7 +1145,7 @@ fetch('api.php')
 
 ```php
 <?php
-// zapisz.php — odbiera POST w formacie JSON
+// zapisz.php, odbiera POST w formacie JSON
 header('Content-Type: application/json');
 
 // Odczyt JSON z body żądania
@@ -1173,7 +1173,7 @@ echo json_encode(['status' => 'ok', 'komunikat' => 'Zapisano']);
 ?>
 ```
 
-### Sesje PHP a JavaScript — granice
+### Sesje PHP a JavaScript: granice
 
 ```javascript
 // JavaScript NIE MA dostępu do sesji PHP!
@@ -1217,21 +1217,21 @@ if (isset($_SESSION['uzytkownik'])) {
 
 ## 10. Bezpieczeństwo JavaScript
 
-### XSS — Cross-Site Scripting
+### XSS - Cross-Site Scripting
 
 ```javascript
 // CO TO JEST: wstrzykiwanie złośliwego JS do strony przez dane użytkownika
 
-// NIEBEZPIECZNE — XSS możliwy!
+// NIEBEZPIECZNE - XSS możliwy!
 const imie = 'Jan<script>alert("XSS!")</script>';
 document.getElementById('powitanie').innerHTML = 'Witaj, ' + imie;
 // → uruchomi złośliwy skrypt!
 
-// BEZPIECZNE — użyj textContent
+// BEZPIECZNE, użyj textContent
 document.getElementById('powitanie').textContent = 'Witaj, ' + imie;
 // → wyświetli tekst dosłownie, bez wykonania
 
-// Jeśli MUSISZ wstawić HTML — escapuj:
+// Jeśli MUSISZ wstawić HTML, escapuj:
 function escapeHTML(str) {
     return String(str)
         .replace(/&/g, '&amp;')
@@ -1245,7 +1245,7 @@ function escapeHTML(str) {
 element.innerHTML = `<span>${escapeHTML(danePodUzytkownika)}</span>`;
 ```
 
-### CSRF — Cross-Site Request Forgery
+### CSRF - Cross-Site Request Forgery
 
 ```javascript
 // CO TO JEST: złośliwa strona wykonuje żądania w imieniu zalogowanego użytkownika
@@ -1270,7 +1270,7 @@ fetch('akcja.php', {
 });
 ```
 
-### Walidacja — klient NIE zastępuje serwera
+### Walidacja: klient NIE zastępuje serwera
 
 ```
 WAŻNE NA EGZAMINIE:
@@ -1309,7 +1309,7 @@ export function odejmij(a, b) {
 
 export const PI = 3.14159;
 
-// Eksport domyślny (default export) — tylko jeden na plik
+// Eksport domyślny (default export), tylko jeden na plik
 export default class Kalkulator {
     constructor() {
         this.wynik = 0;
@@ -1348,7 +1348,7 @@ const k = new Kalkulator();
 
 ## 12. Promises vs async/await
 
-### Promise — tworzenie i łańcuchowanie
+### Promise: tworzenie i łańcuchowanie
 
 ```javascript
 // Tworzenie Promise
@@ -1384,7 +1384,7 @@ pobierzDane('users.php')
         document.getElementById('spinner').style.display = 'none';
     });
 
-// Promise.all — czekaj na kilka jednocześnie
+// Promise.all, czekaj na kilka jednocześnie
 Promise.all([
     fetch('users.php').then(r => r.json()),
     fetch('products.php').then(r => r.json()),
@@ -1394,7 +1394,7 @@ Promise.all([
 }).catch(blad => console.error(blad));
 ```
 
-### async/await — czytelniejszy zapis
+### async/await: czytelniejszy zapis
 
 ```javascript
 // Każda funkcja async zwraca Promise
@@ -1462,7 +1462,7 @@ function bezpiecznaOperacja() {
         return null;
 
     } finally {
-        // Zawsze się wykona — niezależnie od błędu
+        // Zawsze się wykona, niezależnie od błędu
         console.log('Operacja zakończona');
     }
 }
@@ -1483,7 +1483,7 @@ fetch('api.php')
     });
 ```
 
-### window.onerror — globalny handler błędów
+### window.onerror: globalny handler błędów
 
 ```javascript
 // Łapie nieobsłużone błędy JS
@@ -1556,7 +1556,7 @@ el?.style?.display; // optional chaining
 
 // 2. Zły typ danych
 const liczba = "5";
-liczba.toFixed(2); // TypeError — string nie ma toFixed
+liczba.toFixed(2); // TypeError, string nie ma toFixed
 
 // Napraw:
 parseFloat(liczba).toFixed(2);
@@ -1573,7 +1573,7 @@ parseFloat(liczba).toFixed(2);
 // header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
 // header('Access-Control-Allow-Headers: Content-Type, X-CSRF-Token');
 
-// Na MAMP — żądania z localhost:3000 do localhost:8080 też mogą mieć CORS!
+// Na MAMP, żądania z localhost:3000 do localhost:8080 też mogą mieć CORS!
 // Rozwiązanie: trzymaj frontend i backend na tym samym origin
 // lub skonfiguruj odpowiednie nagłówki w PHP
 ```
@@ -1582,13 +1582,13 @@ parseFloat(liczba).toFixed(2);
 
 ## 15. Debugging
 
-### console — rodzaje
+### console: rodzaje
 
 ```javascript
 console.log('Zwykłe info');
-console.warn('Ostrzeżenie — żółty');
-console.error('Błąd — czerwony');
-console.info('Informacja — niebieska ikona');
+console.warn('Ostrzeżenie, żółty');
+console.error('Błąd, czerwony');
+console.info('Informacja, niebieska ikona');
 
 // Tabela (świetne do tablic obiektów!)
 const uzytkownicy = [
@@ -1611,7 +1611,7 @@ console.time('fetchDanych');
 await fetch('api.php');
 console.timeEnd('fetchDanych'); // "fetchDanych: 145ms"
 
-// Asercja — log tylko gdy warunek fałszywy
+// Asercja, log tylko gdy warunek fałszywy
 console.assert(1 === 2, 'To jest fałsz!'); // wyświetli komunikat
 ```
 
@@ -1628,15 +1628,15 @@ function skomplikowanaFunkcja(x) {
 // DevTools → Sources → wstawianie breakpointów:
 // - Klik na numer linii = standardowy breakpoint
 // - Prawoklik na linię = conditional breakpoint (np. i === 5)
-// - XHR/fetch breakpoints — zatrzymaj gdy fetch jest wysyłany
-// - DOM breakpoints — zatrzymaj gdy zmienia się DOM
+// - XHR/fetch breakpoints, zatrzymaj gdy fetch jest wysyłany
+// - DOM breakpoints, zatrzymaj gdy zmienia się DOM
 
 // Zakładki DevTools:
-// Console   — logi, błędy, interaktywna konsola JS
-// Sources   — kod, debugger, breakpoints
-// Network   — żądania HTTP, fetch, XHR (tu widzisz co wysyłasz do PHP!)
-// Elements  — DOM, style CSS
-// Application — localStorage, sessionStorage, cookies
+// Console   - logi, błędy, interaktywna konsola JS
+// Sources   - kod, debugger, breakpoints
+// Network   - żądania HTTP, fetch, XHR (tu widzisz co wysyłasz do PHP!)
+// Elements  - DOM, style CSS
+// Application, localStorage, sessionStorage, cookies
 ```
 
 ---
@@ -1646,7 +1646,7 @@ function skomplikowanaFunkcja(x) {
 ### Module Pattern
 
 ```javascript
-// Ukrywa wewnętrzny stan — prywatne zmienne przez closure
+// Ukrywa wewnętrzny stan, prywatne zmienne przez closure
 const KoszykModul = (function() {
     // Prywatne
     let pozycje = [];
@@ -1667,18 +1667,18 @@ const KoszykModul = (function() {
             zapiszDoLS();
         },
         pobierzPozycje() {
-            return [...pozycje]; // kopia — nie daj dostępu do oryginału
+            return [...pozycje]; // kopia, nie daj dostępu do oryginału
         },
         pobierzSume() {
             return pozycje.reduce((s, p) => s + p.cena * p.ilosc, 0);
         }
     };
-})(); // IIFE — Immediately Invoked Function Expression
+})(); // IIFE - Immediately Invoked Function Expression
 
 // Użycie:
 KoszykModul.dodaj({ nazwa: 'Produkt A', cena: 99.99, ilosc: 1 });
 console.log(KoszykModul.pobierzPozycje());
-// pozycje — niedostępne bezpośrednio! (private)
+// pozycje, niedostępne bezpośrednio! (private)
 ```
 
 ### Revealing Module Pattern
@@ -1959,21 +1959,21 @@ eval("alert('niebezpieczne!')"); // XSS, trudne do debugowania
 Array.prototype.last = function() { return this[this.length - 1]; }; // ZLE
 
 // 3. Nie używaj var (używaj let i const)
-var x = 1; // ZLE — var ma zasięg funkcji, nie bloku
+var x = 1; // ZLE, var ma zasięg funkcji, nie bloku
 let y = 1; // DOBRZE
-const z = 1; // DOBRZE — jeśli nie zmieniana
+const z = 1; // DOBRZE, jeśli nie zmieniana
 
 // 4. Nie ignoruj błędów
-fetch(url).then(handler); // ZLE — brak .catch()
+fetch(url).then(handler); // ZLE, brak .catch()
 fetch(url).then(handler).catch(err => console.error(err)); // DOBRZE
 
 // 5. Nie używaj synchronicznego XHR (blokuje UI)
-xhr.open('GET', url, false); // ZLE — false = synchroniczne
-xhr.open('GET', url, true);  // DOBRZE — asynchroniczne
+xhr.open('GET', url, false); // ZLE, false = synchroniczne
+xhr.open('GET', url, true);  // DOBRZE, asynchroniczne
 
 // 6. Nie porównuj luźno gdy możesz ściśle
-if (x == "5") // ZLE — typ konwersja
-if (x === "5") // DOBRZE — ścisłe porównanie
+if (x == "5") // ZLE, typ konwersja
+if (x === "5") // DOBRZE, ścisłe porównanie
 
 // 7. Nie zostawiaj console.log w produkcji
 // Użyj flagi środowiskowej:
@@ -1986,7 +1986,7 @@ localStorage.setItem('token_jwt', token);     // NIEBEZPIECZNE (XSS może wykra�
 // Bezpieczniejsze: cookie z HttpOnly i Secure (PHP)
 
 // 9. Nie buduj URL-i przez konkatenację stringów
-fetch('api.php?q=' + uzytkownikInput); // ZLE — brak enkodowania
+fetch('api.php?q=' + uzytkownikInput); // ZLE, brak enkodowania
 fetch('api.php?q=' + encodeURIComponent(uzytkownikInput)); // DOBRZE
 
 // 10. Unikaj zagnieżdżonych callbacków (callback hell)
@@ -1997,7 +1997,7 @@ getData(function(a) {
         });
     });
 });
-// Zamiast tego — Promises lub async/await
+// Zamiast tego - Promises lub async/await
 ```
 
 ---
@@ -2016,11 +2016,11 @@ arrow functions            →     NIE obsługiwane (IE nie)
 const/let                  →     NIE obsługiwane przez IE
 fetch                      →     NIE obsługiwane przez IE (potrzeba polyfill)
 
-Na egzaminie INF.03 — nie musisz znać Babel szczegółowo,
+Na egzaminie INF.03, nie musisz znać Babel szczegółowo,
 ale rozumiej POJĘCIE transpilacji!
 ```
 
-### Babel — co to jest (pojęcie)
+### Babel: co to jest (pojęcie)
 
 ```
 Babel = narzędzie które konwertuje nowoczesny JS (ES2015+)
@@ -2035,7 +2035,7 @@ const imie = dane?.imie ?? 'X'; →   var imie = (dane && dane.imie != null) ? d
 
 Babel nie jest wymagany na egzaminie, ale:
 - Warto wiedzieć że istnieje
-- Na MAMP/lokalny serwer: używaj Chrome/Firefox — wspierają ES2020+
+- Na MAMP/lokalny serwer: używaj Chrome/Firefox, wspierają ES2020+
 ```
 
 ### Polyfill
@@ -2090,7 +2090,7 @@ Używaj Vanilla JS gdy:
 - Nowy projekt
 - Chcesz zrozumieć co robi kod
 - Ważna jest wydajność (mniej danych do załadowania)
-- Egzamin INF.03 — lepiej pokazać znajomość czystego JS!
+- Egzamin INF.03, lepiej pokazać znajomość czystego JS!
 ```
 
 ### Najczęstsze wzorce jQuery przepisane na Vanilla JS
@@ -2120,7 +2120,7 @@ fetch(url, { method: 'POST', body: JSON.stringify(data) })
 
 ---
 
-## SZYBKA LISTA KONTROLNA — Egzamin INF.03
+## SZYBKA LISTA KONTROLNA - Egzamin INF.03
 
 ```
 PRZED ODDANIEM PRACY SPRAWDŹ:
@@ -2132,10 +2132,10 @@ PRZED ODDANIEM PRACY SPRAWDŹ:
 [ ] JSON.parse() w try/catch
 [ ] encodeURIComponent() dla parametrów URL
 [ ] Walidacja zarówno po stronie JS jak i PHP
-[ ] localStorage — dane jako string (JSON.stringify/parse)
+[ ] localStorage, dane jako string (JSON.stringify/parse)
 [ ] Bez eval(), bez var (używaj let/const)
 ```
 
 ---
 
-*Ściągawka: INF.03.5 — Programowanie Aplikacji | JavaScript | Technik Programista*
+*Ściągawka: INF.03.5 - Programowanie Aplikacji | JavaScript | Technik Programista*

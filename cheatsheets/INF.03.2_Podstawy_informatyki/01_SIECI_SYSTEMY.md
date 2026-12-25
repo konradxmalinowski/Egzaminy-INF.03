@@ -231,7 +231,7 @@ Przyklad: 45 (dec) → binarny
 
 Czytamy reszty od dolu: 101101
 Wynik: 45 (dec) = 101101 (bin)
-Sprawdzenie: 32+8+4+1 = 45 ✓
+Sprawdzenie: 32+8+4+1 = 45 
 ```
 
 #### Binarny → Dziesietny (metoda poteg)
@@ -322,7 +322,7 @@ Przyklad: 100 (dec) → oktalny
   1 : 8 =  0  reszta 1
 
 Wynik: 100 (dec) = 144 (oct)
-Sprawdzenie: 1×64 + 4×8 + 4×1 = 64+32+4 = 100 ✓
+Sprawdzenie: 1×64 + 4×8 + 4×1 = 64+32+4 = 100 
 ```
 
 ---
@@ -357,7 +357,7 @@ Zakres 8-bitowy: od -128 do +127
 
 Weryfikacja -5:
 -128 + 64 + 32 + 16 + 8 + 0 + 2 + 1
-= -128 + 123 = -5 ✓
+= -128 + 123 = -5 
 ```
 
 ### Jak sprawdzic czy liczba jest ujemna?
@@ -449,7 +449,7 @@ Przyklad: 1011 + 1101
   ------
   11000   (24 dec)
 
-Sprawdzenie: 11 + 13 = 24 ✓
+Sprawdzenie: 11 + 13 = 24 
 
 Krok po kroku:
   Kolumna 0: 1+1 = 0, przen=1

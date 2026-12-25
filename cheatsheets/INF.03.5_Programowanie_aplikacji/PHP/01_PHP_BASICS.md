@@ -1,6 +1,6 @@
-# 🔧 ŚCIĄGAWKA: PHP Podstawy (INF.03.5)
+# ŚCIĄGAWKA: PHP Podstawy (INF.03.5)
 
-## 1️⃣ Hello WORLD
+## 1. Hello WORLD
 
 ```php
 <?php
@@ -8,7 +8,7 @@
 ?>
 ```
 
-## 2️⃣ ZMIENNE I TYPY DANYCH
+## 2. ZMIENNE I TYPY DANYCH
 
 ```php
 <?php
@@ -36,7 +36,7 @@
 ?>
 ```
 
-## 3️⃣ ECHO I PRINT
+## 3. ECHO I PRINT
 
 ```php
 <?php
@@ -53,7 +53,7 @@
 ?>
 ```
 
-## 4️⃣ OPERATORY
+## 4. OPERATORY
 
 ```php
 <?php
@@ -77,7 +77,7 @@
 ?>
 ```
 
-## 5️⃣ INSTRUKCJE STERUJĄCE
+## 5. INSTRUKCJE STERUJĄCE
 
 ```php
 <?php
@@ -104,7 +104,7 @@
 ?>
 ```
 
-## 6️⃣ PĘTLE
+## 6. PĘTLE
 
 ```php
 <?php
@@ -139,7 +139,7 @@
 ?>
 ```
 
-## 7️⃣ FUNKCJE
+## 7. FUNKCJE
 
 ```php
 <?php
@@ -176,7 +176,7 @@
 ?>
 ```
 
-## 8️⃣ FORMULARZE (GET/POST)
+## 8. FORMULARZE (GET/POST)
 
 ```php
 <!-- HTML -->
@@ -227,7 +227,7 @@
 ?>
 ```
 
-## 9️⃣ SESJE (SESSIONS)
+## 9. SESJE (SESSIONS)
 
 ```php
 <?php
@@ -256,7 +256,7 @@
 ?>
 ```
 
-## 🔟 CIASTECZKA (COOKIES)
+## 10. CIASTECZKA (COOKIES)
 
 ```php
 <?php
@@ -277,7 +277,7 @@
 ?>
 ```
 
-## 1️⃣1️⃣ BAZY DANYCH (MySQLi)
+## 1.1. BAZY DANYCH (MySQLi)
 
 ```php
 <?php
@@ -309,7 +309,7 @@
 ?>
 ```
 
-## 1️⃣2️⃣ BEZPIECZEŃSTWO
+## 1.2. BEZPIECZEŃSTWO
 
 ```php
 <?php
@@ -336,7 +336,7 @@
 ?>
 ```
 
-## 1️⃣3️⃣ PODSUMOWANIE
+## 1.3. PODSUMOWANIE
 
 - **Echo** - output do HTML
 - **Variables** - $zmienna
@@ -350,4 +350,4 @@
 
 ---
 
-**Powodzenia! 🎓**
+**Powodzenia! **

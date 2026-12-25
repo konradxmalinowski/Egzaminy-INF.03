@@ -1,17 +1,17 @@
-# 📚 ŚCIĄGAWKI DO EGZAMINU INF.03 — TECHNIK PROGRAMISTA
+# ŚCIĄGAWKI DO EGZAMINU INF.03 - TECHNIK PROGRAMISTA
 
 > **38 plików · ~30 000 linii · wszystkie sekcje + ćwiczenia + testy + diagramy**
 
 Komprehensywna kolekcja ściaģawek przygotowujących do egzaminu zawodowego  
-**INF.03 – Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych**
+**INF.03 - Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych**
 
 ---
 
-## ⚡ ZACZNIJ TUTAJ: Wzorzec egzaminacyjny
+## ZACZNIJ TUTAJ: Wzorzec egzaminacyjny
 
 > **[WZORZEC_EGZAMINACYJNY.md](./WZORZEC_EGZAMINACYJNY.md)** ← przeczytaj jako pierwszy!
 
-Oparty na analizie prawdziwych egzaminów 2024–2026. Zawiera:
+Oparty na analizie prawdziwych egzaminów 2024-2026. Zawiera:
 - Kompletny wzorzec pliku PHP z połączeniem MySQL
 - Float layout CSS (dokładnie jak w egzaminie)
 - 4 typowe kwerendy SQL z egzaminów
@@ -21,19 +21,19 @@ Oparty na analizie prawdziwych egzaminów 2024–2026. Zawiera:
 
 ---
 
-## 📂 MAPA ŚCIAĢAWEK
+## MAPA ŚCIAĢAWEK
 
-### 🔴 INF.03.1 – Bezpieczeństwo i Higiena Pracy
+### INF.03.1 - Bezpieczeństwo i Higiena Pracy
 | Plik | Zawartość |
 |------|-----------|
 | [SCIAGAWKA_BHP_Rozszerzona.md](./INF.03.1_BHP/SCIAGAWKA_BHP_Rozszerzona.md) | Prawo BHP, organy nadzoru (PIP/PIS/UDT), obowiązki pracownika, zagrożenia biurowe, ergonomia, RKO krok po kroku, środki ochrony PPE |
 
-### 🟠 INF.03.2 – Podstawy Informatyki
+### INF.03.2 - Podstawy Informatyki
 | Plik | Zawartość |
 |------|-----------|
 | [01_SIECI_SYSTEMY.md](./INF.03.2_Podstawy_informatyki/01_SIECI_SYSTEMY.md) | Topologie sieci, model OSI (7 warstw), TCP/IP (4 warstwy), protokoły z portami, IPv4/maski, WiFi 802.11, systemy liczbowe z konwersjami krok po kroku, kod U2, operacje logiczne AND/OR/XOR, cyberbezpieczeństwo (malware + ataki), parametry sprzętu, RODO, WCAG 2.0 |
 
-### 🟡 INF.03.3 – Projektowanie Stron Internetowych
+### INF.03.3 - Projektowanie Stron Internetowych
 | Plik | Zawartość |
 |------|-----------|
 | [01_HTML_TAGS.md](./INF.03.3_Projektowanie_stron/01_HTML_TAGS.md) | Semantyczne znaczniki HTML5, formularze (wszystkie typy input), tabele, media, atrybuty ARIA, dostępność |
@@ -46,81 +46,81 @@ Oparty na analizie prawdziwych egzaminów 2024–2026. Zawiera:
 | [05_HOSTING_DOMENY.md](./INF.03.3_Projektowanie_stron/05_HOSTING_DOMENY.md) | Rodzaje hostingu (shared/VPS/cloud), domeny i TLD, rekordy DNS, SSL/Let's Encrypt, Apache vs Nginx, .htaccess, FTP/SFTP, XAMPP/MAMP |
 | [06_TESTOWANIE_WALIDACJA.md](./INF.03.3_Projektowanie_stron/06_TESTOWANIE_WALIDACJA.md) | DevTools (F12), walidacja HTML/CSS (W3C), SEO (meta, OpenGraph, Core Web Vitals), WCAG 2.0 (A/AA/AAA), PageSpeed, Lighthouse |
 
-### 🟢 INF.03.4 – Projektowanie i Administrowanie Bazami Danych
+### INF.03.4 - Projektowanie i Administrowanie Bazami Danych
 | Plik | Zawartość |
 |------|-----------|
 | [SQL/01_SQL_BASICS.md](./INF.03.4_Bazy_danych/SQL/01_SQL_BASICS.md) | DDL/DML/DCL/TCL, typy danych, CREATE/ALTER/DROP, SELECT/INSERT/UPDATE/DELETE, JOINy, GROUP BY, widoki, indeksy, transakcje |
-| [SQL/02_SQL_ZAAWANSOWANY.md](./INF.03.4_Bazy_danych/SQL/02_SQL_ZAAWANSOWANY.md) | **Wzorce z prawdziwych egzaminów 2024–2026**, 20+ przykładów, LIKE/REGEXP, funkcje daty/stringów, CASE WHEN, podzapytania, ALTER TABLE, mnemotechnika |
+| [SQL/02_SQL_ZAAWANSOWANY.md](./INF.03.4_Bazy_danych/SQL/02_SQL_ZAAWANSOWANY.md) | **Wzorce z prawdziwych egzaminów 2024-2026**, 20+ przykładów, LIKE/REGEXP, funkcje daty/stringów, CASE WHEN, podzapytania, ALTER TABLE, mnemotechnika |
 | [02_ER_NORMALIZACJA.md](./INF.03.4_Bazy_danych/02_ER_NORMALIZACJA.md) | Pojęcia baz danych, typy danych MySQL, notacje E-R (Chen/UML/Crow's Foot), relacje 1:1/1:N/M:N z SQL, normalizacja 1NF→3NF z przykładami tabel |
 | [03_MYSQL_ZARZADZANIE.md](./INF.03.4_Bazy_danych/03_MYSQL_ZARZADZANIE.md) | CREATE/GRANT/REVOKE użytkownicy, mysqldump (backup), phpMyAdmin krok po kroku, EXPLAIN/indeksy/ANALYZE, MariaDB vs MySQL, InnoDB vs MyISAM, triggery, procedury |
 | [04_MARIADB.md](./INF.03.4_Bazy_danych/04_MARIADB.md) | Historia MariaDB, różnice vs MySQL, silniki (InnoDB/MyISAM/Aria), window functions, typy INET6/UUID, konfiguracja, backup mariabackup, replikacja Galera |
 | [05_MYSQL_QUICK.md](./INF.03.4_Bazy_danych/05_MYSQL_QUICK.md) | Szybka referencja MySQL: wszystkie typy danych, DDL/DML/JOINy, funkcje daty/stringów, procedury, triggery, EXPLAIN, typowe błędy z rozwiązaniami |
 | [06_PHPMYADMIN.md](./INF.03.4_Bazy_danych/06_PHPMYADMIN.md) | Interfejs phpMyAdmin, tworzenie baz/tabel, import/eksport (.sql/.csv), relacje, zarządzanie użytkownikami, optymalizacja, typowe problemy |
 
-### 🔵 INF.03.5 – Programowanie Aplikacji Internetowych
+### INF.03.5 - Programowanie Aplikacji Internetowych
 | Plik | Zawartość |
 |------|-----------|
 | [PHP/01_PHP_BASICS.md](./INF.03.5_Programowanie_aplikacji/PHP/01_PHP_BASICS.md) | Syntax, zmienne, tablice, pętle, funkcje, formularze GET/POST, sesje, cookies, podstawy MySQLi |
 | [PHP/02_PHP_MYSQL_EGZAMIN.md](./INF.03.5_Programowanie_aplikacji/PHP/02_PHP_MYSQL_EGZAMIN.md) | **Kompletny wzorzec egzaminacyjny PHP+MySQL**, MySQLi OOP vs proceduralne, fetch_assoc/fetch_row, walidacja, CRUD w PHP, 7 typowych błędów z rozwiązaniami |
 | [03_JS_APLIKACJE.md](./INF.03.5_Programowanie_aplikacji/03_JS_APLIKACJE.md) | JS w aplikacjach: Fetch API + PHP backend, LocalStorage, FormData, walidacja, AJAX, XSS/CSRF ochrona, debugging, wzorce projektowe |
 
-### 🟤 CMS – WordPress i Joomla
+### CMS - WordPress i Joomla
 | Plik | Zawartość |
 |------|-----------|
 | [00_CMS_INTRO.md](./CMS/00_CMS_INTRO.md) | Porównanie CMS-ów (WordPress/Joomla/Drupal/Magento), zalety, wady, kiedy używać |
 | [01_WORDPRESS.md](./CMS/01_WORDPRESS.md) | Instalacja, panel admina, wpisy/strony/media, wtyczki, motywy, użytkownicy, bezpieczeństwo |
 | [02_JOOMLA.md](./CMS/02_JOOMLA.md) | Instalacja, komponenty, moduły, szablony, zarządzanie użytkownikami |
 
-### ⚪ INF.03.6 – Język Obcy Zawodowy
+### INF.03.6 - Język Obcy Zawodowy
 | Plik | Zawartość |
 |------|-----------|
 | [01_IT_SLOWNICTWO.md](./INF.03.6_Język_obcy/01_IT_SLOWNICTWO.md) | 6 kategorii słownictwa EN/PL (bazy danych, frontend, backend, sieć, bezpieczeństwo, programowanie), kody HTTP, błędy MySQL/PHP, skróty IT |
 
-### ⚪ INF.03.7 – Kompetencje Personalne i Społeczne
+### INF.03.7 - Kompetencje Personalne i Społeczne
 | Plik | Zawartość |
 |------|-----------|
 | [01_KOMPETENCJE.md](./INF.03.7_Kompetencje/01_KOMPETENCJE.md) | Etyka zawodowa, zarządzanie czasem (Pomodoro, macierz Eisenhowera), kreatywność (SCAMPER), stres i burnout, certyfikaty IT, komunikacja (model FUKO), negocjacje (BATNA), 5 WHY, model Belbina, etapy Tuckmana |
 
-### ⚪ INF.03.8 – Organizacja Pracy Małych Zespołów
+### INF.03.8 - Organizacja Pracy Małych Zespołów
 | Plik | Zawartość |
 |------|-----------|
 | [01_ORGANIZACJA_PRACY.md](./INF.03.8_Organizacja/01_ORGANIZACJA_PRACY.md) | Role w projekcie IT, Waterfall/Scrum/Kanban/Agile z tabelami, Manifest Agile, Jira/Trello/GitHub Projects, Git workflow, Diagram Gantta, dokumentacja (SRS/TDD/README), ceremonie Scrum |
 
 ---
 
-## 📐 DIAGRAMY ASCII
+## DIAGRAMY ASCII
 
 | Plik | Zawartość |
 |------|-----------|
-| [Diagramy/01_ER_DIAGRAMY.md](./Diagramy/01_ER_DIAGRAMY.md) | Diagramy E-R baz `przepisy`, `pogoda`, e-sklep, szkoła w ASCII — Crow's Foot, Chen, UML |
+| [Diagramy/01_ER_DIAGRAMY.md](./Diagramy/01_ER_DIAGRAMY.md) | Diagramy E-R baz `przepisy`, `pogoda`, e-sklep, szkoła w ASCII - Crow's Foot, Chen, UML |
 | [Diagramy/02_ARCHITEKTURA_CMS.md](./Diagramy/02_ARCHITEKTURA_CMS.md) | Architektura WordPress/Joomla, model MVC, struktura folderów, schemat tabel WP/Joomla |
 | [Diagramy/03_PRZEPLYW_DANYCH.md](./Diagramy/03_PRZEPLYW_DANYCH.md) | HTTP request flow, PHP+MySQL pipeline, OSI/TCP-IP, DNS, SSL handshake, upload pliku |
 
 ---
 
-## 📝 ĆWICZENIA PRAKTYCZNE
+## ĆWICZENIA PRAKTYCZNE
 
 | Plik | Zawartość |
 |------|-----------|
-| [Cwiczenia/01_SQL_CWICZENIA.md](./Cwiczenia/01_SQL_CWICZENIA.md) | 25 zadań SQL z rozwiązaniami — SELECT/JOIN/GROUP BY/INSERT/ALTER na bazach `przepisy` i `pogoda` |
-| [Cwiczenia/02_HTML_CSS_CWICZENIA.md](./Cwiczenia/02_HTML_CSS_CWICZENIA.md) | 20 zadań HTML/CSS z rozwiązaniami — float layout, responsive, animacje, formularze, Grid |
-| [Cwiczenia/03_PHP_CWICZENIA.md](./Cwiczenia/03_PHP_CWICZENIA.md) | 12 zadań PHP+MySQL — lista, szczegóły, formularze, sesja, upload, paginacja, JSON API |
+| [Cwiczenia/01_SQL_CWICZENIA.md](./Cwiczenia/01_SQL_CWICZENIA.md) | 25 zadań SQL z rozwiązaniami - SELECT/JOIN/GROUP BY/INSERT/ALTER na bazach `przepisy` i `pogoda` |
+| [Cwiczenia/02_HTML_CSS_CWICZENIA.md](./Cwiczenia/02_HTML_CSS_CWICZENIA.md) | 20 zadań HTML/CSS z rozwiązaniami - float layout, responsive, animacje, formularze, Grid |
+| [Cwiczenia/03_PHP_CWICZENIA.md](./Cwiczenia/03_PHP_CWICZENIA.md) | 12 zadań PHP+MySQL - lista, szczegóły, formularze, sesja, upload, paginacja, JSON API |
 
 ---
 
-## 🧪 TESTY EGZAMINACYJNE
+## TESTY EGZAMINACYJNE
 
 | Plik | Zawartość |
 |------|-----------|
 | [Testy/01_TEST_PYTANIA.md](./Testy/01_TEST_PYTANIA.md) | **60 pytań A/B/C/D** ze wszystkich działów INF.03 z wyjaśnieniami |
-| [Testy/02_TEST_SQL.md](./Testy/02_TEST_SQL.md) | 25 pytań SQL — DDL, DML, JOINy, GROUP BY, wzorce egzaminacyjne |
-| [Testy/03_TEST_PHP_HTML_CSS.md](./Testy/03_TEST_PHP_HTML_CSS.md) | 35 pytań PHP/HTML/CSS — formularze, sesje, MySQLi, selektory, float layout |
+| [Testy/02_TEST_SQL.md](./Testy/02_TEST_SQL.md) | 25 pytań SQL - DDL, DML, JOINy, GROUP BY, wzorce egzaminacyjne |
+| [Testy/03_TEST_PHP_HTML_CSS.md](./Testy/03_TEST_PHP_HTML_CSS.md) | 35 pytań PHP/HTML/CSS - formularze, sesje, MySQLi, selektory, float layout |
 
 ---
 
-## 🎯 CO NAJCZĘŚCIEJ NA EGZAMINIE
+## CO NAJCZĘŚCIEJ NA EGZAMINIE
 
-Na podstawie analizy egzaminów INF.03 z lat 2024–2026:
+Na podstawie analizy egzaminów INF.03 z lat 2024-2026:
 
 ### SQL (zawsze 4 kwerendy)
 ```sql
@@ -166,24 +166,24 @@ aside, main, section { float: left; }
 
 ---
 
-## 📅 PLAN NAUKI (20 dni do 100%)
+## PLAN NAUKI (20 dni do 100%)
 
 | Dni | Temat | Pliki |
 |-----|-------|-------|
-| 1–2 | **BHP + Podstawy** | INF.03.1, INF.03.2 |
-| 3–5 | **HTML + CSS** | HTML, CSS selektory, CSS layout |
-| 6–8 | **SQL podstawy + JOIN** | SQL basics, SQL zaawansowany |
-| 9–11 | **PHP + MySQL** | PHP basics, **PHP egzamin** ⭐ |
-| 12–14 | **Bazy danych zaawansowane** | E-R, normalizacja, MySQL zarządzanie |
-| 15–16 | **CMS** | WordPress, Joomla |
+| 1-2 | **BHP + Podstawy** | INF.03.1, INF.03.2 |
+| 3-5 | **HTML + CSS** | HTML, CSS selektory, CSS layout |
+| 6-8 | **SQL podstawy + JOIN** | SQL basics, SQL zaawansowany |
+| 9-11 | **PHP + MySQL** | PHP basics, **PHP egzamin**  |
+| 12-14 | **Bazy danych zaawansowane** | E-R, normalizacja, MySQL zarządzanie |
+| 15-16 | **CMS** | WordPress, Joomla |
 | 17 | **JavaScript + jQuery** | JS basics, jQuery |
 | 18 | **Grafika + Multimedia + Hosting** | Grafika, Video/Audio, Hosting |
 | 19 | **Pozostałe** | INF.03.6, 3.7, 3.8 |
-| 20 | **POWTÓRKA** | **WZORZEC EGZAMINACYJNY** ⭐ |
+| 20 | **POWTÓRKA** | **WZORZEC EGZAMINACYJNY**  |
 
 ---
 
-## ✅ CHECKSLISTA PRZED EGZAMINEM
+## CHECKSLISTA PRZED EGZAMINEM
 
 ### SQL
 - [ ] Umiem pisać SELECT z WHERE i JOIN jednocześnie
@@ -210,4 +210,4 @@ aside, main, section { float: left; }
 
 ---
 
-**25 plików · ~12 400 linii · Powodzenia na egzaminie! 🎓**
+**25 plików · ~12 400 linii · Powodzenia na egzaminie! **

@@ -1,6 +1,6 @@
-# ŚCIĄGAWKA: MySQL — Szybka Referencja (INF.03.4)
+# ŚCIĄGAWKA: MySQL - Szybka Referencja (INF.03.4)
 
-> Egzamin INF.03 — Technik Programista | Bazy danych
+> Egzamin INF.03 - Technik Programista | Bazy danych
 > Dotyczy MySQL 5.7 / 8.0 i MariaDB 10.x (kompatybilne)
 
 ---
@@ -9,12 +9,12 @@
 
 1. [Typy danych MySQL](#1-typy-danych-mysql)
 2. [Ograniczenia (Constraints)](#2-ograniczenia-constraints)
-3. [DDL — CREATE TABLE](#3-ddl--create-table)
-4. [DDL — ALTER TABLE](#4-ddl--alter-table)
-5. [DML — SELECT](#5-dml--select)
-6. [DML — INSERT](#6-dml--insert)
-7. [DML — UPDATE z JOIN](#7-dml--update-z-join)
-8. [DML — DELETE, TRUNCATE, DROP](#8-dml--delete-truncate-drop)
+3. [DDL - CREATE TABLE](#3-ddl--create-table)
+4. [DDL - ALTER TABLE](#4-ddl--alter-table)
+5. [DML - SELECT](#5-dml--select)
+6. [DML - INSERT](#6-dml--insert)
+7. [DML - UPDATE z JOIN](#7-dml--update-z-join)
+8. [DML - DELETE, TRUNCATE, DROP](#8-dml--delete-truncate-drop)
 9. [JOINy](#9-jointy)
 10. [GROUP BY, HAVING, ORDER BY, LIMIT](#10-group-by-having-order-by-limit)
 11. [Funkcje agregujące](#11-funkcje-agregujące)
@@ -29,9 +29,9 @@
 20. [Triggery](#20-triggery)
 21. [Użytkownicy i uprawnienia](#21-użytkownicy-i-uprawnienia)
 22. [Zmienne systemowe](#22-zmienne-systemowe)
-23. [EXPLAIN — analiza zapytań](#23-explain--analiza-zapytań)
+23. [EXPLAIN, analiza zapytań](#23-explain--analiza-zapytań)
 24. [Typowe błędy MySQL](#24-typowe-błędy-mysql)
-25. [Anti-patterns — czego unikać](#25-anti-patterns--czego-unikać)
+25. [Anti-patterns, czego unikać](#25-anti-patterns--czego-unikać)
 
 ---
 
@@ -156,11 +156,11 @@ CREATE TABLE zdarzenia (
 ### Typy specjalne
 
 ```sql
--- ENUM — lista dozwolonych wartości (przechowywana jako liczba)
+-- ENUM, lista dozwolonych wartości (przechowywana jako liczba)
 status ENUM('aktywny', 'nieaktywny', 'oczekujacy', 'zablokowany')
 plec ENUM('M', 'K', 'N')
 
--- SET — zestaw wartości (można wybrać wiele)
+-- SET, zestaw wartości (można wybrać wiele)
 uprawnienia SET('czytaj', 'pisz', 'usun', 'admin')
 dni_pracy SET('Pon', 'Wt', 'Sr', 'Czw', 'Pt', 'Sob', 'Nd')
 
@@ -182,7 +182,7 @@ trasa LINESTRING
 | Ograniczenie | Opis | Przykład |
 |-------------|------|----------|
 | PRIMARY KEY | Unikalny identyfikator wiersza, NOT NULL | `id INT PRIMARY KEY` |
-| FOREIGN KEY | Klucz obcy — relacja między tabelami | `FOREIGN KEY (col) REFERENCES ...` |
+| FOREIGN KEY | Klucz obcy - relacja między tabelami | `FOREIGN KEY (col) REFERENCES ...` |
 | UNIQUE | Wartość unikalna w kolumnie | `email VARCHAR(255) UNIQUE` |
 | NOT NULL | Wartość wymagana | `imie VARCHAR(50) NOT NULL` |
 | DEFAULT | Wartość domyślna | `status VARCHAR(20) DEFAULT 'aktywny'` |
@@ -249,11 +249,11 @@ CREATE TABLE zamowienia (
 
 ```sql
 -- ON DELETE / ON UPDATE opcje:
--- RESTRICT  — zabrania usunięcia/modyfikacji rodzica jeśli są dzieci (DEFAULT)
--- CASCADE   — usuwa/aktualizuje dzieci razem z rodzicem
--- SET NULL  — ustawia FK na NULL przy usunięciu/modyfikacji rodzica
--- NO ACTION — jak RESTRICT (sprawdzanie po transakcji)
--- SET DEFAULT — ustawia domyślną wartość (rzadko używane)
+-- RESTRICT  - zabrania usunięcia/modyfikacji rodzica jeśli są dzieci (DEFAULT)
+-- CASCADE   - usuwa/aktualizuje dzieci razem z rodzicem
+-- SET NULL  - ustawia FK na NULL przy usunięciu/modyfikacji rodzica
+-- NO ACTION, jak RESTRICT (sprawdzanie po transakcji)
+-- SET DEFAULT, ustawia domyślną wartość (rzadko używane)
 
 -- Przykład kaskadowego usuwania
 CREATE TABLE komentarze (
@@ -267,7 +267,7 @@ CREATE TABLE komentarze (
 
 ---
 
-## 3. DDL — CREATE TABLE
+## 3. DDL - CREATE TABLE
 
 ### Kompletny przykład
 
@@ -344,7 +344,7 @@ CREATE TABLE produkty (
 
 ---
 
-## 4. DDL — ALTER TABLE
+## 4. DDL - ALTER TABLE
 
 ### Dodawanie elementów
 
@@ -378,11 +378,11 @@ ALTER TABLE tabela ADD PRIMARY KEY (id);
 ### Modyfikacja kolumn
 
 ```sql
--- MODIFY — zmień typ/właściwości kolumny (zachowaj nazwę)
+-- MODIFY, zmień typ/właściwości kolumny (zachowaj nazwę)
 ALTER TABLE produkty MODIFY COLUMN opis_krotki VARCHAR(1000);
 ALTER TABLE produkty MODIFY COLUMN aktywny TINYINT(1) NOT NULL DEFAULT 0;
 
--- CHANGE — zmień nazwę I typ kolumny
+-- CHANGE, zmień nazwę I typ kolumny
 ALTER TABLE produkty CHANGE COLUMN opis_krotki krotki_opis VARCHAR(800);
 ALTER TABLE produkty CHANGE COLUMN aktywny jest_aktywny TINYINT(1) DEFAULT 1;
 
@@ -433,7 +433,7 @@ ALTER TABLE produkty AUTO_INCREMENT = 10000;
 
 ---
 
-## 5. DML — SELECT
+## 5. DML - SELECT
 
 ### Pełna składnia SELECT
 
@@ -481,7 +481,7 @@ SELECT
 FROM produkty p
 JOIN kategorie k ON p.kategoria_id = k.id;
 
--- DISTINCT — unikalne wartości
+-- DISTINCT, unikalne wartości
 SELECT DISTINCT dzial FROM pracownicy;
 SELECT DISTINCT kraj, miasto FROM adresy ORDER BY kraj, miasto;
 
@@ -509,20 +509,20 @@ SELECT
     END AS kategoria_cenowa
 FROM produkty;
 
--- COALESCE — pierwsza wartość nie-NULL
+-- COALESCE, pierwsza wartość nie-NULL
 SELECT
     id,
     COALESCE(imie_firmy, CONCAT(imie, ' ', nazwisko)) AS nazwa_klienta,
     COALESCE(telefon_kom, telefon_stac, email) AS kontakt
 FROM klienci;
 
--- IFNULL — jeśli NULL to wartość domyślna
+-- IFNULL, jeśli NULL to wartość domyślna
 SELECT id, nazwa, IFNULL(opis, 'Brak opisu') AS opis FROM produkty;
 ```
 
 ---
 
-## 6. DML — INSERT
+## 6. DML - INSERT
 
 ### Formy INSERT
 
@@ -542,25 +542,25 @@ INSERT INTO produkty (nazwa, cena, kategoria_id) VALUES
     ('Monitor LG 24"', 799.99, 1),
     ('Słuchawki Sony', 399.99, 3);
 
--- INSERT ... SELECT — kopiowanie danych z innej tabeli
+-- INSERT ... SELECT, kopiowanie danych z innej tabeli
 INSERT INTO produkty_archiwum (id, nazwa, cena, data_archiwizacji)
 SELECT id, nazwa, cena, NOW()
 FROM produkty
 WHERE aktywny = 0;
 
--- INSERT IGNORE — pomiń wiersze z błędami (np. duplikat UNIQUE)
+-- INSERT IGNORE, pomiń wiersze z błędami (np. duplikat UNIQUE)
 INSERT IGNORE INTO klienci (imie, email) VALUES
     ('Piotr', 'piotr@example.com'),  -- nowy
     ('Jan', 'jan@example.com');       -- duplikat email → pominięty bez błędu
 
--- INSERT ... ON DUPLICATE KEY UPDATE — upsert (wstaw lub zaktualizuj)
+-- INSERT ... ON DUPLICATE KEY UPDATE, upsert (wstaw lub zaktualizuj)
 INSERT INTO statystyki (data, produkt_id, liczba_wyswietlen)
 VALUES ('2026-05-16', 42, 1)
 ON DUPLICATE KEY UPDATE
     liczba_wyswietlen = liczba_wyswietlen + 1,
     ostatnia_aktualizacja = NOW();
 
--- REPLACE INTO — usuń + wstaw jeśli duplikat (alternatywa dla ON DUPLICATE)
+-- REPLACE INTO, usuń + wstaw jeśli duplikat (alternatywa dla ON DUPLICATE)
 REPLACE INTO konfiguracja (klucz, wartosc)
 VALUES ('motyw', 'ciemny');
 -- Jeśli istnieje → usuwa stary wiersz i wstawia nowy
@@ -573,7 +573,7 @@ RETURNING id, data_zamowienia;
 
 ---
 
-## 7. DML — UPDATE z JOIN
+## 7. DML - UPDATE z JOIN
 
 ### Formy UPDATE
 
@@ -591,7 +591,7 @@ SET
     aktywny = 1
 WHERE email = 'jan@example.com';
 
--- UPDATE z JOIN — aktualizuj na podstawie danych z innej tabeli
+-- UPDATE z JOIN, aktualizuj na podstawie danych z innej tabeli
 UPDATE produkty p
 JOIN kategorie k ON p.kategoria_id = k.id
 SET p.cena = p.cena * 1.10  -- podwyżka o 10%
@@ -632,7 +632,7 @@ WHERE dzial_id = 3;
 
 ---
 
-## 8. DML — DELETE, TRUNCATE, DROP
+## 8. DML - DELETE, TRUNCATE, DROP
 
 ### Porównanie DELETE vs TRUNCATE vs DROP
 
@@ -642,12 +642,12 @@ WHERE dzial_id = 3;
 | WHERE | TAK | NIE | NIE |
 | Transakcja | TAK (można rollback) | NIE (auto-commit) | NIE |
 | Triggery DELETE | Wyzwalane | NIE | NIE |
-| AUTO_INCREMENT | Zachowany | Reset do 1 | — |
+| AUTO_INCREMENT | Zachowany | Reset do 1 | - |
 | Szybkość | Wolniejszy | Bardzo szybki | Natychmiastowy |
 | Możliwość cofnięcia | TAK (ROLLBACK) | NIE | NIE |
 
 ```sql
--- DELETE — usuwa konkretne wiersze
+-- DELETE, usuwa konkretne wiersze
 DELETE FROM produkty WHERE aktywny = 0;
 DELETE FROM logi WHERE data < '2024-01-01';
 DELETE FROM klienci WHERE id = 42;
@@ -670,11 +670,11 @@ WHERE data < '2023-01-01'
 ORDER BY data ASC
 LIMIT 10000;
 
--- TRUNCATE — usuwa wszystkie wiersze, reset AUTO_INCREMENT
+-- TRUNCATE, usuwa wszystkie wiersze, reset AUTO_INCREMENT
 TRUNCATE TABLE logi_temp;
 TRUNCATE TABLE sesje;
 
--- DROP TABLE — usuwa tabelę całkowicie
+-- DROP TABLE, usuwa tabelę całkowicie
 DROP TABLE IF EXISTS tabela_tymczasowa;
 DROP TABLE klienci;  -- UWAGA: nieodwracalne!
 
@@ -686,7 +686,7 @@ DROP DATABASE IF EXISTS testowa_baza;
 
 ## 9. JOINy
 
-### Diagram ASCII — typy JOINów
+### Diagram ASCII: typy JOINów
 
 ```
 INNER JOIN           LEFT JOIN           RIGHT JOIN          FULL OUTER JOIN
@@ -704,7 +704,7 @@ INNER JOIN           LEFT JOIN           RIGHT JOIN          FULL OUTER JOIN
 ### INNER JOIN
 
 ```sql
--- INNER JOIN — tylko wiersze z dopasowaniem w OBU tabelach
+-- INNER JOIN, tylko wiersze z dopasowaniem w OBU tabelach
 SELECT
     z.id AS zamowienie_id,
     k.imie,
@@ -725,7 +725,7 @@ SELECT * FROM a JOIN b ON a.id = b.a_id;
 ### LEFT JOIN
 
 ```sql
--- LEFT JOIN — wszystkie wiersze z lewej tabeli + dopasowane z prawej
+-- LEFT JOIN, wszystkie wiersze z lewej tabeli + dopasowane z prawej
 -- Jeśli brak dopasowania → NULL po prawej stronie
 
 -- Klienci, którzy NIE złożyli żadnego zamówienia
@@ -747,7 +747,7 @@ ORDER BY liczba_zamowien DESC;
 ### RIGHT JOIN
 
 ```sql
--- RIGHT JOIN — wszystkie wiersze z prawej tabeli + dopasowane z lewej
+-- RIGHT JOIN, wszystkie wiersze z prawej tabeli + dopasowane z lewej
 -- Rzadziej używany (można zastąpić LEFT JOIN ze zamienionymi tabelami)
 
 SELECT k.imie, z.id AS zamowienie
@@ -781,14 +781,14 @@ WHERE k.id IS NULL;
 ### CROSS JOIN i SELF JOIN
 
 ```sql
--- CROSS JOIN — iloczyn kartezjański (każdy z każdym)
+-- CROSS JOIN, iloczyn kartezjański (każdy z każdym)
 -- OSTROŻNIE: 100 wierszy × 100 wierszy = 10 000 wierszy!
 SELECT r.nazwa AS rozmiar, k.nazwa AS kolor
 FROM rozmiary r
 CROSS JOIN kolory k;
 -- Wynik: wszystkie kombinacje rozmiarów i kolorów
 
--- SELF JOIN — tabela dołączona do samej siebie
+-- SELF JOIN, tabela dołączona do samej siebie
 -- Przykład: pracownicy i ich menedżerowie (hierarchia)
 SELECT
     p.imie AS pracownik,
@@ -826,7 +826,7 @@ JOIN zamowienia z USING (klient_id);
 ## 10. GROUP BY, HAVING, ORDER BY, LIMIT
 
 ```sql
--- GROUP BY — grupowanie wierszy
+-- GROUP BY, grupowanie wierszy
 SELECT
     kategoria_id,
     COUNT(*) AS liczba_produktow,
@@ -848,7 +848,7 @@ FROM pracownicy
 GROUP BY dzial, stanowisko
 ORDER BY dzial, srednia_pensja DESC;
 
--- HAVING — filtr dla grup (nie dla wierszy!)
+-- HAVING, filtr dla grup (nie dla wierszy!)
 -- Różnica: WHERE filtruje PRZED grupowaniem, HAVING DOPO grupowaniu
 SELECT
     klient_id,
@@ -861,7 +861,7 @@ HAVING suma_zakupow > 1000         -- filtr NA GRUPACH
    AND liczba_zamowien >= 3
 ORDER BY suma_zakupow DESC;
 
--- ORDER BY — sortowanie
+-- ORDER BY, sortowanie
 SELECT * FROM produkty
 ORDER BY cena ASC,           -- rosnąco (domyślne)
          nazwa DESC;         -- malejąco
@@ -871,11 +871,11 @@ SELECT id, imie, nazwisko
 FROM pracownicy
 ORDER BY CONCAT(nazwisko, ' ', imie) ASC;
 
--- ORDER BY z FIELD() — własna kolejność
+-- ORDER BY z FIELD(), własna kolejność
 SELECT * FROM zamowienia
 ORDER BY FIELD(status, 'pilne', 'nowe', 'w_realizacji', 'zrealizowane', 'anulowane');
 
--- LIMIT — ograniczenie liczby wyników
+-- LIMIT, ograniczenie liczby wyników
 SELECT * FROM produkty LIMIT 10;           -- pierwsze 10
 SELECT * FROM produkty LIMIT 10 OFFSET 20; -- 10 wyników, pomijając pierwsze 20
 SELECT * FROM produkty LIMIT 20, 10;       -- skrót: LIMIT offset, count
@@ -892,16 +892,16 @@ LIMIT 10 OFFSET 20;
 ## 11. Funkcje agregujące
 
 ```sql
--- COUNT — liczba wierszy
+-- COUNT, liczba wierszy
 SELECT COUNT(*) FROM produkty;                     -- wszystkie wiersze
 SELECT COUNT(telefon) FROM klienci;               -- tylko NOT NULL
 SELECT COUNT(DISTINCT kategoria_id) FROM produkty; -- unikalne wartości
 
--- SUM — suma wartości
+-- SUM, suma wartości
 SELECT SUM(cena * ilosc) AS przychod FROM zamowienia;
 SELECT SUM(ilosc_magazyn) AS stan_magazynu FROM produkty WHERE aktywny = 1;
 
--- AVG — średnia (ignoruje NULL)
+-- AVG, średnia (ignoruje NULL)
 SELECT AVG(pensja) AS srednia_pensja FROM pracownicy;
 SELECT AVG(ocena) AS srednia_ocen FROM recenzje WHERE produkt_id = 42;
 
@@ -909,7 +909,7 @@ SELECT AVG(ocena) AS srednia_ocen FROM recenzje WHERE produkt_id = 42;
 SELECT MIN(cena) AS najnizsa, MAX(cena) AS najwyzsza FROM produkty;
 SELECT MIN(data_zamowienia) AS pierwsze, MAX(data_zamowienia) AS ostatnie FROM zamowienia;
 
--- GROUP_CONCAT — złączenie wartości grupy w jeden string
+-- GROUP_CONCAT, złączenie wartości grupy w jeden string
 SELECT
     kategoria_id,
     GROUP_CONCAT(nazwa ORDER BY nazwa ASC SEPARATOR ', ') AS produkty
@@ -931,7 +931,7 @@ SELECT
     COUNT(*) - COUNT(telefon) AS bez_telefonu
 FROM klienci;
 
--- ROLLUP — dodaje podsumowanie do GROUP BY
+-- ROLLUP, dodaje podsumowanie do GROUP BY
 SELECT
     dzial,
     stanowisko,
@@ -966,26 +966,26 @@ SELECT DAYOFYEAR('2026-05-16'); -- 136 (numer dnia w roku)
 SELECT WEEK('2026-05-16');      -- 20 (numer tygodnia)
 SELECT QUARTER('2026-05-16');   -- 2 (kwartał)
 
--- Formatowanie daty — DATE_FORMAT()
+-- Formatowanie daty - DATE_FORMAT()
 SELECT DATE_FORMAT(NOW(), '%d.%m.%Y');           -- 16.05.2026
 SELECT DATE_FORMAT(NOW(), '%d/%m/%Y %H:%i:%s');  -- 16/05/2026 14:30:45
 SELECT DATE_FORMAT(NOW(), '%Y-%m-%d');           -- 2026-05-16
 SELECT DATE_FORMAT(NOW(), '%W, %d %M %Y');       -- Saturday, 16 May 2026
 
 -- Kody formatu DATE_FORMAT:
--- %Y — rok 4-cyfrowy          %y — rok 2-cyfrowy
--- %m — miesiąc 01-12          %c — miesiąc 1-12
--- %d — dzień 01-31            %e — dzień 1-31
--- %H — godzina 00-23          %h — godzina 01-12
--- %i — minuty 00-59           %s — sekundy 00-59
--- %W — nazwa dnia (angielska) %M — nazwa miesiąca (angielska)
--- %p — AM/PM
+-- %Y, rok 4-cyfrowy          %y, rok 2-cyfrowy
+-- %m, miesiąc 01-12          %c, miesiąc 1-12
+-- %d, dzień 01-31            %e, dzień 1-31
+-- %H, godzina 00-23          %h, godzina 01-12
+-- %i, minuty 00-59           %s, sekundy 00-59
+-- %W, nazwa dnia (angielska) %M, nazwa miesiąca (angielska)
+-- %p - AM/PM
 
 -- Obliczanie różnicy dat
 SELECT DATEDIFF('2026-12-31', '2026-05-16');   -- 229 dni
 SELECT TIMEDIFF('18:00:00', '09:30:00');       -- 08:30:00
 
--- Dodawanie/odejmowanie dat — DATE_ADD() / DATE_SUB()
+-- Dodawanie/odejmowanie dat - DATE_ADD() / DATE_SUB()
 SELECT DATE_ADD('2026-05-16', INTERVAL 30 DAY);   -- 2026-06-15
 SELECT DATE_ADD('2026-05-16', INTERVAL 3 MONTH);  -- 2026-08-16
 SELECT DATE_ADD('2026-05-16', INTERVAL 1 YEAR);   -- 2027-05-16
@@ -1000,16 +1000,16 @@ SELECT '2026-05-16' - INTERVAL 30 DAY;   -- to samo co DATE_SUB
 SELECT STR_TO_DATE('16.05.2026', '%d.%m.%Y');     -- 2026-05-16
 SELECT STR_TO_DATE('16/05/2026 14:30', '%d/%m/%Y %H:%i');
 
--- TIMESTAMPDIFF — różnica w wybranej jednostce
+-- TIMESTAMPDIFF, różnica w wybranej jednostce
 SELECT TIMESTAMPDIFF(YEAR, '1990-03-15', CURDATE()) AS wiek;
 SELECT TIMESTAMPDIFF(MONTH, '2026-01-01', '2026-05-16') AS miesiecy;
 SELECT TIMESTAMPDIFF(SECOND, '2026-05-16 14:00:00', NOW()) AS sekund;
 
--- UNIX_TIMESTAMP — konwersja na timestamp Unix (sekundy od 1970)
+-- UNIX_TIMESTAMP, konwersja na timestamp Unix (sekundy od 1970)
 SELECT UNIX_TIMESTAMP('2026-05-16');
 SELECT FROM_UNIXTIME(1747353600);  -- konwersja z powrotem na datetime
 
--- LAST_DAY — ostatni dzień miesiąca
+-- LAST_DAY, ostatni dzień miesiąca
 SELECT LAST_DAY('2026-02-01');  -- 2026-02-28
 
 -- Przykłady praktyczne
@@ -1083,24 +1083,24 @@ SELECT REVERSE('abcdef');        -- fedcba
 -- Powtarzanie
 SELECT REPEAT('ab', 3);         -- ababab
 
--- LIKE — dopasowanie wzorca (case-insensitive domyślnie)
+-- LIKE, dopasowanie wzorca (case-insensitive domyślnie)
 SELECT * FROM produkty WHERE nazwa LIKE 'Lap%';      -- zaczyna od 'Lap'
 SELECT * FROM produkty WHERE nazwa LIKE '%USB%';     -- zawiera 'USB'
 SELECT * FROM produkty WHERE nazwa LIKE '_Phone';    -- dowolny znak + 'Phone'
 SELECT * FROM produkty WHERE nazwa LIKE '%[_]%';     -- zawiera podkreślenie
 SELECT * FROM produkty WHERE nazwa NOT LIKE '%stary%'; -- nie zawiera 'stary'
 
--- REGEXP — wyrażenia regularne
+-- REGEXP, wyrażenia regularne
 SELECT * FROM klienci WHERE email REGEXP '^[a-z]+@[a-z]+\\.pl$';
 SELECT * FROM klienci WHERE telefon REGEXP '^[0-9]{9}$';
 SELECT * FROM produkty WHERE nazwa REGEXP '^(Laptop|Tablet|Telefon)';
 
--- STRCMP — porównanie stringów
+-- STRCMP, porównanie stringów
 SELECT STRCMP('abc', 'abc');  -- 0 (równe)
 SELECT STRCMP('abc', 'abd');  -- -1 (mniejsze)
 SELECT STRCMP('abd', 'abc');  -- 1 (większe)
 
--- FORMAT — formatowanie liczby jako string
+-- FORMAT, formatowanie liczby jako string
 SELECT FORMAT(1234567.891, 2);     -- 1,234,567.89
 SELECT FORMAT(1234567.891, 2, 'pl_PL'); -- format lokalny (MariaDB)
 ```
@@ -1197,7 +1197,7 @@ SELECT imie, nazwisko
 FROM klienci
 WHERE id NOT IN (SELECT DISTINCT klient_id FROM zamowienia WHERE klient_id IS NOT NULL);
 
--- EXISTS — sprawdź czy podzapytanie zwraca jakikolwiek wiersz
+-- EXISTS, sprawdź czy podzapytanie zwraca jakikolwiek wiersz
 -- Szybsze niż IN dla dużych zbiorów!
 SELECT k.imie, k.nazwisko
 FROM klienci k
@@ -1237,10 +1237,10 @@ FROM (
 WHERE nr BETWEEN 21 AND 30;
 ```
 
-### CTE (Common Table Expressions) — WITH
+### CTE (Common Table Expressions) - WITH
 
 ```sql
--- CTE — czytelniejsze podzapytania (MySQL 8.0+, MariaDB 10.2+)
+-- CTE, czytelniejsze podzapytania (MySQL 8.0+, MariaDB 10.2+)
 WITH drogi_produkty AS (
     SELECT id, nazwa, cena
     FROM produkty
@@ -1286,7 +1286,7 @@ SELECT
      WHERE z.klient_id = k.id) AS ostatnie_zamowienie
 FROM klienci k;
 
--- Dla każdego produktu — jego pozycja cenowa w kategorii
+-- Dla każdego produktu, jego pozycja cenowa w kategorii
 SELECT
     p1.nazwa,
     p1.cena,
@@ -1347,7 +1347,7 @@ SHOW FULL TABLES WHERE Table_type = 'VIEW';
 -- Definicja widoku
 SHOW CREATE VIEW aktywne_produkty;
 
--- Updatable views — widoki, przez które można modyfikować dane
+-- Updatable views, widoki, przez które można modyfikować dane
 -- Warunki: bez GROUP BY, DISTINCT, UNION, podzapytań, funkcji agregujących
 CREATE VIEW klienci_aktywni AS
 SELECT id, imie, nazwisko, email FROM klienci WHERE aktywny = 1;
@@ -1410,7 +1410,7 @@ SHOW INDEXES FROM produkty;
 | SPATIAL | R-Tree | Dane geograficzne/przestrzenne |
 | HASH | Hash | Tylko silnik MEMORY, szybkie równościowe porównania |
 
-### EXPLAIN — analiza zapytania
+### EXPLAIN: analiza zapytania
 
 ```sql
 -- Analiza zapytania przed wykonaniem
@@ -1419,7 +1419,7 @@ EXPLAIN SELECT * FROM produkty WHERE kategoria_id = 5;
 -- Szczegółowa analiza (MySQL 8.0 / MariaDB 10.5+)
 EXPLAIN FORMAT=JSON SELECT * FROM produkty WHERE kategoria_id = 5;
 
--- EXPLAIN ANALYZE — wykonaj i zmierz (MariaDB 10.8+)
+-- EXPLAIN ANALYZE, wykonaj i zmierz (MariaDB 10.8+)
 EXPLAIN ANALYZE SELECT * FROM produkty WHERE kategoria_id = 5;
 ```
 
@@ -1450,7 +1450,7 @@ COMMIT;
 -- Wycofanie transakcji (odwraca wszystkie zmiany od START TRANSACTION)
 ROLLBACK;
 
--- SAVEPOINT — punkt zapisu w transakcji
+-- SAVEPOINT, punkt zapisu w transakcji
 SAVEPOINT sp1;
 ROLLBACK TO SAVEPOINT sp1;  -- cofnij do punktu, nie do początku
 RELEASE SAVEPOINT sp1;       -- usuń savepoint
@@ -1461,7 +1461,7 @@ SET autocommit = 0;  -- wyłącz autocommit dla sesji
 SET autocommit = 1;  -- włącz ponownie
 ```
 
-### Przykład transakcji — przelew bankowy
+### Przykład transakcji: przelew bankowy
 
 ```sql
 START TRANSACTION;
@@ -1501,10 +1501,10 @@ SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED;
 SET GLOBAL TRANSACTION ISOLATION LEVEL REPEATABLE READ;
 
 -- Poziomy (od najsłabszego do najsilniejszego):
--- READ UNCOMMITTED — widzi niecommitowane zmiany innych (Dirty Read)
--- READ COMMITTED   — widzi tylko commitowane (brak Dirty Read)
--- REPEATABLE READ  — te same wyniki przez całą transakcję (domyślny InnoDB)
--- SERIALIZABLE     — pełna izolacja, blokuje wszystko (najwolniejszy)
+-- READ UNCOMMITTED, widzi niecommitowane zmiany innych (Dirty Read)
+-- READ COMMITTED   - widzi tylko commitowane (brak Dirty Read)
+-- REPEATABLE READ  - te same wyniki przez całą transakcję (domyślny InnoDB)
+-- SERIALIZABLE     - pełna izolacja, blokuje wszystko (najwolniejszy)
 ```
 
 ---
@@ -1681,7 +1681,7 @@ DROP FUNCTION IF EXISTS oblicz_vat;
 ```sql
 DELIMITER //
 
--- BEFORE INSERT — walidacja i modyfikacja przed zapisem
+-- BEFORE INSERT, walidacja i modyfikacja przed zapisem
 CREATE TRIGGER before_produkt_insert
 BEFORE INSERT ON produkty
 FOR EACH ROW
@@ -1699,7 +1699,7 @@ BEGIN
     END IF;
 END //
 
--- AFTER INSERT — logowanie nowych rekordów
+-- AFTER INSERT, logowanie nowych rekordów
 CREATE TRIGGER after_produkt_insert
 AFTER INSERT ON produkty
 FOR EACH ROW
@@ -1714,7 +1714,7 @@ BEGIN
     );
 END //
 
--- BEFORE UPDATE — śledzenie zmian
+-- BEFORE UPDATE, śledzenie zmian
 CREATE TRIGGER before_produkt_update
 BEFORE UPDATE ON produkty
 FOR EACH ROW
@@ -1729,7 +1729,7 @@ BEGIN
     END IF;
 END //
 
--- AFTER UPDATE — logowanie zmian cen
+-- AFTER UPDATE, logowanie zmian cen
 CREATE TRIGGER after_cena_update
 AFTER UPDATE ON produkty
 FOR EACH ROW
@@ -1740,7 +1740,7 @@ BEGIN
     END IF;
 END //
 
--- BEFORE DELETE — archiwizacja przed usunięciem
+-- BEFORE DELETE, archiwizacja przed usunięciem
 CREATE TRIGGER before_klient_delete
 BEFORE DELETE ON klienci
 FOR EACH ROW
@@ -1749,7 +1749,7 @@ BEGIN
     VALUES (OLD.id, OLD.imie, OLD.nazwisko, OLD.email, NOW());
 END //
 
--- AFTER DELETE — czyszczenie po usunięciu
+-- AFTER DELETE, czyszczenie po usunięciu
 CREATE TRIGGER after_kategoria_delete
 AFTER DELETE ON kategorie
 FOR EACH ROW
@@ -1853,7 +1853,7 @@ SET @@SESSION.time_zone = '+01:00';
 
 ---
 
-## 23. EXPLAIN — analiza zapytań
+## 23. EXPLAIN: analiza zapytań
 
 ```sql
 -- Podstawowy EXPLAIN
@@ -1867,7 +1867,7 @@ EXPLAIN SELECT * FROM produkty WHERE kategoria_id = 5;
 -- +----+-------------+----------+------+---------------+---------------+---------+-------+------+-------+
 ```
 
-### Kolumna `type` — od najlepszego do najgorszego
+### Kolumna `type`: od najlepszego do najgorszego
 
 | Typ | Znaczenie | Wydajność |
 |-----|-----------|-----------|
@@ -1882,14 +1882,14 @@ EXPLAIN SELECT * FROM produkty WHERE kategoria_id = 5;
 ```sql
 -- Sprawdź zapytanie bez indeksu
 EXPLAIN SELECT * FROM produkty WHERE YEAR(data_dodania) = 2026;
--- type: ALL — pełne skanowanie! Unikaj funkcji na kolumnach w WHERE
+-- type: ALL, pełne skanowanie! Unikaj funkcji na kolumnach w WHERE
 
 -- Lepsze zapytanie
 EXPLAIN SELECT * FROM produkty
 WHERE data_dodania >= '2026-01-01' AND data_dodania < '2027-01-01';
--- type: range — używa indeksu na data_dodania
+-- type: range, używa indeksu na data_dodania
 
--- EXPLAIN FORMAT=JSON — szczegółowe informacje
+-- EXPLAIN FORMAT=JSON, szczegółowe informacje
 EXPLAIN FORMAT=JSON SELECT * FROM produkty p
 JOIN kategorie k ON p.kategoria_id = k.id
 WHERE p.aktywny = 1;
@@ -1899,7 +1899,7 @@ WHERE p.aktywny = 1;
 
 ## 24. Typowe błędy MySQL
 
-### ERROR 1064 — błąd składni
+### ERROR 1064: błąd składni
 
 ```
 ERROR 1064 (42000): You have an error in your SQL syntax;
@@ -1922,7 +1922,7 @@ INSERT INTO t (a b) VALUES (1, 2);  -- błąd: brak przecinka między a i b
 SELECT * FROM tabela WHERE imie = 'Jan";  -- mieszanie ' i "
 ```
 
-### ERROR 1045 — odmowa dostępu
+### ERROR 1045: odmowa dostępu
 
 ```
 ERROR 1045 (28000): Access denied for user 'jan'@'localhost' (using password: YES)
@@ -1934,13 +1934,13 @@ ERROR 1045 (28000): Access denied for user 'jan'@'localhost' (using password: YE
 ALTER USER 'jan'@'localhost' IDENTIFIED BY 'NoweHaslo';
 FLUSH PRIVILEGES;
 
--- 2. Zły host — użytkownik istnieje dla 'localhost', próbujesz z '127.0.0.1'
+-- 2. Zły host, użytkownik istnieje dla 'localhost', próbujesz z '127.0.0.1'
 SELECT User, Host FROM mysql.user WHERE User = 'jan';
 -- Utwórz duplikat dla innego hosta jeśli potrzeba:
 CREATE USER 'jan'@'127.0.0.1' IDENTIFIED BY 'Haslo';
 ```
 
-### ERROR 1215 — nie można dodać klucza obcego
+### ERROR 1215: nie można dodać klucza obcego
 
 ```
 ERROR 1215 (HY000): Cannot add foreign key constraint
@@ -1962,7 +1962,7 @@ ERROR 1215 (HY000): Cannot add foreign key constraint
 SHOW ENGINE INNODB STATUS\G  -- szukaj LATEST FOREIGN KEY ERROR
 ```
 
-### ERROR 1366 — nieprawidłowy typ danych
+### ERROR 1366: nieprawidłowy typ danych
 
 ```
 ERROR 1366 (HY000): Incorrect integer value: 'abc' for column 'id'
@@ -1977,7 +1977,7 @@ INSERT INTO tabela (id) VALUES ('abc');  -- błąd
 SET sql_mode = '';  -- wyłącz strict mode (niezalecane!)
 ```
 
-### ERROR 2002 — brak połączenia z serwerem
+### ERROR 2002: brak połączenia z serwerem
 
 ```
 ERROR 2002 (HY000): Can't connect to local MySQL server through socket
@@ -1992,15 +1992,15 @@ sudo systemctl status mariadb
 # 2. Zły socket
 mysql -u root -p --socket=/var/run/mysqld/mysqld.sock
 
-# 3. Problem z MAMP/XAMPP — sprawdź panel
+# 3. Problem z MAMP/XAMPP: sprawdź panel
 # Upewnij się że MySQL/MariaDB jest uruchomiony w panelu XAMPP/MAMP
 ```
 
 ---
 
-## 25. Anti-patterns — czego unikać
+## 25. Anti-patterns: czego unikać
 
-### SELECT * — zawsze podawaj konkretne kolumny
+### SELECT *: zawsze podawaj konkretne kolumny
 
 ```sql
 -- ZLE: SELECT *
