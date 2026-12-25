@@ -1,14 +1,14 @@
 # ĆWICZENIA: HTML i CSS (INF.03.3)
 
 > Zbiór 20 praktycznych zadań z rozwiązaniami przygotowujących do egzaminu INF.03.
-> Zadania 1–10 dotyczą HTML, zadania 11–20 dotyczą CSS.
+> Zadania 1-10 dotyczą HTML, zadania 11-20 dotyczą CSS.
 
 ---
 
 ## Wzorzec strony egzaminacyjnej
 
 Poniższy szkielet jest punktem wyjścia dla większości zadań egzaminacyjnych.
-Zapamiętaj go na pamięć — pojawia się w każdym arkuszu z makietą.
+Zapamiętaj go na pamięć, pojawia się w każdym arkuszu z makietą.
 
 ```html
 <!DOCTYPE html>
@@ -31,15 +31,15 @@ Zapamiętaj go na pamięć — pojawia się w każdym arkuszu z makietą.
 ```
 
 **Kluczowe zasady wzorca:**
-- `float:left` na `aside`, `main`, `section` — układ 3-kolumnowy 25/50/25
-- `<div class="clear-both">` lub `<div style="clear:both">` po kolumnach — obowiązkowe!
-- `<link rel="stylesheet" href="styl.css">` — plik CSS zawsze nazywa się `styl.css`
-- `lang="pl"` — język polski, wymagany przez egzaminator
-- `charset="UTF-8"` — polskie znaki działają poprawnie
+- `float:left` na `aside`, `main`, `section`: układ 3-kolumnowy 25/50/25
+- `<div class="clear-both">` lub `<div style="clear:both">` po kolumnach, obowiązkowe!
+- `<link rel="stylesheet" href="styl.css">`: plik CSS zawsze nazywa się `styl.css`
+- `lang="pl"`: język polski, wymagany przez egzaminator
+- `charset="UTF-8"`: polskie znaki działają poprawnie
 
 ---
 
-## ZADANIA HTML (1–10)
+## ZADANIA HTML (1-10)
 
 ---
 
@@ -57,7 +57,7 @@ Zapamiętaj go na pamięć — pojawia się w każdym arkuszu z makietą.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moja strona — Strona główna</title>
+    <title>Moja strona - Strona główna</title>
     <link rel="stylesheet" href="styl.css">
 </head>
 <body>
@@ -287,7 +287,7 @@ button[type="submit"]:hover {
 <body>
 
 <main>
-    <h1>Wyniki uczniów — I semestr 2025</h1>
+    <h1>Wyniki uczniów - I semestr 2025</h1>
 
     <table>
         <thead>
@@ -299,7 +299,7 @@ button[type="submit"]:hover {
             </tr>
         </thead>
         <tbody>
-            <!-- Jan Kowalski — rowspan: jedno pole imienia na 2 wiersze -->
+            <!-- Jan Kowalski, rowspan: jedno pole imienia na 2 wiersze -->
             <tr>
                 <td rowspan="2">Jan Kowalski</td>
                 <td>Matematyka</td>
@@ -307,7 +307,7 @@ button[type="submit"]:hover {
                 <td>2025-03-15</td>
             </tr>
             <tr>
-                <!-- brak komórki z imieniem — zajęta przez rowspan -->
+                <!-- brak komórki z imieniem, zajęta przez rowspan -->
                 <td>Informatyka</td>
                 <td>6</td>
                 <td>2025-03-16</td>
@@ -315,7 +315,7 @@ button[type="submit"]:hover {
 
             <!-- Wiersz z colspan -->
             <tr>
-                <td colspan="2">Anna Nowak — Fizyka (egzamin poprawkowy)</td>
+                <td colspan="2">Anna Nowak - Fizyka (egzamin poprawkowy)</td>
                 <td>4</td>
                 <td>2025-04-01</td>
             </tr>
@@ -441,7 +441,7 @@ tfoot td {
 
 ### Zadanie 5: Obraz responsywny z atrybutem srcset
 
-**Treść:** Wstaw na stronę obraz, który ładuje różne wersje w zależności od szerokości ekranu: dla urządzeń mobilnych (max 480px) — zdjęcie-mobile.jpg, dla tabletów (max 768px) — zdjecie-tablet.jpg, dla desktopów (min 1200px) — zdjecie-desktop.jpg. Dodaj tekst alternatywny i podpis pod zdjęciem.
+**Treść:** Wstaw na stronę obraz, który ładuje różne wersje w zależności od szerokości ekranu: dla urządzeń mobilnych (max 480px), zdjęcie-mobile.jpg, dla tabletów (max 768px), zdjecie-tablet.jpg, dla desktopów (min 1200px), zdjecie-desktop.jpg. Dodaj tekst alternatywny i podpis pod zdjęciem.
 
 **Wskazówka:** Atrybut `srcset` zawiera listę plików z szerokościami. Atrybut `sizes` informuje przeglądarkę o rozmiarze obrazu w zależności od szerokości widocznego obszaru. Element `<figure>` z `<figcaption>` to semantyczny sposób na obraz z podpisem.
 
@@ -466,7 +466,7 @@ tfoot td {
         height="450"
         loading="lazy"
     >
-    <figcaption>Widok na miasto — fot. Jan Kowalski, 2025</figcaption>
+    <figcaption>Widok na miasto, fot. Jan Kowalski, 2025</figcaption>
 </figure>
 ```
 
@@ -634,7 +634,7 @@ button[type="submit"] {
 
 ### Zadanie 7: Lista nieuporządkowana z ikonkami
 
-**Treść:** Stwórz listę nieuporządkowaną z 5 elementami, gdzie zamiast standardowych kropek wyświetlone są niestandardowe ikonki — strzałki (►) dodane za pomocą pseudoelementu `::before` z właściwością `content`. Elementy listy powinny mieć odstępy i ładny wygląd.
+**Treść:** Stwórz listę nieuporządkowaną z 5 elementami, gdzie zamiast standardowych kropek wyświetlone są niestandardowe ikonki, strzałki (►) dodane za pomocą pseudoelementu `::before` z właściwością `content`. Elementy listy powinny mieć odstępy i ładny wygląd.
 
 **Wskazówka:** Ustaw `list-style: none` żeby usunąć domyślne punktory. Następnie dodaj `li::before { content: "►"; }` by wstawić własny symbol. Można też użyć `list-style-image: url(ikona.png)` dla obrazkowych ikonek.
 
@@ -811,7 +811,7 @@ button[type="submit"] {
     aria-label="Otwórz menu nawigacji"
     class="btn-menu"
 >
-    ☰
+    
 </button>
 
 <ul id="menu-mobilne" aria-hidden="true">
@@ -872,14 +872,14 @@ a:focus {
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <!-- Kodowanie znaków — ZAWSZE pierwsze! -->
+    <!-- Kodowanie znaków - ZAWSZE pierwsze! -->
     <meta charset="UTF-8">
 
-    <!-- Viewport — kluczowy dla RWD i mobilnych -->
+    <!-- Viewport, kluczowy dla RWD i mobilnych -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tytuł strony -->
-    <title>Sklep z elektroniką — Najlepsze ceny | MojSklep.pl</title>
+    <title>Sklep z elektroniką - Najlepsze ceny | MojSklep.pl</title>
 
     <!-- Meta SEO -->
     <meta name="description" content="Sklep internetowy z elektroniką. Smartfony, laptopy, tablety w najlepszych cenach. Darmowa dostawa od 200 zł.">
@@ -887,12 +887,12 @@ a:focus {
     <meta name="author" content="Jan Kowalski">
     <meta name="robots" content="index, follow">
 
-    <!-- Canonical — zapobiega duplikatom -->
+    <!-- Canonical, zapobiega duplikatom -->
     <link rel="canonical" href="https://mojsklep.pl/elektronika/">
 
-    <!-- Open Graph — wygląd w social mediach -->
+    <!-- Open Graph, wygląd w social mediach -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Sklep z elektroniką — MojSklep.pl">
+    <meta property="og:title" content="Sklep z elektroniką - MojSklep.pl">
     <meta property="og:description" content="Najlepsze ceny na smartfony, laptopy i tablety. Darmowa dostawa!">
     <meta property="og:image" content="https://mojsklep.pl/img/og-elektronika.jpg">
     <meta property="og:url" content="https://mojsklep.pl/elektronika/">
@@ -901,7 +901,7 @@ a:focus {
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sklep z elektroniką — MojSklep.pl">
+    <meta name="twitter:title" content="Sklep z elektroniką - MojSklep.pl">
     <meta name="twitter:image" content="https://mojsklep.pl/img/og-elektronika.jpg">
 
     <!-- Favicon -->
@@ -919,7 +919,7 @@ a:focus {
 **Rozwiązanie CSS:**
 
 ```css
-/* Meta tagi nie wpływają na wygląd — brak CSS dla tego zadania */
+/* Meta tagi nie wpływają na wygląd, brak CSS dla tego zadania */
 /* Pamiętaj o <link rel="stylesheet" href="styl.css"> w <head> */
 ```
 
@@ -927,11 +927,11 @@ a:focus {
 
 ---
 
-## ZADANIA CSS (11–20)
+## ZADANIA CSS (11-20)
 
 ---
 
-### Zadanie 11: Layout float 25/50/25 — wzorzec egzaminacyjny
+### Zadanie 11: Layout float 25/50/25: wzorzec egzaminacyjny
 
 **Treść:** Zaimplementuj dokładnie taki układ 3-kolumnowy jaki pojawia się na egzaminie INF.03: lewa kolumna (aside) 25% szerokości, środkowa kolumna (main) 50%, prawa kolumna (section) 25%. Wszystkie kolumny wyrównane do lewej z `float:left`. Po kolumnach wymagany clearfix.
 
@@ -966,7 +966,7 @@ a:focus {
 
     <main>
         <h2>Główna treść</h2>
-        <p>Tu jest główna zawartość strony — artykuły, produkty, informacje.</p>
+        <p>Tu jest główna zawartość strony, artykuły, produkty, informacje.</p>
     </main>
 
     <section>
@@ -1045,7 +1045,7 @@ section {
     min-height: 300px;
 }
 
-/* KLUCZOWE: clearfix — bez tego footer "wskoczy" pod kolumny */
+/* KLUCZOWE: clearfix, bez tego footer "wskoczy" pod kolumny */
 .clear-both {
     clear: both;
 }
@@ -1058,13 +1058,13 @@ footer {
 }
 ```
 
-**Co sprawdza:** Float layout — najważniejszy wzorzec egzaminacyjny. Clearfix po float. Szerokości sumujące się do 100%.
+**Co sprawdza:** Float layout, najważniejszy wzorzec egzaminacyjny. Clearfix po float. Szerokości sumujące się do 100%.
 
 ---
 
 ### Zadanie 12: Responsywny navbar (desktop + mobile)
 
-**Treść:** Stwórz nawigację która na desktopie wyświetla linki poziomo (w jednej linii), a na urządzeniach mobilnych (max-width: 768px) przełącza się na układ pionowy. Na mobile dodaj przycisk "hamburger" ☰ widoczny tylko na małych ekranach.
+**Treść:** Stwórz nawigację która na desktopie wyświetla linki poziomo (w jednej linii), a na urządzeniach mobilnych (max-width: 768px) przełącza się na układ pionowy. Na mobile dodaj przycisk "hamburger" widoczny tylko na małych ekranach.
 
 **Wskazówka:** Używaj `@media (max-width: 768px)` do nadpisania stylów desktopowych. Na desktopie `display: flex` na liście, na mobile `display: block` i `flex-direction: column`. Przycisk hamburger ukryj na desktopie `display: none`.
 
@@ -1076,7 +1076,7 @@ footer {
         <a href="/">MojaStrona</a>
     </div>
 
-    <button class="hamburger" aria-label="Menu">☰</button>
+    <button class="hamburger" aria-label="Menu"></button>
 
     <ul class="navbar-menu">
         <li><a href="index.html" class="aktywny">Strona główna</a></li>
@@ -1229,7 +1229,7 @@ footer {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Efekt hover — uniesienie karty */
+/* Efekt hover, uniesienie karty */
 .karta-produktu:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
@@ -1524,7 +1524,7 @@ footer {
 
 ---
 
-### Zadanie 16: Animacja CSS — pulsujący przycisk CTA
+### Zadanie 16: Animacja CSS: pulsujący przycisk CTA
 
 **Treść:** Stwórz przycisk Call-To-Action z animacją CSS: pulsowanie (powiększanie i zmniejszanie w kółko) oraz delikatna zmiana koloru. Użyj `@keyframes` i właściwości `animation`. Animacja powinna być nieskończona i płynna.
 
@@ -1535,7 +1535,7 @@ footer {
 ```html
 <div class="baner-promocja">
     <h2>Wyjątkowa oferta!</h2>
-    <p>Tylko przez 24 godziny — 50% zniżki na wszystkie produkty</p>
+    <p>Tylko przez 24 godziny - 50% zniżki na wszystkie produkty</p>
     <button class="btn-pulsujacy">KLIKNIJ TERAZ</button>
 </div>
 ```
@@ -1668,14 +1668,14 @@ input[type="password"] {
     outline: none;     /* Usuń domyślny outline */
 }
 
-/* FOCUS — widoczny pierścień focusu */
+/* FOCUS, widoczny pierścień focusu */
 input:focus {
     border-color: #3498db;
     outline: 3px solid rgba(52, 152, 219, 0.3);
     outline-offset: 2px;
 }
 
-/* ERROR — czerwone obramowanie */
+/* ERROR, czerwone obramowanie */
 input.error {
     border-color: #e74c3c;
     background-color: #fef9f9;
@@ -1685,7 +1685,7 @@ input.error:focus {
     outline-color: rgba(231, 76, 60, 0.3);
 }
 
-/* VALID — zielone obramowanie */
+/* VALID, zielone obramowanie */
 input.valid {
     border-color: #27ae60;
     background-color: #f9fef9;
@@ -1726,7 +1726,7 @@ button[type="submit"] {
 
 ---
 
-### Zadanie 18: CSS Grid — siatka 3-kolumnowa z elementem na 2 kolumny
+### Zadanie 18: CSS Grid: siatka 3-kolumnowa z elementem na 2 kolumny
 
 **Treść:** Stwórz siatkę layoutu za pomocą CSS Grid z 3 kolumnami równej szerokości. Jeden z elementów (np. wyróżniony artykuł) powinien zajmować 2 kolumny (grid-column: span 2). Dodaj odstępy między elementami i wyrównanie.
 
@@ -1819,7 +1819,7 @@ button[type="submit"] {
 
 ### Zadanie 19: Pozycjonowanie (fixed, sticky, absolute)
 
-**Treść:** Stwórz stronę demonstrującą trzy typy pozycjonowania: (1) nagłówek `fixed` — zawsze widoczny na górze ekranu przy scrollowaniu, (2) sidebar `sticky` — przyklejający się do góry przy przewijaniu, (3) badge `absolute` na ikonie — napis "Nowe" w rogu zdjęcia.
+**Treść:** Stwórz stronę demonstrującą trzy typy pozycjonowania: (1) nagłówek `fixed`, zawsze widoczny na górze ekranu przy scrollowaniu, (2) sidebar `sticky`, przyklejający się do góry przy przewijaniu, (3) badge `absolute` na ikonie, napis "Nowe" w rogu zdjęcia.
 
 **Wskazówka:** `position: fixed` zawsze na ekranie (offset od okna), `position: sticky` przyklejony do rodzica (wymaga `top`), `position: absolute` względem najbliższego przodka z `position: relative`. Element z `absolute` jest wyjęty z normalnego przepływu.
 
@@ -1867,7 +1867,7 @@ button[type="submit"] {
 **Rozwiązanie CSS:**
 
 ```css
-/* 1. FIXED HEADER — zawsze na górze */
+/* 1. FIXED HEADER, zawsze na górze */
 .header-fixed {
     position: fixed;
     top: 0;
@@ -1883,12 +1883,12 @@ button[type="submit"] {
     box-shadow: 0 2px 10px rgba(0,0,0,0.3);
 }
 
-/* Margines góry — żeby treść nie chowała się pod fixed header */
+/* Margines góry, żeby treść nie chowała się pod fixed header */
 body {
     margin-top: 70px;
 }
 
-/* 2. STICKY SIDEBAR — przykleja się przy scrollowaniu */
+/* 2. STICKY SIDEBAR, przykleja się przy scrollowaniu */
 .layout {
     display: flex;
     gap: 20px;
@@ -1940,7 +1940,7 @@ body {
 
 ---
 
-### Zadanie 20: CSS Variables — zmienne CSS w całym pliku
+### Zadanie 20: CSS Variables: zmienne CSS w całym pliku
 
 **Treść:** Stwórz arkusz CSS używający zmiennych CSS (Custom Properties). Zdefiniuj co najmniej: `--primary-color`, `--secondary-color`, `--border-radius`, `--shadow` i `--font-size-base` w `:root`. Użyj tych zmiennych do ostylowania headera, przycisków, kart i formularza.
 
@@ -2154,7 +2154,7 @@ body {
 
 ---
 
-## Podsumowanie — Kluczowe wzorce egzaminacyjne
+## Podsumowanie: Kluczowe wzorce egzaminacyjne
 
 | Temat | Kluczowy kod |
 |-------|-------------|

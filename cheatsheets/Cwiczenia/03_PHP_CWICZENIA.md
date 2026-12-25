@@ -1,6 +1,6 @@
 # ĆWICZENIA: PHP + MySQL (INF.03.5)
 
-> 12 praktycznych zadań PHP+MySQL opartych na schemacie bazy `przepisy` — dokładnie jak na egzaminie INF.03.
+> 12 praktycznych zadań PHP+MySQL opartych na schemacie bazy `przepisy`, dokładnie jak na egzaminie INF.03.
 
 ---
 
@@ -109,10 +109,10 @@ $rezultat = $polaczenie->query($zapytanie);
 <?php
 $polaczenie = new mysqli("localhost", "root", "", "przepisy");
 
-// Pobierz id z URL — intval() zabezpiecza przed SQL Injection
+// Pobierz id z URL, intval() zabezpiecza przed SQL Injection
 $id = isset($_GET['id']) ? intval($_GET['id']) : 1;
 
-// Zapytanie z JOIN — wzorzec egzaminacyjny!
+// Zapytanie z JOIN, wzorzec egzaminacyjny!
 $zapytanie = "SELECT potrawy.nazwa, potrawy.opis, potrawy.czas_przygotowania, 
               rodzaje.rodzaj 
               FROM potrawy 
@@ -146,7 +146,7 @@ $wiersz = $rezultat->fetch_assoc();
 
 ## ZADANIE 3: Nawigacja między potrawami (lista linków)
 
-**Cel:** Wyświetlić listę potraw jako linki — po kliknięciu wyświetlić szczegóły.
+**Cel:** Wyświetlić listę potraw jako linki, po kliknięciu wyświetlić szczegóły.
 
 **Plik: lista.php**
 ```php
@@ -166,7 +166,7 @@ $rezultat = $polaczenie->query("SELECT idPotrawy, nazwa FROM potrawy ORDER BY na
 <?php $polaczenie->close(); ?>
 ```
 
-**Plik: szczegoly.php** — kod z Zadania 2 powyżej.
+**Plik: szczegoly.php**, kod z Zadania 2 powyżej.
 
 ---
 
@@ -241,7 +241,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $bledy[] = "Wybierz rodzaj potrawy";
     }
 
-    // Jeśli brak błędów — zapisz
+    // Jeśli brak błędów, zapisz
     if (empty($bledy)) {
         $nazwaE = $polaczenie->real_escape_string($nazwa);
         $opisE = $polaczenie->real_escape_string($opis);
@@ -323,7 +323,7 @@ if (isset($_GET['szukaj'])) {
     <?php if ($wyniki->num_rows > 0): ?>
     <ul>
         <?php while ($w = $wyniki->fetch_assoc()): ?>
-        <li><?= htmlspecialchars($w['nazwa']) ?> — <em><?= htmlspecialchars($w['rodzaj']) ?></em></li>
+        <li><?= htmlspecialchars($w['nazwa']) ?> - <em><?= htmlspecialchars($w['rodzaj']) ?></em></li>
         <?php endwhile; ?>
     </ul>
     <?php endif; ?>
@@ -370,7 +370,7 @@ $potrawy = $polaczenie->query("SELECT idPotrawy, nazwa FROM potrawy ORDER BY naz
 
 ---
 
-## ZADANIE 8: Sesja — logowanie i ochrona strony
+## ZADANIE 8: Sesja: logowanie i ochrona strony
 
 **Cel:** Formularz logowania → sesja → ochrona podstrony.
 
@@ -379,7 +379,7 @@ $potrawy = $polaczenie->query("SELECT idPotrawy, nazwa FROM potrawy ORDER BY naz
 <?php
 session_start();
 
-// Jeśli już zalogowany — przekieruj
+// Jeśli już zalogowany, przekieruj
 if (isset($_SESSION['zalogowany'])) {
     header("Location: panel.php");
     exit;
@@ -390,7 +390,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = $_POST['email'] ?? '';
     $haslo = $_POST['haslo'] ?? '';
     
-    // Sprawdź dane (tutaj na sztywno — na egzaminie może być z bazy)
+    // Sprawdź dane (tutaj na sztywno, na egzaminie może być z bazy)
     if ($email === 'admin@test.pl' && $haslo === 'admin123') {
         $_SESSION['zalogowany'] = true;
         $_SESSION['email'] = $email;
@@ -414,7 +414,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <?php
 session_start();
 
-// Ochrona strony — sprawdź sesję
+// Ochrona strony, sprawdź sesję
 if (!isset($_SESSION['zalogowany'])) {
     header("Location: login.php");
     exit;
@@ -528,7 +528,7 @@ $potrawy = $polaczenie->query(
 
 ## ZADANIE 11: PHP zwraca JSON dla JavaScript (AJAX)
 
-**Cel:** PHP jako mini API — zwraca dane w formacie JSON.
+**Cel:** PHP jako mini API, zwraca dane w formacie JSON.
 
 **Plik: api_potrawy.php**
 ```php
@@ -573,7 +573,7 @@ document.getElementById('zaladuj').addEventListener('click', function() {
             const lista = document.getElementById('lista');
             lista.innerHTML = '';
             data.forEach(p => {
-                lista.innerHTML += `<li>${p.nazwa} — ${p.rodzaj}</li>`;
+                lista.innerHTML += `<li>${p.nazwa} - ${p.rodzaj}</li>`;
             });
         })
         .catch(error => console.error('Błąd:', error));
@@ -632,18 +632,18 @@ if (!$wiersz) die("Nie znaleziono potrawy");
 
 ---
 
-## PODSUMOWANIE — CHECKLIST PHP
+## PODSUMOWANIE - CHECKLIST PHP
 
-- [ ] `new mysqli("localhost", "root", "", "baza")` — połączenie
-- [ ] `$id = isset($_GET['id']) ? intval($_GET['id']) : 1;` — parametr z URL
+- [ ] `new mysqli("localhost", "root", "", "baza")`: połączenie
+- [ ] `$id = isset($_GET['id']) ? intval($_GET['id']) : 1;`: parametr z URL
 - [ ] `JOIN ... ON` w zapytaniu SQL
-- [ ] `fetch_assoc()` — jeden wiersz
-- [ ] `while ($w = $result->fetch_assoc())` — wiele wierszy
-- [ ] `htmlspecialchars()` — ochrona przed XSS
-- [ ] `$_SERVER['REQUEST_METHOD'] === 'POST'` — sprawdzenie metody
+- [ ] `fetch_assoc()`: jeden wiersz
+- [ ] `while ($w = $result->fetch_assoc())`: wiele wierszy
+- [ ] `htmlspecialchars()`: ochrona przed XSS
+- [ ] `$_SERVER['REQUEST_METHOD'] === 'POST'`: sprawdzenie metody
 - [ ] `session_start()` przed jakimkolwiek output
 - [ ] `enctype="multipart/form-data"` dla uploadu pliku
-- [ ] `$polaczenie->close()` — zamknięcie połączenia
+- [ ] `$polaczenie->close()`: zamknięcie połączenia
 
 ---
 

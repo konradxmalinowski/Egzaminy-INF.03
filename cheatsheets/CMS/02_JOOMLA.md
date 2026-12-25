@@ -1,4 +1,4 @@
-# 🔍 SCIĄGAWKA: Zajęcia 2 - Joomla CMS
+# SCIĄGAWKA: Zajęcia 2 - Joomla CMS
 
 ## Czym jest Joomla?
 - **Definicja**: System zarządzania treścią (CMS) darmowy i otwartoźródłowy
@@ -43,11 +43,11 @@
 
 ## Przykłady wykorzystania Joomla
 
-✅ **Strony firmowe** - portfolio, blogi, aktualnościami, formularze  
-✅ **Sklepy internetowe** - VirtueMart, zarządzanie produktami  
-✅ **Portale społecznościowe** - JomSocial, profile, postów, dyskusje  
-✅ **Blogi i magazyny** - wpisy, komentarze, integracja mediów społecznych  
-✅ **Strony edukacyjne** - kursy online, zarządzanie użytkownikami  
+**Strony firmowe** - portfolio, blogi, aktualnościami, formularze  
+**Sklepy internetowe** - VirtueMart, zarządzanie produktami  
+**Portale społecznościowe** - JomSocial, profile, postów, dyskusje  
+**Blogi i magazyny** - wpisy, komentarze, integracja mediów społecznych  
+**Strony edukacyjne** - kursy online, zarządzanie użytkownikami  
 
 ## Instalacja Joomla
 
@@ -113,9 +113,9 @@
 ## Konfiguracja po instalacji
 
 ### Ustawienia globalne
-- ✅ Włącz Przyjazne URL-e (SEO)
-- ✅ Włącz kompresję Gzip (szybkość)
-- ✅ Ustaw metaopis i słowa kluczowe
+- Włącz Przyjazne URL-e (SEO)
+- Włącz kompresję Gzip (szybkość)
+- Ustaw metaopis i słowa kluczowe
 
 ### Bezpieczeństwo
 - Zmiana prefiksu bazy danych

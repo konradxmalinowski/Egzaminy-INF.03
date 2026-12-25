@@ -1,8 +1,8 @@
-# 📋 ŚCIĄGAWKA INF.03.1 - BEZPIECZEŃSTWO I HIGIENA PRACY (BHP)
+# ŚCIĄGAWKA INF.03.1 - BEZPIECZEŃSTWO I HIGIENA PRACY (BHP)
 
 ---
 
-## 1️⃣ SYSTEM PRAWNY BHP
+## 1. SYSTEM PRAWNY BHP
 
 ### Hierarchia źródeł prawa BHP (od najwyższego)
 1. **Konstytucja RP**
@@ -30,9 +30,9 @@
 
 ---
 
-## 2️⃣ ORGANY NADZORU I KONTROLI
+## 2. ORGANY NADZORU I KONTROLI
 
-### 🏛️ Organy zewnętrzne (państwowe)
+### Organy zewnętrzne (państwowe)
 
 | Organ | Zakresy kompetencji |
 |-------|------------------|
@@ -43,7 +43,7 @@
 | **WUG** (Wyższy Urząd Górniczy) | Bezpieczeństwo w zakładach górniczych |
 | **PAA** (Agencja Atomistyki) | Narażenie na promieniowanie jonizujące |
 
-### 👥 Organy wewnętrzne (w zakładzie pracy)
+### Organy wewnętrzne (w zakładzie pracy)
 
 | Organ | Funkcje |
 |-------|---------|
@@ -53,9 +53,9 @@
 
 ---
 
-## 3️⃣ PRAWA I OBOWIĄZKI PRACOWNIKA
+## 3. PRAWA I OBOWIĄZKI PRACOWNIKA
 
-### ✅ Obowiązki pracownika (Art. 211 Kodeksu Pracy)
+### Obowiązki pracownika (Art. 211 Kodeksu Pracy)
 
 1. **Znać przepisy BHP** - uczestniczyć w szkoleniach i egzaminach
 2. **Przestrzegać przepisów** - stosować się do zaleceń pracodawcy i służby BHP
@@ -64,7 +64,7 @@
 5. **Uczestniczyć w szkoleniach** - szkolenia introductory i okresowe
 6. **Udzielać informacji** - odpowiadać pracownikom służby BHP
 
-### 💼 Prawa pracownika
+### Prawa pracownika
 
 1. **Prawo do bezpiecznych warunków** - pracodawca musi zapewnić
 2. **Prawo do wypadkowego** - odszkodowania i zasiłki
@@ -73,7 +73,7 @@
 5. **Prawo do wycofania się** - prawo opuścić stanowisko w razie bezpośredniego niebezpieczeństwa
 6. **Prawo do reprezentacji** - przez SIP lub związki zawodowe
 
-### 📋 Rodzaje badań lekarskich
+### Rodzaje badań lekarskich
 
 | Typ | Kiedy | Cel |
 |-----|-------|-----|
@@ -84,9 +84,9 @@
 
 ---
 
-## 4️⃣ ZAGROŻENIA W PRACY BIUROWEJ
+## 4. ZAGROŻENIA W PRACY BIUROWEJ
 
-### 🔴 Czynniki fizyczne
+### Czynniki fizyczne
 
 | Zagrożenie | Skutek | Ochrona |
 |-----------|--------|--------|
@@ -97,7 +97,7 @@
 | **Promieniowanie UV** | Raki skóry | Ekrany, kremy SPF (jeśli prace outdoor) |
 | **Promieniowanie elektromagnetyczne** | Bóle głowy, arytmie | Dystans od urządzeń elektronicznych |
 
-### 🟠 Czynniki ergonomiczne (Pracy biurowej)
+### Czynniki ergonomiczne (Pracy biurowej)
 
 | Problem | Przyczyna | Zapobieganie |
 |---------|-----------|---------------|
@@ -107,7 +107,7 @@
 | **Zmęczenie oka** | Praca na ekranie | Reguła 20-20-20: co 20 min, 20 sekund patrzeć 20 metrów daleko |
 | **Zapalenie ścięgna** | Powtarzające się ruchy | Rozcieżki, zmiana stanowiska |
 
-### ✋ Wytyczne ergonomiczne dla pracy na komputerze
+### Wytyczne ergonomiczne dla pracy na komputerze
 
 **STANOWISKO PRACY:**
 - Monitor: **40-75 cm od oczu**, górna krawędź na wysokości linii wzroku lub 15° poniżej
@@ -121,7 +121,7 @@
 - Przerwy: **minimum 10 min na każde 50 min** pracy
 - Co 1-2 godziny: zmiana pozycji, rozciąganie
 
-### 🟡 Zagrożenia chemiczne
+### Zagrożenia chemiczne
 
 | Substancja | Źródło | Skutek | Zabezpieczenie |
 |-----------|--------|--------|-----------------|
@@ -132,9 +132,9 @@
 
 ---
 
-## 5️⃣ ŚRODKI OCHRONY INDYWIDUALNEJ (PPE) I ZBIOROWEJ
+## 5. ŚRODKI OCHRONY INDYWIDUALNEJ (PPE) I ZBIOROWEJ
 
-### 🛡️ Ochrona zbiorowa (priorytet!)
+### Ochrona zbiorowa (priorytet!)
 
 | Środek | Zastosowanie |
 |--------|--------------|
@@ -144,7 +144,7 @@
 | **Oświetlenie awaryjne** | Bezpieczna ewakuacja |
 | **System sygnalizacji** | Ostrzeganie pracowników |
 
-### 👷 Ochrona indywidualna (kiedy zbiorowa niewystarczająca)
+### Ochrona indywidualna (kiedy zbiorowa niewystarczająca)
 
 | Środek | Zastosowanie | Norma |
 |--------|--------------|--------|
@@ -158,9 +158,9 @@
 
 ---
 
-## 6️⃣ PIERWSZA POMOC W STANACH NAGŁYCH
+## 6. PIERWSZA POMOC W STANACH NAGŁYCH
 
-### 🚨 Procedura ABCDE (Life Support)
+### Procedura ABCDE (Life Support)
 
 ```
 A - DROŻNOŚĆ - Oczyść drogi oddechowe
@@ -170,7 +170,7 @@ D - CZUCIE (Disability) - Sprawdź świadomość
 E - EKSPOZYCJA - Odsłoń ciało dla oceny
 ```
 
-### 💓 RESUSCYTACJA KRĄŻENIOWO-ODDECHOWA (RKO)
+### RESUSCYTACJA KRĄŻENIOWO-ODDECHOWA (RKO)
 
 **Jeśli osoba nieprzytomna i bez oddechu:**
 
@@ -198,7 +198,7 @@ E - EKSPOZYCJA - Odsłoń ciało dla oceny
 
 **Trwaj co najmniej 2 minuty lub do przybycia karetki!**
 
-### 🩹 INNE STANY NAGŁE
+### INNE STANY NAGŁE
 
 #### **KRWOTOK**
 - **Nacisnąć bezpośrednio** na ranę gazą/tkanką
@@ -236,9 +236,9 @@ E - EKSPOZYCJA - Odsłoń ciało dla oceny
 
 ---
 
-## 7️⃣ ZAGROŻENIA PSYCHOFIZYCZNE
+## 7. ZAGROŻENIA PSYCHOFIZYCZNE
 
-### 🧠 Zagrożenia psychiczne i społeczne
+### Zagrożenia psychiczne i społeczne
 
 | Zagrożenie | Przyczyny | Skutek | Zapobieganie |
 |-----------|----------|--------|---------------|
@@ -248,7 +248,7 @@ E - EKSPOZYCJA - Odsłoń ciało dla oceny
 | **Cyberbullying** | Ataki online | Izolacja społeczna | Policy bezpieczeństwa, monitoring |
 | **Dyskryminacja** | Ze względu na płeć, wiek, pochodzenie | Niskie samopoczucie, absencja | Edukacja, równe traktowanie |
 
-### 🚨 Zasady postępowania przy stresie
+### Zasady postępowania przy stresie
 
 1. **Identyfikacja źródeł** - co je powoduje?
 2. **Techniki relaksacyjne** - oddychanie, medytacja, sport
@@ -259,9 +259,9 @@ E - EKSPOZYCJA - Odsłoń ciało dla oceny
 
 ---
 
-## 8️⃣ SZKOLENIA BHP
+## 8. SZKOLENIA BHP
 
-### 📚 Rodzaje szkoleń
+### Rodzaje szkoleń
 
 | Typ | Kiedy | Czas | Cel |
 |-----|-------|------|-----|
@@ -271,20 +271,20 @@ E - EKSPOZYCJA - Odsłoń ciało dla oceny
 | **Uaktualizowujące** | Po zmianach | 2-4 godz | Zapoznanie z nowościami |
 | **Specjalistyczne** | Dla prac wysokiego ryzyka | 8+ godz | Zaawansowana wiedza |
 
-### ✍️ Egzamin z BHP
+### Egzamin z BHP
 
 Obowiązkowy po szkoleniu stanowiskowym - umiejętności:
-- ✅ Identyfikacja zagrożeń na stanowisku
-- ✅ Prawidłowa obsługa urządzeń
-- ✅ Użycie PPE
-- ✅ Postępowanie w przypadku wypadku
-- ✅ Warunki bezpiecznej pracy
+- Identyfikacja zagrożeń na stanowisku
+- Prawidłowa obsługa urządzeń
+- Użycie PPE
+- Postępowanie w przypadku wypadku
+- Warunki bezpiecznej pracy
 
 ---
 
-## 9️⃣ KARY DLA PRACOWNIKA
+## 9. KARY DLA PRACOWNIKA
 
-### 📌 System kar za nieprzestrzeganie BHP
+### System kar za nieprzestrzeganie BHP
 
 | Naruszenie | Kara |
 |-----------|------|
@@ -295,9 +295,9 @@ Obowiązkowy po szkoleniu stanowiskowym - umiejętności:
 
 ---
 
-## 🔟 PODSUMOWANIE DO EGZAMINU
+## 10. PODSUMOWANIE DO EGZAMINU
 
-### ✨ Kluczowe pojęcia
+### Kluczowe pojęcia
 - **BHP** = bezpieczeństwo + higiena + ochrona zdrowia
 - **Główne organy**: PIP, PIS, UDT, Służba BHP
 - **Obowiązki pracownika**: znać przepisy, je stosować, zgłaszać zagrożenia
@@ -305,7 +305,7 @@ Obowiązkowy po szkoleniu stanowiskowym - umiejętności:
 - **RKO**: 30 uciśnięć:2 wdychania, 100-120/min
 - **PPE**: ostatnia linia obrony (jeśli zbiorowa zawiedzie)
 
-### 💡 Czy wiesz?
+### Czy wiesz?
 - Wdrażanie BHP **nie kosztuje** - zmniejsza wypadki = mniej kosztów
 - **Stres zawodowy** to taki sam zagrożenie jak hałas
 - **RKO** mogą wykonać wszyscy - życie nie czeka na eksperta
@@ -313,4 +313,4 @@ Obowiązkowy po szkoleniu stanowiskowym - umiejętności:
 
 ---
 
-**Powodzenia na egzaminie! 🎓**
+**Powodzenia na egzaminie! **

@@ -1,4 +1,4 @@
-# Architektura CMS — WordPress i Joomla — INF.03 Technik Programista
+# Architektura CMS - WordPress i Joomla: INF.03 Technik Programista
 
 > CMS (Content Management System) to system zarządzania treścią. Na egzaminie INF.03
 > wymagana jest znajomość architektury WordPress i Joomla, modelu MVC, struktury
@@ -8,7 +8,7 @@
 
 ## SPIS TREŚCI
 
-1. [Model MVC — diagram i opis](#1-model-mvc)
+1. [Model MVC, diagram i opis](#1-model-mvc)
 2. [Architektura WordPress](#2-architektura-wordpress)
 3. [Architektura Joomla](#3-architektura-joomla)
 4. [Porównanie WordPress vs Joomla](#4-porownanie-wordpress-vs-joomla)
@@ -81,9 +81,9 @@ PRZEPŁYW:
 8. HTML wraca do użytkownika przez Controller
 
 ZASADA:
-  Model    — co (dane, logika)
-  View     — jak wygląda (prezentacja)
-  Controller — kto zarządza (logika sterowania)
+  Model    - co (dane, logika)
+  View     - jak wygląda (prezentacja)
+  Controller, kto zarządza (logika sterowania)
 ```
 
 ### 1.2 MVC w WordPress (niejawny)
@@ -183,14 +183,14 @@ ZASADA:
 
 LEGENDA:
 ========
-HTTP Request — żądanie od przeglądarki
-Apache — serwer HTTP, obsługuje .htaccess, mod_rewrite
-PHP — przetwarza kod, generuje HTML
-MySQL — przechowuje treść, użytkowników, opcje
-wp-content — pliki motywu, pluginów, zdjęcia
+HTTP Request, żądanie od przeglądarki
+Apache, serwer HTTP, obsługuje .htaccess, mod_rewrite
+PHP, przetwarza kod, generuje HTML
+MySQL, przechowuje treść, użytkowników, opcje
+wp-content, pliki motywu, pluginów, zdjęcia
 ```
 
-### 2.2 Warstwa PHP WordPress — szczegóły
+### 2.2 Warstwa PHP WordPress: szczegóły
 
 ```
 +========================================================+
@@ -303,7 +303,7 @@ INNE SZABLONY:
 +==================+        +==================+
 ```
 
-### 3.2 Komponenty Joomla — szczegóły MVC
+### 3.2 Komponenty Joomla: szczegóły MVC
 
 ```
 ARCHITEKTURA KOMPONENTU JOOMLA:
@@ -333,11 +333,11 @@ ARCHITEKTURA KOMPONENTU JOOMLA:
   +==========================+
 
 TYPY ROZSZERZEŃ JOOMLA:
-  Komponenty  — główna funkcjonalność (com_content, com_users)
-  Moduły      — bloki na stronie (mod_menu, mod_search)
-  Pluginy     — obsługa zdarzeń (plg_content_pagebreak)
-  Szablony    — wygląd (templateDetails.xml + index.php)
-  Języki      — tłumaczenia (en-GB.ini, pl-PL.ini)
+  Komponenty  - główna funkcjonalność (com_content, com_users)
+  Moduły      - bloki na stronie (mod_menu, mod_search)
+  Pluginy     - obsługa zdarzeń (plg_content_pagebreak)
+  Szablony    - wygląd (templateDetails.xml + index.php)
+  Języki      - tłumaczenia (en-GB.ini, pl-PL.ini)
 ```
 
 ---
@@ -753,18 +753,18 @@ GŁÓWNE TABELE WORDPRESS (prefiks: wp_):
 +======================+
 
 WAŻNE TYPY POSTÓW (post_type w wp_posts):
-  post        — standardowy wpis blogowy
-  page        — strona statyczna
-  attachment  — plik/obraz
-  revision    — wersja robocza/rewizja
-  nav_menu_item — element menu
-  custom_post — własny typ (przez register_post_type())
+  post        - standardowy wpis blogowy
+  page        - strona statyczna
+  attachment  - plik/obraz
+  revision    - wersja robocza/rewizja
+  nav_menu_item, element menu
+  custom_post, własny typ (przez register_post_type())
 
 WAŻNE TAKSONOMIE (taxonomy w wp_term_taxonomy):
-  category    — kategorie postów
-  post_tag    — tagi postów
-  nav_menu    — menu nawigacyjne
-  własna      — przez register_taxonomy()
+  category    - kategorie postów
+  post_tag    - tagi postów
+  nav_menu    - menu nawigacyjne
+  własna      - przez register_taxonomy()
 ```
 
 ---
@@ -936,15 +936,15 @@ FAZA 5: DEINSTALACJA (opcjonalna)
 |    wszystkie dane pluginu   |
 +=============================+
 
-HOOKI WORDPRESS — SYSTEM ZDARZEŃ:
+HOOKI WORDPRESS - SYSTEM ZDARZEŃ:
 ==================================
 
-Actions (zdarzenia — wykonaj coś):
+Actions (zdarzenia, wykonaj coś):
   add_action('init',    'moja_funkcja');
   add_action('wp_head', 'dodaj_style');
   add_action('save_post', 'po_zapisie');
   
-Filters (filtry — zmodyfikuj dane):
+Filters (filtry, zmodyfikuj dane):
   add_filter('the_content', 'zmien_tresc');
   add_filter('the_title',   'zmien_tytul');
   add_filter('wp_title',    'zmien_meta');
@@ -998,5 +998,5 @@ function moj_plugin_deaktywacja() {
 
 ---
 
-*Plik wygenerowany dla kursu INF.03 — Technik Programista*
+*Plik wygenerowany dla kursu INF.03 - Technik Programista*
 *Dotyczy: architektura CMS, WordPress, Joomla, model MVC*

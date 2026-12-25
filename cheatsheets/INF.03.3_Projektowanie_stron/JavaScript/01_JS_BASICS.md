@@ -1,6 +1,6 @@
-# ⚙️ ŚCIĄGAWKA: JavaScript Podstawy (INF.03.3 & 05)
+# ŚCIĄGAWKA: JavaScript Podstawy (INF.03.3 & 05)
 
-## 1️⃣ ZMIENNE I TYPY DANYCH
+## 1. ZMIENNE I TYPY DANYCH
 
 ```javascript
 // Zmienne
@@ -21,7 +21,7 @@ let tablica = [1, 2, 3];      // Array
 let wiadomosc = `Cześć ${imie}, masz ${wiek} lat`;
 ```
 
-## 2️⃣ OPERATORY
+## 2. OPERATORY
 
 ```javascript
 // Arytmetyczne
@@ -41,7 +41,7 @@ let wiadomosc = `Cześć ${imie}, masz ${wiek} lat`;
 & | ^ ~ << >> >>>
 ```
 
-## 3️⃣ INSTRUKCJE STERUJĄCE
+## 3. INSTRUKCJE STERUJĄCE
 
 ```javascript
 // If
@@ -69,7 +69,7 @@ switch (dzien) {
 let status = age >= 18 ? "Dorosły" : "Niepełnoletni";
 ```
 
-## 4️⃣ PĘTLE
+## 4. PĘTLE
 
 ```javascript
 // For
@@ -106,7 +106,7 @@ for (const key in {a: 1, b: 2}) {
 });
 ```
 
-## 5️⃣ FUNKCJE
+## 5. FUNKCJE
 
 ```javascript
 // Funkcja zwykła
@@ -137,7 +137,7 @@ function process(data, callback) {
 process(5, (res) => console.log(res));
 ```
 
-## 6️⃣ OBIEKTY I TABLICE
+## 6. OBIEKTY I TABLICE
 
 ```javascript
 // Obiekt
@@ -175,7 +175,7 @@ liczby.filter(x => x > 2);        // Filtruj [3,4,5]
 liczby.reduce((sum, x) => sum+x); // Zwinięcie 15
 ```
 
-## 7️⃣ DOM (Document Object Model)
+## 7. DOM (Document Object Model)
 
 ```javascript
 // Pobieranie elementów
@@ -200,7 +200,7 @@ document.body.appendChild(newDiv);
 element.removeChild(child);
 ```
 
-## 8️⃣ EVENTY
+## 8. EVENTY
 
 ```javascript
 // Event listener
@@ -222,7 +222,7 @@ document.addEventListener("click", function(e) {
 // keydown, keyup, submit, scroll
 ```
 
-## 9️⃣ PROMISE I ASYNC/AWAIT
+## 9. PROMISE I ASYNC/AWAIT
 
 ```javascript
 // Promise
@@ -247,7 +247,7 @@ async function fetchData() {
 }
 ```
 
-## 🔟 FETCH API
+## 10. FETCH API
 
 ```javascript
 // GET request
@@ -278,7 +278,7 @@ async function getData() {
 }
 ```
 
-## 1️⃣1️⃣ PODSUMOWANIE
+## 1.1. PODSUMOWANIE
 
 - **Zmienne**: let, const (preferować)
 - **Funkcje**: Arrow functions (nowoczesne)
@@ -289,4 +289,4 @@ async function getData() {
 
 ---
 
-**Powodzenia! 🎓**
+**Powodzenia! **

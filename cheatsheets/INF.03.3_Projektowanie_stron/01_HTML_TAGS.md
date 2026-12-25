@@ -1,8 +1,8 @@
-# 📝 ŚCIĄGAWKA: HTML - Znaczniki i Semantyka (INF.03.3)
+# ŚCIĄGAWKA: HTML - Znaczniki i Semantyka (INF.03.3)
 
 ---
 
-## 1️⃣ STRUKTURA HTML DOKUMENTU
+## 1. STRUKTURA HTML DOKUMENTU
 
 ```html
 <!DOCTYPE html>
@@ -32,7 +32,7 @@
 
 ---
 
-## 2️⃣ ZNACZNIKI SEMANTYCZNE (HTML5)
+## 2. ZNACZNIKI SEMANTYCZNE (HTML5)
 
 ### Struktura logiczna strony
 
@@ -81,7 +81,7 @@
 
 ---
 
-## 3️⃣ ZNACZNIKI TEKSTOWE
+## 3. ZNACZNIKI TEKSTOWE
 
 ### Nagłówki
 ```html
@@ -124,7 +124,7 @@
 
 ---
 
-## 4️⃣ LISTY
+## 4. LISTY
 
 ### Lista nieuporządkowana (bullet points)
 ```html
@@ -169,7 +169,7 @@
 
 ---
 
-## 5️⃣ LINKI
+## 5. LINKI
 
 ```html
 <!-- Prosty link -->
@@ -201,7 +201,7 @@
 
 ---
 
-## 6️⃣ OBRAZY
+## 6. OBRAZY
 
 ```html
 <!-- Obraz bazowy -->
@@ -233,7 +233,7 @@
 
 ---
 
-## 7️⃣ FORMULARZE
+## 7. FORMULARZE
 
 ```html
 <form action="handler.php" method="POST" enctype="multipart/form-data">
@@ -308,7 +308,7 @@ maxlength="50"       <!-- Maksymalna długość tekstu -->
 
 ---
 
-## 8️⃣ TABELE
+## 8. TABELE
 
 ```html
 <table border="1">
@@ -356,7 +356,7 @@ maxlength="50"       <!-- Maksymalna długość tekstu -->
 
 ---
 
-## 9️⃣ MEDIA
+## 9. MEDIA
 
 ### Audio
 ```html
@@ -388,7 +388,7 @@ maxlength="50"       <!-- Maksymalna długość tekstu -->
 
 ---
 
-## 🔟 ATRYBUTY GLOBALNE
+## 10. ATRYBUTY GLOBALNE
 
 ```html
 <!-- Dostępne dla wszystkich elementów -->
@@ -406,7 +406,7 @@ draggable="true"           <!-- Przeciągalne -->
 
 ---
 
-## 1️⃣1️⃣ DOSTĘPNOŚĆ (ACCESSIBILITY)
+## 1.1. DOSTĘPNOŚĆ (ACCESSIBILITY)
 
 ### WCAG 2.0 - Web Content Accessibility Guidelines
 
@@ -426,7 +426,7 @@ draggable="true"           <!-- Przeciągalne -->
 <!-- Nie rób: h1, h3, h5 (brakuje logiki) -->
 
 <!-- ARIA (Accessible Rich Internet Applications) -->
-<button aria-label="Zamknij okno">✕</button>
+<button aria-label="Zamknij okno"></button>
 <div role="navigation" aria-label="Menu główne">...</div>
 <span aria-hidden="true">Decorative icon</span>
 ```
@@ -436,15 +436,15 @@ draggable="true"           <!-- Przeciągalne -->
 <!-- Minimum kontrast 4.5:1 dla tekstu zwykłego -->
 <!-- Dla dużego tekstu 3:1 -->
 <!-- Nigdy nie polegaj TYLKO na kolorze -->
-<p style="color: red;">❌ Błąd (niewystarczający kontrast)</p>
-<p style="color: darkred;">✅ Lepiej</p>
+<p style="color: red;">Błąd (niewystarczający kontrast)</p>
+<p style="color: darkred;">Lepiej</p>
 ```
 
 ---
 
-## 1️⃣2️⃣ BEST PRACTICES
+## 1.2. BEST PRACTICES
 
-### ✅ DOBRZE
+### DOBRZE
 ```html
 <!-- Semantic HTML -->
 <header>...</header>
@@ -467,7 +467,7 @@ draggable="true"           <!-- Przeciągalne -->
 <input id="email" type="email">
 ```
 
-### ❌ ŹRÓDŁO PROBLEMÓW
+### ŹRÓDŁO PROBLEMÓW
 ```html
 <!-- Brak semantic HTML -->
 <div class="header">...</div>  <!-- Zamiast <header> -->
@@ -485,7 +485,7 @@ draggable="true"           <!-- Przeciągalne -->
 
 ---
 
-## 1️⃣3️⃣ PODSUMOWANIE DO EGZAMINU
+## 1.3. PODSUMOWANIE DO EGZAMINU
 
 | Element | Znaczenie | Semantyka |
 |---------|-----------|-----------|
@@ -503,4 +503,4 @@ draggable="true"           <!-- Przeciągalne -->
 
 ---
 
-**Powodzenia na egzaminie! 🎓**
+**Powodzenia na egzaminie! **

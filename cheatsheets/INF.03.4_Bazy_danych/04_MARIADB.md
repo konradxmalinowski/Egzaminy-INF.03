@@ -1,14 +1,14 @@
 # ŚCIĄGAWKA: MariaDB (INF.03.4)
 
-> Egzamin INF.03 — Technik Programista | Bazy danych
+> Egzamin INF.03 - Technik Programista | Bazy danych
 > Ostatnia aktualizacja: 2026
 
 ---
 
 ## Spis treści
 
-1. [Co to jest MariaDB — historia](#1-co-to-jest-mariadb--historia)
-2. [MariaDB vs MySQL — porównanie](#2-mariadb-vs-mysql--porównanie)
+1. [Co to jest MariaDB, historia](#1-co-to-jest-mariadb--historia)
+2. [MariaDB vs MySQL, porównanie](#2-mariadb-vs-mysql--porównanie)
 3. [Silniki tabel MariaDB](#3-silniki-tabel-mariadb)
 4. [Tabela porównawcza silników](#4-tabela-porównawcza-silników)
 5. [Specyficzne funkcje MariaDB](#5-specyficzne-funkcje-mariadb)
@@ -21,16 +21,16 @@
 12. [Polecenia CLI MariaDB vs MySQL](#12-polecenia-cli-mariadb-vs-mysql)
 13. [Best practices bezpieczeństwa](#13-best-practices-bezpieczeństwa)
 14. [Porównanie wersji MariaDB](#14-porównanie-wersji-mariadb)
-15. [XAMPP i MAMP — wersje i sprawdzanie](#15-xampp-i-mamp--wersje-i-sprawdzanie)
+15. [XAMPP i MAMP, wersje i sprawdzanie](#15-xampp-i-mamp--wersje-i-sprawdzanie)
 
 ---
 
-## 1. Co to jest MariaDB — historia
+## 1. Co to jest MariaDB: historia
 
 ### Geneza i historia
 
 **MariaDB** to wolnodostępny, otwartoźródłowy relacyjny system zarządzania bazami danych (RDBMS).
-Jest **forkiem MySQL**, stworzonym w **2009 roku** przez **Michaela "Monty" Wideniusa** — jednego z
+Jest **forkiem MySQL**, stworzonym w **2009 roku** przez **Michaela "Monty" Wideniusa**, jednego z
 oryginalnych twórców MySQL.
 
 ### Dlaczego powstał MariaDB?
@@ -45,25 +45,25 @@ oryginalnych twórców MySQL.
 ### Kluczowe daty
 
 ```
-2009 — Monty Widenius tworzy MariaDB (fork MySQL 5.1)
-2010 — Oracle przejmuje Sun Microsystems + MySQL
-2012 — MariaDB Foundation zostaje założona
-2013 — Fedora, Arch Linux, OpenSUSE przechodzą na MariaDB jako domyślny RDBMS
-2014 — Red Hat Enterprise Linux 7 domyślnie używa MariaDB
-2015 — MariaDB 10.1 — szyfrowanie tabel, Galera Cluster wbudowany
-2018 — MariaDB 10.3 — SEQUENCE, PL/SQL kompatybilność
-2022 — MariaDB 10.9, MariaDB Corporation na giełdzie
-2023 — MariaDB 11.0 — pierwsza wersja z nowym numerowaniem
+2009 - Monty Widenius tworzy MariaDB (fork MySQL 5.1)
+2010 - Oracle przejmuje Sun Microsystems + MySQL
+2012 - MariaDB Foundation zostaje założona
+2013 - Fedora, Arch Linux, OpenSUSE przechodzą na MariaDB jako domyślny RDBMS
+2014 - Red Hat Enterprise Linux 7 domyślnie używa MariaDB
+2015 - MariaDB 10.1, szyfrowanie tabel, Galera Cluster wbudowany
+2018 - MariaDB 10.3 - SEQUENCE, PL/SQL kompatybilność
+2022 - MariaDB 10.9, MariaDB Corporation na giełdzie
+2023 - MariaDB 11.0, pierwsza wersja z nowym numerowaniem
 ```
 
 ### Nazwa MariaDB
 
-Nazwa pochodzi od córki Monty Wideniusa — **Marii** (tak jak MySQL pochodzi od imienia My,
+Nazwa pochodzi od córki Monty Wideniusa, **Marii** (tak jak MySQL pochodzi od imienia My,
 starszej córki Monty'ego).
 
 ---
 
-## 2. MariaDB vs MySQL — porównanie
+## 2. MariaDB vs MySQL: porównanie
 
 ### Tabela porównawcza
 
@@ -73,7 +73,7 @@ starszej córki Monty'ego).
 | Licencja | GPL v2 (w 100% open source) | GPL + Commercial (dualna) |
 | Pierwsza wersja | 2009 (fork MySQL 5.1) | 1995 |
 | Obecna stabilna wersja | 11.x (2023+) | 8.0, 8.4, 9.0 |
-| Kompatybilność binarna | Wysoka (drop-in replacement do MySQL 5.x) | — |
+| Kompatybilność binarna | Wysoka (drop-in replacement do MySQL 5.x) | - |
 | Domyślny silnik | InnoDB | InnoDB |
 | Sekwencje (SEQUENCE) | TAK (10.3+) | NIE (tylko AUTO_INCREMENT) |
 | Window Functions | TAK (10.2+) | TAK (8.0+) |
@@ -115,9 +115,9 @@ INSERT INTO produkty (nazwa) VALUES ('Laptop') RETURNING id;
 
 ### Kiedy używać MariaDB, a kiedy MySQL?
 
-- **MariaDB** — gdy zależy ci na 100% open source, zaawansowanych funkcjach (sekwencje, Spider),
+- **MariaDB**: gdy zależy ci na 100% open source, zaawansowanych funkcjach (sekwencje, Spider),
   lub gdy systemy operacyjne (Linux) dostarczają MariaDB jako domyślny pakiet
-- **MySQL** — gdy aplikacja wymaga certyfikowanej kompatybilności z Oracle, lub używasz
+- **MySQL**: gdy aplikacja wymaga certyfikowanej kompatybilności z Oracle, lub używasz
   MySQL Workbench z pełną integracją
 
 ---
@@ -125,7 +125,7 @@ INSERT INTO produkty (nazwa) VALUES ('Laptop') RETURNING id;
 ## 3. Silniki tabel MariaDB
 
 Silnik (Storage Engine) to komponent odpowiedzialny za fizyczne przechowywanie danych.
-MariaDB obsługuje wiele silników jednocześnie — każda tabela może używać innego.
+MariaDB obsługuje wiele silników jednocześnie, każda tabela może używać innego.
 
 ### Przegląd silników
 
@@ -143,12 +143,12 @@ ALTER TABLE nazwa_tabeli ENGINE = InnoDB;
 ### InnoDB
 
 - **Domyślny silnik** w MariaDB i MySQL
-- Transakcyjny — obsługuje ACID
+- Transakcyjny, obsługuje ACID
 - Obsługuje **klucze obce (Foreign Keys)**
 - Blokowanie na poziomie **wiersza (row-level locking)**
 - Plik danych: `.ibd` (lub tablespace `ibdata`)
-- **MVCC** (Multi-Version Concurrency Control) — wiele wersji wiersza jednocześnie
-- Crash recovery — automatyczne odtwarzanie po awarii
+- **MVCC** (Multi-Version Concurrency Control), wiele wersji wiersza jednocześnie
+- Crash recovery, automatyczne odtwarzanie po awarii
 
 ```sql
 CREATE TABLE zamowienia (
@@ -181,7 +181,7 @@ CREATE TABLE logi (
 ### Aria (specyficzny dla MariaDB)
 
 - Następca MyISAM, **stworzony przez Monty Program** (twórcy MariaDB)
-- Crash-safe — odporny na awarie (w przeciwieństwie do MyISAM)
+- Crash-safe, odporny na awarie (w przeciwieństwie do MyISAM)
 - **Nie obsługuje transakcji** (może, ale domyślnie nie)
 - Blokowanie na poziomie tabeli lub strony
 - Używany przez MariaDB dla **tabel systemowych wewnętrznych**
@@ -248,7 +248,7 @@ CREATE TABLE logi_archiwum (
 
 - Umożliwia **dostęp do zewnętrznych źródeł danych** jako tabele MariaDB
 - Obsługuje pliki tekstowe, XML, JSON, Excel, ODBC, JDBC, inne bazy danych
-- Dane nie są przechowywane lokalnie — są odczytywane na żywo
+- Dane nie są przechowywane lokalnie, są odczytywane na żywo
 
 ```sql
 -- Tabela mapowana na plik tekstowy
@@ -301,7 +301,7 @@ CREATE TABLE sharded_table (
 
 ## 5. Specyficzne funkcje MariaDB
 
-### SEQUENCE — sekwencje (MariaDB 10.3+)
+### SEQUENCE: sekwencje (MariaDB 10.3+)
 
 Sekwencje to obiekty bazy danych generujące unikalne liczby (alternatywa dla AUTO_INCREMENT).
 
@@ -341,11 +341,11 @@ SHOW CREATE SEQUENCE seq_zamowienie;
 MariaDB przechowuje JSON jako tekst (LONGTEXT), ale oferuje funkcje do pracy z nim.
 
 ```sql
--- JSON_COMPACT() — minimalizuje JSON (usuwa białe znaki)
+-- JSON_COMPACT(), minimalizuje JSON (usuwa białe znaki)
 SELECT JSON_COMPACT('{ "imie" : "Jan" , "wiek" : 30 }');
 -- Wynik: {"imie":"Jan","wiek":30}
 
--- JSON_DETAILED() — formatuje JSON z wcięciami
+-- JSON_DETAILED(), formatuje JSON z wcięciami
 SELECT JSON_DETAILED('{"imie":"Jan","wiek":30}');
 -- Wynik:
 -- {
@@ -353,27 +353,27 @@ SELECT JSON_DETAILED('{"imie":"Jan","wiek":30}');
 --     "wiek": 30
 -- }
 
--- JSON_VALUE() — pobierz wartość
+-- JSON_VALUE(), pobierz wartość
 SELECT JSON_VALUE('{"imie":"Jan","wiek":30}', '$.imie');
 -- Wynik: Jan
 
--- JSON_OBJECT() — utwórz obiekt JSON
+-- JSON_OBJECT(), utwórz obiekt JSON
 SELECT JSON_OBJECT('imie', 'Jan', 'wiek', 30);
 -- Wynik: {"imie": "Jan", "wiek": 30}
 
--- JSON_ARRAY() — utwórz tablicę JSON
+-- JSON_ARRAY(), utwórz tablicę JSON
 SELECT JSON_ARRAY(1, 2, 3, 'cztery');
 -- Wynik: [1, 2, 3, "cztery"]
 
--- JSON_EXTRACT() — wyciągnij wartość
+-- JSON_EXTRACT(), wyciągnij wartość
 SELECT JSON_EXTRACT('{"dane": {"wiek": 25}}', '$.dane.wiek');
 -- Wynik: 25
 
--- JSON_SET() — ustaw wartość
+-- JSON_SET(), ustaw wartość
 SELECT JSON_SET('{"imie":"Jan"}', '$.wiek', 30);
 -- Wynik: {"imie": "Jan", "wiek": 30}
 
--- JSON_VALID() — sprawdź czy poprawny JSON
+-- JSON_VALID(), sprawdź czy poprawny JSON
 SELECT JSON_VALID('{"klucz": "wartość"}');  -- 1
 SELECT JSON_VALID('niepoprawny');            -- 0
 
@@ -396,7 +396,7 @@ FROM konfiguracja WHERE klucz = 'ustawienia';
 Funkcje okienkowe wykonują obliczenia na zestawie wierszy powiązanych z bieżącym wierszem.
 
 ```sql
--- ROW_NUMBER() — numer wiersza w partycji
+-- ROW_NUMBER(), numer wiersza w partycji
 SELECT
     imie,
     dzial,
@@ -404,7 +404,7 @@ SELECT
     ROW_NUMBER() OVER (PARTITION BY dzial ORDER BY pensja DESC) AS miejsce_w_dziale
 FROM pracownicy;
 
--- RANK() — ranga z przerwami przy remisach
+-- RANK(), ranga z przerwami przy remisach
 SELECT
     imie,
     pensja,
@@ -412,7 +412,7 @@ SELECT
 FROM pracownicy;
 -- Przy dwóch takich samych wartościach: 1, 2, 2, 4 (brak 3)
 
--- DENSE_RANK() — ranga bez przerw
+-- DENSE_RANK(), ranga bez przerw
 SELECT
     imie,
     pensja,
@@ -420,7 +420,7 @@ SELECT
 FROM pracownicy;
 -- Przy dwóch takich samych wartościach: 1, 2, 2, 3 (brak przerwy)
 
--- LAG() i LEAD() — dostęp do poprzedniego/następnego wiersza
+-- LAG() i LEAD(), dostęp do poprzedniego/następnego wiersza
 SELECT
     data_sprzedazy,
     kwota,
@@ -444,7 +444,7 @@ SELECT
     FIRST_VALUE(imie) OVER (ORDER BY pensja DESC) AS najlepiej_zarabiajacy
 FROM pracownicy;
 
--- NTILE() — podział na N równych grup (np. kwartyle)
+-- NTILE(), podział na N równych grup (np. kwartyle)
 SELECT
     imie,
     pensja,
@@ -469,17 +469,17 @@ LIMIT 3 WITH TIES;
 ### Podpowiedzi indeksów (Index Hints)
 
 ```sql
--- USE INDEX — zasugeruj użycie konkretnego indeksu
+-- USE INDEX, zasugeruj użycie konkretnego indeksu
 SELECT * FROM produkty
 USE INDEX (idx_cena)
 WHERE cena > 100;
 
--- IGNORE INDEX — pomiń konkretny indeks
+-- IGNORE INDEX, pomiń konkretny indeks
 SELECT * FROM produkty
 IGNORE INDEX (idx_kategoria)
 WHERE kategoria = 'Elektronika';
 
--- FORCE INDEX — wymusz użycie konkretnego indeksu
+-- FORCE INDEX, wymusz użycie konkretnego indeksu
 SELECT * FROM produkty
 FORCE INDEX (idx_nazwa)
 WHERE nazwa LIKE 'Lap%';
@@ -491,7 +491,7 @@ FORCE INDEX (idx_kategoria_id)
 JOIN kategorie k ON p.kategoria_id = k.id;
 ```
 
-### System-Versioned Tables (Temporal Tables) — MariaDB 10.3.4+
+### System-Versioned Tables (Temporal Tables) - MariaDB 10.3.4+
 
 ```sql
 -- Tworzenie tabeli z historią wersji
@@ -521,7 +521,7 @@ FOR SYSTEM_TIME BETWEEN '2025-01-01' AND '2025-06-01';
 
 ## 6. Typy danych specyficzne dla MariaDB
 
-### INET6 — adresy IPv6 (MariaDB 10.5+)
+### INET6: adresy IPv6 (MariaDB 10.5+)
 
 Natywny typ danych do przechowywania adresów IPv6 (i IPv4 jako IPv4-mapped IPv6).
 
@@ -557,7 +557,7 @@ SELECT adres_ip,
 FROM polaczenia;
 ```
 
-### UUID — identyfikatory UUID (MariaDB 10.7+)
+### UUID: identyfikatory UUID (MariaDB 10.7+)
 
 ```sql
 -- UUID jako natywny typ danych (nie VARCHAR)
@@ -567,7 +567,7 @@ CREATE TABLE dokumenty (
     tresc TEXT
 );
 
--- UUID przechowywany binarnie (16 bajtów) — wydajniejszy niż VARCHAR(36)
+-- UUID przechowywany binarnie (16 bajtów), wydajniejszy niż VARCHAR(36)
 INSERT INTO dokumenty (tytul, tresc)
 VALUES ('Umowa', 'Treść umowy...');
 -- id zostanie automatycznie wypełnione przez DEFAULT UUID()
@@ -589,13 +589,13 @@ SELECT BIN_TO_UUID(UUID_TO_BIN(UUID()));
 ### Inne specyficzne typy
 
 ```sql
--- MEDIUMINT — 3 bajty, zakres -8388608 do 8388607
+-- MEDIUMINT - 3 bajty, zakres -8388608 do 8388607
 CREATE TABLE kategorie (
     id MEDIUMINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     nazwa VARCHAR(100)
 );
 
--- ROW — typ złożony (MariaDB 10.3+, używany w procedurach)
+-- ROW, typ złożony (MariaDB 10.3+, używany w procedurach)
 DELIMITER //
 CREATE PROCEDURE przyklad_row()
 BEGIN
@@ -611,7 +611,7 @@ DELIMITER ;
 
 ## 7. Instalacja MariaDB
 
-### Linux — Ubuntu/Debian (APT)
+### Linux: Ubuntu/Debian (APT)
 
 ```bash
 # Aktualizacja listy pakietów
@@ -642,7 +642,7 @@ mysql -u root -p
 mariadb -u root -p
 ```
 
-### Linux — CentOS/RHEL/Rocky Linux (YUM/DNF)
+### Linux: CentOS/RHEL/Rocky Linux (YUM/DNF)
 
 ```bash
 # CentOS 7 / RHEL 7 (yum)
@@ -659,7 +659,7 @@ sudo systemctl enable mariadb
 sudo mysql_secure_installation
 ```
 
-### Windows — instalacja manualna
+### Windows: instalacja manualna
 
 ```
 1. Pobierz instalator z https://mariadb.org/download/
@@ -739,7 +739,7 @@ socket = /var/run/mysqld/mysqld.sock
 # PAMIĘĆ I WYDAJNOŚĆ
 # =============================================
 
-# Bufor InnoDB — ustaw na 70-80% RAM dla serwera dedykowanego
+# Bufor InnoDB: ustaw na 70-80% RAM dla serwera dedykowanego
 innodb_buffer_pool_size = 512M
 
 # Liczba instancji buforu (dla >1GB buffer_pool)
@@ -870,7 +870,7 @@ CREATE USER 'ograniczony'@'localhost'
     MAX_UPDATES_PER_HOUR 500;
 ```
 
-### GRANT — nadawanie uprawnień
+### GRANT: nadawanie uprawnień
 
 ```sql
 -- Wszystkie uprawnienia do konkretnej bazy
@@ -899,7 +899,7 @@ GRANT EXECUTE ON PROCEDURE sklep.oblicz_rabat TO 'jan'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-### REVOKE — odbieranie uprawnień
+### REVOKE: odbieranie uprawnień
 
 ```sql
 -- Odbierz konkretne uprawnienia
@@ -1024,13 +1024,13 @@ Narzędzie do fizycznych backupów (kopie plików danych). Idealne dla dużych b
 # Instalacja
 sudo apt install mariadb-backup
 
-# Pełny backup (hot backup — bez zatrzymywania serwera)
+# Pełny backup (hot backup: bez zatrzymywania serwera)
 mariabackup --backup \
     --target-dir=/backup/pelny/ \
     --user=backup_user \
     --password=BackupPass456!
 
-# Przygotowanie backupu (prepare — stosuje logi redo)
+# Przygotowanie backupu (prepare: stosuje logi redo)
 mariabackup --prepare \
     --target-dir=/backup/pelny/
 
@@ -1178,7 +1178,7 @@ mysql -u root -p -e "SHOW STATUS LIKE 'wsrep%';"
 ### Klient wiersza poleceń
 
 ```bash
-# MySQL (stary sposób — działa też z MariaDB)
+# MySQL (stary sposób: działa też z MariaDB)
 mysql -u root -p
 mysql -u root -p nazwa_bazy
 mysql -u uzytkownik -p -h host -P 3306
@@ -1284,7 +1284,7 @@ FLUSH PRIVILEGES;
 -- Daj tylko to, czego potrzebuje:
 GRANT SELECT, INSERT, UPDATE, DELETE ON sklep.* TO 'webapp'@'localhost';
 
--- 6. Ogranicz dostęp sieciowy — bind do localhost
+-- 6. Ogranicz dostęp sieciowy, bind do localhost
 -- W my.cnf: bind-address = 127.0.0.1
 
 -- 7. Używaj SSL/TLS dla połączeń zdalnych
@@ -1361,9 +1361,9 @@ symbolic-links = 0
 
 ### Wersje LTS (Long Term Support)
 
-- **MariaDB 10.6 LTS** — wsparcie do 2026
-- **MariaDB 10.11 LTS** — wsparcie do 2028
-- **MariaDB 11.4 LTS** — wsparcie do 2029
+- **MariaDB 10.6 LTS**: wsparcie do 2026
+- **MariaDB 10.11 LTS**: wsparcie do 2028
+- **MariaDB 11.4 LTS**: wsparcie do 2029
 
 ### Sprawdzanie wersji
 
@@ -1384,7 +1384,7 @@ SHOW VARIABLES LIKE 'version%';
 
 ---
 
-## 15. XAMPP i MAMP — wersje i sprawdzanie
+## 15. XAMPP i MAMP: wersje i sprawdzanie
 
 ### XAMPP
 
@@ -1408,7 +1408,7 @@ Root bez hasła (domyślnie) → NIEBEZPIECZNE na produkcji!
 ### MAMP
 
 ```
-MAMP (macOS/Windows) — Mac-Apache-MySQL-PHP
+MAMP (macOS/Windows) - Mac-Apache-MySQL-PHP
 MAMP (bezpłatny): MySQL
 MAMP PRO: możliwość wyboru MariaDB lub MySQL
 
@@ -1417,7 +1417,7 @@ Lokalizacje (macOS):
 - Konfiguracja: /Applications/MAMP/conf/my.cnf
 - Binaria:     /Applications/MAMP/Library/bin/
 
-Port domyślny: 8889 (MySQL) — INNY niż standardowy 3306!
+Port domyślny: 8889 (MySQL) - INNY niż standardowy 3306!
 phpMyAdmin: http://localhost:8888/phpmyadmin
 ```
 
@@ -1455,10 +1455,10 @@ C:\xampp\mysql\bin\mysql --version
 ### Uruchamianie MariaDB/MySQL z CLI w XAMPP/MAMP
 
 ```bash
-# XAMPP (macOS) — dodaj do PATH lub użyj pełnej ścieżki
+# XAMPP (macOS): dodaj do PATH lub użyj pełnej ścieżki
 /Applications/XAMPP/xamppfiles/bin/mysql -u root
 
-# MAMP (macOS) — port 8889!
+# MAMP (macOS): port 8889!
 /Applications/MAMP/Library/bin/mysql -u root -p --port=8889
 
 # XAMPP (Windows)
@@ -1476,27 +1476,27 @@ C:\xampp\mysql\bin\mysql.exe -u root
 | MAMP używa portu 8889 | Podaj `--port=8889` w CLI lub zmień w ustawieniach MAMP |
 | Brak hasła root XAMPP | Ustaw przez phpMyAdmin lub mysql -u root -e "ALTER USER..." |
 | "Can't connect to MySQL server" | Sprawdź czy usługa działa, sprawdź port, sprawdź bind-address |
-| Konflikt XAMPP i MAMP | Nie uruchamiaj obu jednocześnie — konflikt portów |
+| Konflikt XAMPP i MAMP | Nie uruchamiaj obu jednocześnie - konflikt portów |
 
 ---
 
-## Podsumowanie — Kluczowe informacje na egzamin
+## Podsumowanie: Kluczowe informacje na egzamin
 
 | Temat | Ważna informacja |
 |-------|-----------------|
 | Fork | MariaDB = fork MySQL 5.1, stworzony przez Monty Wideniusa w 2009 |
-| Licencja | MariaDB — w 100% GPL; MySQL — GPL + komercyjna (Oracle) |
+| Licencja | MariaDB - w 100% GPL; MySQL - GPL + komercyjna (Oracle) |
 | Silnik domyślny | InnoDB (w MariaDB i MySQL) |
-| Aria | Silnik MariaDB — crash-safe zastępca MyISAM dla tabel systemowych |
+| Aria | Silnik MariaDB - crash-safe zastępca MyISAM dla tabel systemowych |
 | Transakcje | Tylko InnoDB (i Aria opcjonalnie) obsługują transakcje |
 | FK | Tylko InnoDB obsługuje klucze obce w MariaDB |
 | SEQUENCE | MariaDB 10.3+, MySQL nie ma |
 | Window Functions | MariaDB 10.2+, MySQL 8.0+ |
-| INET6 | MariaDB 10.5+ — natywny typ dla IPv6 |
-| UUID | MariaDB 10.7+ — natywny typ UUID |
+| INET6 | MariaDB 10.5+ - natywny typ dla IPv6 |
+| UUID | MariaDB 10.7+ - natywny typ UUID |
 | Galera | Wbudowany w MariaDB, zewnętrzny w MySQL |
-| Spider | Sharding — tylko MariaDB |
-| CONNECT | Zewnętrzne źródła danych — tylko MariaDB |
+| Spider | Sharding - tylko MariaDB |
+| CONNECT | Zewnętrzne źródła danych - tylko MariaDB |
 | Wersja | `SELECT VERSION();` lub `SELECT @@VERSION;` |
 | Klient | `mariadb` (nowy) lub `mysql` (kompatybilny) |
 | MAMP port | 8889 (domyślny MAMP, nie 3306!) |

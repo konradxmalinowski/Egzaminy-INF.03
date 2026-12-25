@@ -1,6 +1,6 @@
-# TEST: SQL — Pytania Egzaminacyjne (INF.03.4)
+# TEST: SQL - Pytania Egzaminacyjne (INF.03.4)
 
-> **25 pytań SQL** — poziom egzaminu INF.03. Odpowiedzi na końcu każdego pytania.
+> **25 pytań SQL**, poziom egzaminu INF.03. Odpowiedzi na końcu każdego pytania.
 
 ---
 
@@ -24,7 +24,7 @@ pomiary(idPomiary PK, temperatura, cisnienie, wilgotnosc, idMiasto FK, idMiesiac
 
 ---
 
-## CZĘŚĆ 1: DDL — Definicja Danych (5 pytań)
+## CZĘŚĆ 1: DDL - Definicja Danych (5 pytań)
 
 ### Pytanie 1
 Które polecenie SQL tworzy nową tabelę?
@@ -34,7 +34,7 @@ Które polecenie SQL tworzy nową tabelę?
 - C) `ADD TABLE potrawy (...)`
 - D) `MAKE TABLE potrawy (...)`
 
-**Odpowiedź: B** — `CREATE TABLE` to polecenie DDL (Data Definition Language) do tworzenia tabel.
+**Odpowiedź: B**, `CREATE TABLE` to polecenie DDL (Data Definition Language) do tworzenia tabel.
 
 ---
 
@@ -46,7 +46,7 @@ Które polecenie dodaje nową kolumnę `zdjecie VARCHAR(200)` do istniejącej ta
 - C) `ALTER TABLE potrawy ADD zdjecie VARCHAR(200);`
 - D) `MODIFY TABLE potrawy ADD COLUMN zdjecie VARCHAR(200);`
 
-**Odpowiedź: C** — `ALTER TABLE ... ADD` to poprawna składnia DDL.
+**Odpowiedź: C**, `ALTER TABLE ... ADD` to poprawna składnia DDL.
 
 ---
 
@@ -58,7 +58,7 @@ Co oznacza `AUTO_INCREMENT` w definicji kolumny MySQL?
 - C) Kolumna automatycznie sumuje wartości
 - D) Kolumna automatycznie się indeksuje
 
-**Odpowiedź: B** — `AUTO_INCREMENT` generuje unikalne liczby całkowite rosnące o 1. Używane najczęściej z PRIMARY KEY.
+**Odpowiedź: B**, `AUTO_INCREMENT` generuje unikalne liczby całkowite rosnące o 1. Używane najczęściej z PRIMARY KEY.
 
 ---
 
@@ -70,7 +70,7 @@ Które polecenie usuwa całą tabelę wraz ze strukturą i danymi?
 - C) `TRUNCATE potrawy;`
 - D) `DROP TABLE potrawy;`
 
-**Odpowiedź: D** — `DROP TABLE` usuwa tabelę wraz ze strukturą. `TRUNCATE` usuwa tylko dane, zostawiając strukturę. `DELETE` usuwa wiersze (z możliwością filtrowania WHERE).
+**Odpowiedź: D**, `DROP TABLE` usuwa tabelę wraz ze strukturą. `TRUNCATE` usuwa tylko dane, zostawiając strukturę. `DELETE` usuwa wiersze (z możliwością filtrowania WHERE).
 
 ---
 
@@ -82,11 +82,11 @@ Które typy danych MySQL mogą przechowywać tekst? (wybierz najlepszą odpowied
 - C) `DATE`, `DATETIME`, `TIMESTAMP`
 - D) `BLOB`, `BINARY`, `VARBINARY`
 
-**Odpowiedź: B** — `VARCHAR(n)`, `TEXT`, `CHAR(n)` przechowują tekst. `BLOB` przechowuje dane binarne (np. zdjęcia jako bajty).
+**Odpowiedź: B**, `VARCHAR(n)`, `TEXT`, `CHAR(n)` przechowują tekst. `BLOB` przechowuje dane binarne (np. zdjęcia jako bajty).
 
 ---
 
-## CZĘŚĆ 2: DML — Manipulacja Danymi (5 pytań)
+## CZĘŚĆ 2: DML - Manipulacja Danymi (5 pytań)
 
 ### Pytanie 6
 Które zapytanie pobiera wszystkie potrawy których czas przygotowania jest mniejszy niż 30 minut?
@@ -96,7 +96,7 @@ Które zapytanie pobiera wszystkie potrawy których czas przygotowania jest mnie
 - C) `SELECT * FROM potrawy HAVING czas_przygotowania < 30;`
 - D) `FETCH * FROM potrawy WHERE czas_przygotowania < 30;`
 
-**Odpowiedź: A** — Poprawna składnia SELECT z klauzulą WHERE.
+**Odpowiedź: A** - Poprawna składnia SELECT z klauzulą WHERE.
 
 ---
 
@@ -108,7 +108,7 @@ Które zapytanie wstawia nowy rekord do tabeli `rodzaje`?
 - C) `INSERT INTO rodzaje (rodzaj) VALUES ('Zupy');`
 - D) `PUT INTO rodzaje (rodzaj) VALUES ('Zupy');`
 
-**Odpowiedź: C** — Poprawna składnia INSERT INTO ... VALUES.
+**Odpowiedź: C** - Poprawna składnia INSERT INTO ... VALUES.
 
 ---
 
@@ -120,7 +120,7 @@ Które zapytanie aktualizuje nazwę potrawy o `idPotrawy = 5`?
 - C) `MODIFY potrawy SET nazwa = 'Bigos' WHERE idPotrawy = 5;`
 - D) `UPDATE potrawy WHERE idPotrawy = 5 SET nazwa = 'Bigos';`
 
-**Odpowiedź: B** — Poprawna składnia UPDATE ... SET ... WHERE.
+**Odpowiedź: B** - Poprawna składnia UPDATE ... SET ... WHERE.
 
 ---
 
@@ -132,7 +132,7 @@ Co zwróci zapytanie `SELECT COUNT(*) FROM potrawy;`?
 - C) Liczbę rekordów (wierszy) w tabeli potrawy
 - D) Sumę wartości kolumny potrawy
 
-**Odpowiedź: C** — `COUNT(*)` zlicza wszystkie wiersze w tabeli.
+**Odpowiedź: C**, `COUNT(*)` zlicza wszystkie wiersze w tabeli.
 
 ---
 
@@ -144,7 +144,7 @@ Które zapytanie wyświetla 5 pierwszych potraw posortowanych alfabetycznie po n
 - C) `SELECT * FROM potrawy SORT BY nazwa FETCH 5;`
 - D) `SELECT FIRST 5 * FROM potrawy ORDER BY nazwa;`
 
-**Odpowiedź: A** — MySQL używa `LIMIT n`. `TOP n` to składnia SQL Server. `FETCH FIRST` to składnia Oracle/PostgreSQL.
+**Odpowiedź: A** - MySQL używa `LIMIT n`. `TOP n` to składnia SQL Server. `FETCH FIRST` to składnia Oracle/PostgreSQL.
 
 ---
 
@@ -158,7 +158,7 @@ Co zwraca `INNER JOIN` (lub po prostu `JOIN`)?
 - C) Tylko wiersze które mają pasujące wartości w obu tabelach
 - D) Wiersze z lewej tabeli których nie ma w prawej
 
-**Odpowiedź: C** — `INNER JOIN` zwraca tylko wiersze ze zgodną wartością klucza w obu tabelach.
+**Odpowiedź: C**, `INNER JOIN` zwraca tylko wiersze ze zgodną wartością klucza w obu tabelach.
 
 ---
 
@@ -170,7 +170,7 @@ Które zapytanie wyświetla potrawy z ich rodzajami (łącząc tabele)?
 - C) `SELECT potrawy.nazwa, rodzaje.rodzaj FROM potrawy CONNECT rodzaje ON rodzaje.idRodzaje = potrawy.idRodzaje;`
 - D) `SELECT potrawy.nazwa, rodzaje.rodzaj FROM potrawy INNER rodzaje WHERE rodzaje.idRodzaje = potrawy.idRodzaje;`
 
-**Odpowiedź: B** — Poprawna składnia JOIN z klauzulą ON określającą klucz łączenia.
+**Odpowiedź: B** - Poprawna składnia JOIN z klauzulą ON określającą klucz łączenia.
 
 ---
 
@@ -182,7 +182,7 @@ Co zwraca `LEFT JOIN` gdy dla wiersza z lewej tabeli nie ma pasującego wiersza 
 - C) Wiersz z prawej tabeli z wartościami NULL dla kolumn lewej tabeli
 - D) Błąd SQL
 
-**Odpowiedź: B** — `LEFT JOIN` zawsze zwraca wszystkie wiersze z lewej tabeli. Dla brakujących dopasowań wartości z prawej tabeli są `NULL`.
+**Odpowiedź: B**, `LEFT JOIN` zawsze zwraca wszystkie wiersze z lewej tabeli. Dla brakujących dopasowań wartości z prawej tabeli są `NULL`.
 
 ---
 
@@ -194,7 +194,7 @@ Które zapytanie łączy 3 tabele: pomiary → miasta → województwa?
 - C) `SELECT p.temperatura, m.miasto, w.wojewodztwo FROM pomiary p, miasta m, wojewodztwa w WHERE m.idMiasto = p.idMiasto AND w.idWojewodztwo = m.idWojewodztwo;`
 - D) Odpowiedź B i C są poprawne
 
-**Odpowiedź: D** — Oba zapytania (B i C) są poprawne, choć składnia B z JOIN...ON jest nowocześniejsza i czytelniejsza.
+**Odpowiedź: D** - Oba zapytania (B i C) są poprawne, choć składnia B z JOIN...ON jest nowocześniejsza i czytelniejsza.
 
 ---
 
@@ -206,7 +206,7 @@ Które zapytanie wyświetla wszystkie potrawy NAWET TE BEZ składników?
 - C) `SELECT p.nazwa, s.skladnik FROM potrawy p RIGHT JOIN skladniki s ON s.idSkladniki = p.idPotrawy;`
 - D) `SELECT p.nazwa, s.skladnik FROM potrawy p FULL JOIN skladniki s;`
 
-**Odpowiedź: B** — `LEFT JOIN` z potrawy zapewnia, że wszystkie potrawy są uwzględnione, nawet bez składników (NULL).
+**Odpowiedź: B**, `LEFT JOIN` z potrawy zapewnia, że wszystkie potrawy są uwzględnione, nawet bez składników (NULL).
 
 ---
 
@@ -220,7 +220,7 @@ Co robi klauzula `GROUP BY`?
 - C) Filtruje wiersze przed wyświetleniem
 - D) Łączy tabele według podanej kolumny
 
-**Odpowiedź: B** — `GROUP BY` scala wiersze z identyczną wartością kolumny w grupy, co umożliwia użycie funkcji agregujących (COUNT, SUM, AVG, MAX, MIN).
+**Odpowiedź: B**, `GROUP BY` scala wiersze z identyczną wartością kolumny w grupy, co umożliwia użycie funkcji agregujących (COUNT, SUM, AVG, MAX, MIN).
 
 ---
 
@@ -232,7 +232,7 @@ Które zapytanie oblicza średnią temperaturę dla każdego miasta?
 - C) `SELECT idMiasto, AVG(temperatura) FROM pomiary ORDER BY idMiasto;`
 - D) `SELECT AVG(temperatura) FROM pomiary WHERE GROUP BY idMiasto;`
 
-**Odpowiedź: B** — `AVG()` to poprawna funkcja agregująca. Wymaga `GROUP BY idMiasto`.
+**Odpowiedź: B**, `AVG()` to poprawna funkcja agregująca. Wymaga `GROUP BY idMiasto`.
 
 ---
 
@@ -244,7 +244,7 @@ Jaka jest różnica między `WHERE` a `HAVING`?
 - C) `WHERE` filtruje wiersze PRZED grupowaniem, `HAVING` filtruje grupy PO grupowaniu
 - D) Są identyczne, `HAVING` to nowsza wersja `WHERE`
 
-**Odpowiedź: C** — `WHERE` działa na surowych wierszach (przed GROUP BY). `HAVING` filtruje wyniki grup (po GROUP BY). Np. `HAVING AVG(temperatura) > 15` filtruje tylko te miasta których średnia > 15.
+**Odpowiedź: C**, `WHERE` działa na surowych wierszach (przed GROUP BY). `HAVING` filtruje wyniki grup (po GROUP BY). Np. `HAVING AVG(temperatura) > 15` filtruje tylko te miasta których średnia > 15.
 
 ---
 
@@ -253,10 +253,10 @@ Co zwraca zapytanie: `SELECT rodzaje.rodzaj, COUNT(*) AS liczba FROM potrawy JOI
 
 - A) Listę wszystkich potraw z ich rodzajami
 - B) Liczbę rodzajów potraw
-- C) Dla każdego rodzaju — jego nazwę i liczbę potraw w tym rodzaju
+- C) Dla każdego rodzaju, jego nazwę i liczbę potraw w tym rodzaju
 - D) Potrawy posortowane według rodzaju
 
-**Odpowiedź: C** — Zapytanie grupuje po rodzaju i zlicza potrawy w każdej grupie. `AS liczba` nadaje aliasem kolumnie COUNT(*).
+**Odpowiedź: C** - Zapytanie grupuje po rodzaju i zlicza potrawy w każdej grupie. `AS liczba` nadaje aliasem kolumnie COUNT(*).
 
 ---
 
@@ -268,7 +268,7 @@ Które zapytanie wyświetla TYLKO te województwa których średnia temperatura 
 - C) `SELECT w.wojewodztwo, AVG(p.temperatura) FROM pomiary p JOIN miasta m ON m.idMiasto = p.idMiasto JOIN wojewodztwa w ON w.idWojewodztwo = m.idWojewodztwo GROUP BY w.wojewodztwo HAVING AVG(p.temperatura) > 10;`
 - D) `SELECT w.wojewodztwo, AVG(p.temperatura) FROM pomiary p JOIN miasta m ON m.idMiasto = p.idMiasto JOIN wojewodztwa w ON w.idWojewodztwo = m.idWojewodztwo HAVING AVG(p.temperatura) > 10;`
 
-**Odpowiedź: C** — Filtrowanie po agregacji wymaga `HAVING`. `WHERE` nie może używać funkcji agregujących.
+**Odpowiedź: C** - Filtrowanie po agregacji wymaga `HAVING`. `WHERE` nie może używać funkcji agregujących.
 
 ---
 
@@ -282,7 +282,7 @@ Które zapytanie odpowiada wzorcowi z egzaminu INF.03 (pobranie potrawy o id=7 z
 - C) `SELECT * FROM potrawy WHERE id = 7 JOIN rodzaje;`
 - D) `SELECT potrawy.nazwa, rodzaje.rodzaj FROM potrawy CONNECT rodzaje WHERE potrawy.idPotrawy = 7;`
 
-**Odpowiedź: B** — To dokładny wzorzec z egzaminu 2026-01-10. SELECT z JOIN...ON i WHERE po obu klauzulach.
+**Odpowiedź: B** - To dokładny wzorzec z egzaminu 2026-01-10. SELECT z JOIN...ON i WHERE po obu klauzulach.
 
 ---
 
@@ -294,7 +294,7 @@ Które zapytanie odpowiada wzorcowi z egzaminu INF.03 (średnia z ROUND i GROUP 
 - C) `SELECT m.miasto, MEAN(p.temperatura) FROM pomiary p JOIN miasta m ON m.idMiasto = p.idMiasto GROUP BY m.miasto;`
 - D) `SELECT m.miasto, AVG(ROUND(p.temperatura, 1)) FROM pomiary p JOIN miasta m ON m.idMiasto = p.idMiasto GROUP BY m.miasto;`
 
-**Odpowiedź: B** — Wzorzec z egzaminu 2026-01-07. `ROUND(AVG(...), 1)` zaokrągla do 1 miejsca po przecinku.
+**Odpowiedź: B** - Wzorzec z egzaminu 2026-01-07. `ROUND(AVG(...), 1)` zaokrągla do 1 miejsca po przecinku.
 
 ---
 
@@ -306,7 +306,7 @@ Co robi klauzula `LIKE '%zupa%'` w SQL?
 - C) Szuka tekstu który zawiera "zupa" gdziekolwiek
 - D) Szuka tekstu który nie zawiera "zupa"
 
-**Odpowiedź: C** — `%` to wildcard pasujący do dowolnej liczby znaków (0 lub więcej). `'%zupa%'` = zawiera "zupa". `'zupa%'` = zaczyna się od "zupa". `'%zupa'` = kończy się na "zupa".
+**Odpowiedź: C**, `%` to wildcard pasujący do dowolnej liczby znaków (0 lub więcej). `'%zupa%'` = zawiera "zupa". `'zupa%'` = zaczyna się od "zupa". `'%zupa'` = kończy się na "zupa".
 
 ---
 
@@ -318,7 +318,7 @@ Które zapytanie jest podzapytaniem (subquery) zwracającym potrawy droższe od 
 - C) `SELECT * FROM potrawy HAVING czas_przygotowania > AVG(czas_przygotowania);`
 - D) `SELECT * FROM potrawy INNER JOIN (SELECT AVG(czas_przygotowania) FROM potrawy) AS avg_t;`
 
-**Odpowiedź: B** — Podzapytanie w WHERE. Wewnętrzne `SELECT AVG(...)` oblicza średnią, zewnętrzne zapytanie filtruje wiersze powyżej tej średniej.
+**Odpowiedź: B** - Podzapytanie w WHERE. Wewnętrzne `SELECT AVG(...)` oblicza średnią, zewnętrzne zapytanie filtruje wiersze powyżej tej średniej.
 
 ---
 
@@ -330,7 +330,7 @@ Jaka jest kolejność klauzul w zapytaniu SELECT?
 - C) `SELECT → WHERE → FROM → JOIN → GROUP BY → HAVING → ORDER BY → LIMIT`
 - D) `SELECT → FROM → WHERE → JOIN → GROUP BY → ORDER BY → HAVING → LIMIT`
 
-**Odpowiedź: A** — Mnemotechnika: **S**abała **F**oto **J**ego **W**uje **G**łośno **H**ałasowali **O**grodzie **L**ato
+**Odpowiedź: A** - Mnemotechnika: **S**abała **F**oto **J**ego **W**uje **G**łośno **H**ałasowali **O**grodzie **L**ato
 
 ```
 SELECT
@@ -349,11 +349,11 @@ LIMIT
 
 | Wynik | Ocena |
 |-------|-------|
-| 23-25 | Celujący — gotowy na egzamin! |
-| 20-22 | Bardzo dobry — powtórz JOINy i GROUP BY |
-| 15-19 | Dobry — powtórz składnię SELECT i wzorce |
-| 10-14 | Dostateczny — wróć do 01_SQL_BASICS.md |
-| 0-9   | Niedostateczny — zacznij od podstaw |
+| 23-25 | Celujący - gotowy na egzamin! |
+| 20-22 | Bardzo dobry - powtórz JOINy i GROUP BY |
+| 15-19 | Dobry - powtórz składnię SELECT i wzorce |
+| 10-14 | Dostateczny - wróć do 01_SQL_BASICS.md |
+| 0-9   | Niedostateczny - zacznij od podstaw |
 
 ---
 

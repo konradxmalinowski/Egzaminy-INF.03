@@ -1,6 +1,6 @@
 # ŚCIĄGAWKA: phpMyAdmin (INF.03.4)
 
-> phpMyAdmin — graficzny interfejs webowy do zarządzania bazami MySQL/MariaDB
+> phpMyAdmin, graficzny interfejs webowy do zarządzania bazami MySQL/MariaDB
 
 ---
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 3. INTERFEJS phpMyAdmin — MAPA
+## 3. INTERFEJS phpMyAdmin: MAPA
 
 ```
 +------------------------------------------+
@@ -74,8 +74,8 @@
 **Wybór kodowania:**
 | Kodowanie | Kiedy używać |
 |-----------|-------------|
-| `utf8mb4_unicode_ci` | Zalecane — polskie znaki + emoji |
-| `utf8_general_ci` | Stare projekty — bez emoji |
+| `utf8mb4_unicode_ci` | Zalecane - polskie znaki + emoji |
+| `utf8_general_ci` | Stare projekty - bez emoji |
 | `latin2_general_ci` | Stare polskie projekty (unikaj) |
 
 ---
@@ -95,7 +95,7 @@ Kolumna 1:
   Nazwa: idRodzaje
   Typ:   INT
   Długość: (puste)
-  AI:    ✓ (AUTO_INCREMENT)
+  AI:    (AUTO_INCREMENT)
   Index: PRIMARY
 
 Kolumna 2:
@@ -127,13 +127,13 @@ Kolumna 2:
 ```
 1. Wybierz tabelę → zakładka "Wstaw"
 2. Wypełnij pola:
-   - idRodzaje: (puste — AUTO_INCREMENT)
+   - idRodzaje: (puste - AUTO_INCREMENT)
    - rodzaj: Zupy
 3. Kliknij "Wykonaj"
 4. Można wstawić kolejny rekord lub zakończyć
 ```
 
-**Opcja "Wstaw kolejny rekord"** — checkbox na dole formularza
+**Opcja "Wstaw kolejny rekord"**, checkbox na dole formularza
 
 ---
 
@@ -142,8 +142,8 @@ Kolumna 2:
 ```
 Zakładka "Przeglądaj":
 - Wyświetla wszystkie rekordy (domyślnie 25)
-- Ikona ołówka (✏) → edytuj wiersz
-- Ikona X (🗑) → usuń wiersz
+- Ikona ołówka () → edytuj wiersz
+- Ikona X () → usuń wiersz
 - Zaznacz checkbox → zaznacz wiele → Usuń zaznaczone
 
 Sortowanie: kliknij nazwę kolumny (↑↓)
@@ -228,8 +228,8 @@ ALTER TABLE potrawy ADD zdjecie VARCHAR(200);
 3. Opcje OUTPUT:
    - Kompresja: bez kompresji / gzip / bzip2
 4. Opcje FORMAT (SQL):
-   - Struktura: ✓ (CREATE TABLE)
-   - Dane: ✓ (INSERT INTO)
+   - Struktura: (CREATE TABLE)
+   - Dane: (INSERT INTO)
    - Tylko struktura (bez danych)
    - Tylko dane (bez struktury)
 5. Kliknij "Wykonaj"
@@ -239,7 +239,7 @@ ALTER TABLE potrawy ADD zdjecie VARCHAR(200);
 ```
 Format: CSV
 Separator: , lub ;
-Nagłówki kolumn: ✓
+Nagłówki kolumn: 
 ```
 
 ### Eksport do Excel:
@@ -284,7 +284,7 @@ FLUSH PRIVILEGES;
 
 ---
 
-## 12. DESIGNER — GRAFICZNY EDYTOR RELACJI
+## 12. DESIGNER - GRAFICZNY EDYTOR RELACJI
 
 ```
 1. Wybierz bazę danych
@@ -426,11 +426,11 @@ Lub użyj konsoli: mysql -u root -p baza < plik.sql
 ## 19. PHPYADMIN W KONTEKŚCIE EGZAMINU INF.03
 
 Na egzaminie możesz otrzymać zadanie:
-1. **Utwórz bazę danych** — Nowa → nazwa → utf8mb4 → Utwórz
-2. **Utwórz tabelę z PK** — Struktura → PRIMARY + AUTO_INCREMENT
-3. **Importuj dane** — Importuj → wybierz plik .sql → Wykonaj
-4. **Wykonaj zapytanie** — Zakładka SQL → wpisz → Wykonaj
-5. **Eksportuj bazę** — Eksportuj → Szybka → SQL → Wykonaj
+1. **Utwórz bazę danych**: Nowa → nazwa → utf8mb4 → Utwórz
+2. **Utwórz tabelę z PK**: Struktura → PRIMARY + AUTO_INCREMENT
+3. **Importuj dane**: Importuj → wybierz plik .sql → Wykonaj
+4. **Wykonaj zapytanie**: Zakładka SQL → wpisz → Wykonaj
+5. **Eksportuj bazę**: Eksportuj → Szybka → SQL → Wykonaj
 
 ### Kolejność tworzenia bazy na egzaminie:
 ```
